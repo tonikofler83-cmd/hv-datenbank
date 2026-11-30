@@ -41,6 +41,9 @@ EVDB.brand({
       notes: "Serienversion der Studie Concept Three, Fertigung in der Türkei seit August 2026. In Deutschland seit Anfang September 2026 bestellbar (ab 28.950 €). DC-Laden je nach Version bis 110–119 kW, 10–80 % in 29–30 min; AC 11 kW (große Batterie optional 22 kW).",
       d: { layout: "FWD", ac: 11 },
       variants: [{ name: "42 kWh", net: 42, chem: "LFP", range: 344, kw: 108, dc: 119 }, { name: "61 kWh", net: 61, chem: "NMC", range: 497, kw: 99, dc: 110, t: 30 }] },
+    { name: "STARIA Elektro", type: "BEV", seg: "Van (bis 9 Sitze)", since: 2026, arch: "800 V",
+      notes: "Bestellbar seit 03.09.2026 (ab 57.450 €). 800-V-Architektur, V2L (Adapter je nach Ausstattung). Parallel als Nutzfahrzeug STARIA Cargo Elektro (WLTP 450 km).",
+      variants: [{ name: "84 kWh FWD", net: 80, gross: 84, chem: "NMC", pack: "Pouchzellen", range: 430, cons: 21.8, layout: "FWD", kw: 160, nm: 350, ac: 11, dc: 256, t: 20 }] },
     { name: "NEXO (2. Generation)", type: "FCEV", seg: "Mittelklasse-SUV", since: 2025, arch: "400 V",
       hybrid: "Brennstoffzellen-Hybrid: PEM-Stack lädt Pufferbatterie und versorgt E-Maschine; drei 700-bar-Tanks (6,69 kg H₂)",
       variants: [{ name: "NEXO", gross: 2.64, chem: "Li-Ion", range: 826, layout: "FWD", kw: 150, nm: 350, motor: "PSM", ice: "PEM-Brennstoffzelle, 110 kW (brutto)", port: "H₂ 700 bar (SAE J2601)" }] },
@@ -57,7 +60,7 @@ EVDB.brand({
   models: [
     { name: "EV2", type: "BEV", seg: "Kleinwagen-SUV", platform: "E-GMP (400 V)", since: 2026, arch: "400 V", notes: EGMP400 + " Gebaut in Žilina (Slowakei).",
       d: { layout: "FWD", motor: "PSM", ac: 11 },
-      variants: [{ name: "Standard Range (42,2 kWh)", net: 42.2, chem: "LFP", range: 317, kw: 108 }, { name: "Long Range (61 kWh)", net: 61, chem: "NMC", range: 448, kw: 100, nm: 250, t: 30 }] },
+      variants: [{ name: "Standard Range (42,2 kWh)", net: 41, gross: 42.2, v: 358, chem: "LFP", range: 317, kw: 108, nm: 250, dc: 115, t: 29 }, { name: "Long Range (61 kWh)", net: 61, chem: "NMC", range: 448, kw: 100, nm: 250, t: 30 }] },
     { name: "EV3", type: "BEV", seg: "Kompakt-SUV", platform: "E-GMP (400 V)", since: 2024, arch: "400 V", notes: EGMP400,
       d: { chem: "NMC", cellMaker: "LG Energy Solution", layout: "FWD", kw: 150, nm: 283, motor: "PSM", ac: 11 },
       variants: [{ name: "58,3 kWh", net: 58.3, range: 436, dc: 102, t: 29 }, { name: "81,4 kWh", net: 81.4, range: 605, dc: 128, t: 31 }] },
@@ -83,8 +86,6 @@ EVDB.brand({
     { name: "PV5 (Passenger / Cargo)", type: "BEV", seg: "Van (PBV)", platform: "E-GMP.S", since: 2025, arch: "400 V",
       d: { layout: "FWD", kw: 120, nm: 250, motor: "PSM", ac: 11, dc: 150 },
       variants: [{ name: "51,5 kWh", net: 51.5, chem: "NMC", range: 295 }, { name: "71,2 kWh", net: 71.2, chem: "NMC", range: 412 }] },
-    { name: "Niro EV", type: "BEV", seg: "Kompakt-Crossover", platform: "K3", since: 2022, arch: "400 V",
-      variants: [{ name: "64,8 kWh", net: 64.8, v: 358, chem: "NMC", cellMaker: "CATL", range: 460, layout: "FWD", kw: 150, nm: 255, motor: "PSM", ac: 11, dc: 80, t: 43 }] },
     { name: "Niro Hybrid / Plug-in-Hybrid", type: "PHEV", seg: "Kompakt-Crossover", platform: "K3", since: 2022, arch: "360 V", hybrid: TMED,
       variants: [
         { name: "Hybrid 1.6 GDI", type: "HEV", gross: 1.32, v: 240, chem: "Li-Ion-Polymer", layout: "FWD", kw: 32, nm: 170, motor: "PSM", ice: "1.6 GDI Sauger, 77 kW", sysKw: 95, gearbox: "6-Gang-DKG" },

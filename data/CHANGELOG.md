@@ -32,7 +32,34 @@ Zuletzt geprüft (18.11.2026): mercedes.js (nur GLA, GLB, G 580), bmw-group.js (
 
 Zuletzt geprüft (23.11.2026): stellantis.js (nur Peugeot E-308, Citroën ë-C5 Aircross, Opel Astra, Leapmotor B03X) und renault-nissan-mitsubishi.js (nur Scenic, Dacia Spring, Nissan Pixo) – nur teilweise; hyundai-kia.js nicht geprüft.
 
-Nächste drei Dateien: hyundai-kia.js, toyota-lexus.js, geely-gruppe.js (stellantis.js und renault-nissan-mitsubishi.js sowie vw-konzern.js, bmw-group.js, mercedes.js, sonstige-exoten.js, byd-saic.js und china-weitere.js bei Gelegenheit gründlicher wiederholen)
+Zuletzt geprüft (30.11.2026): hyundai-kia.js (nur Staria Elektro, Kia EV2, Niro EV) und geely-gruppe.js (nur Volvo EX40, Zeekr 7GT, Geely E2, smart #2) – nur teilweise; toyota-lexus.js nicht geprüft.
+
+Nächste drei Dateien: toyota-lexus.js, tesla-ford-usa.js, japan-weitere.js (hyundai-kia.js und geely-gruppe.js gründlich wiederholen, ebenso stellantis.js und renault-nissan-mitsubishi.js sowie vw-konzern.js, bmw-group.js, mercedes.js, sonstige-exoten.js, byd-saic.js und china-weitere.js bei Gelegenheit gründlicher wiederholen)
+
+## 2026-11-30 – Monatslauf (Rotationsdateien: hyundai-kia.js, toyota-lexus.js, geely-gruppe.js) – nur teilweise
+
+### Teil A – Neuigkeiten
+
+- **Hyundai STARIA Elektro** (hyundai-kia.js) neu: bestellbar seit 03.09.2026 (ab 57.450 €); 84 kWh brutto / 80 kWh netto NMC (Pouch), 800 V, 160 kW, 350 Nm, Frontantrieb, 430 km WLTP, 21,8 kWh/100 km, AC 11 kW, DC 256 kW, 10–80 % in 20 min. Quellen: https://www.hyundai.news/de/articles/press-releases/hyundai-staria-elektro-bestellstart.html , https://www.hyundai.news/de/modelle/alternative-antriebe/staria-elektro/staria-elektro-pressemappe/hyundai-staria-elektro-familienvan-fuer-eine-neue-aera.html , https://ev-database.org/de/pkw/3724/Hyundai-STARIA-Elektro-84-kWh
+- **Kia Niro EV** (hyundai-kia.js) entfernt: in Deutschland seit November 2024 nicht mehr bestellbar, laut ev-database Bestellzeitraum bis Dezember 2025, „nicht mehr erhältlich“ (Niro Hybrid/Plug-in-Hybrid bleiben). Quellen: https://www.electrive.net/2024/11/05/kia-nimmt-niro-ev-vom-markt/ , https://ev-database.org/car/1666/Kia-Niro-EV
+- **Volvo EX40 Facelift (MJ 2027.5)** (geely-gruppe.js): bestellbar seit September 2026; Varianten ersetzt durch P5 (70/67 kWh, 175 kW, 420 Nm, 477 km, DC 180 kW, 26 min), P5 Long Range (82/79 kWh, 108s1p prismatisch, 185 kW, 576 km, DC 205 kW, 28 min) und P8 Performance AWD (82 kWh brutto, 325 kW, 670 Nm, 538 km, DC 205 kW, 28 min); Twin Motor 300 kW entfallen. Quellen: https://www.electrive.net/2026/09/11/volvo-ex40-neues-facelift-ist-ab-47-490-euro-bestellbar/ , https://ev-database.org/de/pkw/3731/Volvo-EX40-P5 , https://ev-database.org/de/pkw/3732/Volvo-EX40-P5-Long-Range
+- **Zeekr 7GT** (geely-gruppe.js): Status „planned“ entfernt (bestellbar seit Januar 2026, Auslieferung ab Juli 2026); Varianten RWD 75 kWh LFP (310 kW, 440 Nm, 519 km, 10–80 % 13 min), Long Range RWD 100 kWh NMC (310 kW, 655 km, 16,9 kWh/100 km, DC 480 kW, 16 min) und Privilege AWD 100 kWh (475 kW, 710 Nm, 558 km, DC 480 kW, 16 min); AC 22 kW. Quellen: https://www.electrive.net/2026/01/12/bestellstart-zeekr-ruft-fuer-neuen-elektro-kombi-7gt-ab-48-000-euro-auf/ , https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/zeekr/7gt/1generation/351975/ , https://ev-database.org/de/pkw/3430/Zeekr-7GT-Privilege-AWD
+- **Geely E2** (geely-gruppe.js) neu: in Deutschland seit August 2026 (ab 19.990 €); Pro 35,35/34,28 kWh LFP, 60 kW, 252 km, DC 60 kW; Max/Ultra 47,14/45,72 kWh, 85 kW, 345 km, DC 80 kW; 150 Nm, Heckantrieb, AC 6,6 kW, 10–80 % 26 min. Quellen: https://www.electrive.net/2026/08/08/eauto-geely-e2-ab-19-990-euro/ , https://www.electrive.net/2026/09/20/erste-ausfahrt-im-geely-e2-agiler-kleinwagen-mit-hinterradantrieb-und-c-segment-platzangebot/
+- **smart #2** (geely-gruppe.js): Hinweis aktualisiert (Vorverkauf seit Oktober 2026, Marktstart Mai 2027), weiter „planned“. Quelle: https://www.europe-mobile.de/automagazin-neuheiten-kalender.php
+- **VW ID. Tiguan** (vw-konzern.js): Status „planned“ entfernt, bestellbar seit Oktober 2026 (ab 42.695 €), Auslieferung ab Anfang 2027; Werte weiter Vorabangaben. Quellen: https://ev-database.org/de/pkw/3830/Volkswagen-ID-Tiguan-Pure , https://vision-mobility.de/elektroauto/kompaktklasse/volkswagen-id-tiguan-pure-voll-elektrisch-42695-euro-reichweite-355-km-190-ps-bestellbar-395027.html
+
+### Teil B – Prüfung (Stichproben)
+
+- **Kia EV2 Standard Range** (hyundai-kia.js): netto 41 kWh (vorher 42,2 = Bruttowert), brutto 42,2 kWh, 358 V, 250 Nm, DC 115 kW, 10–80 % 29 min (Kia-Angabe) ergänzt. Quelle: https://ev-database.org/car/3490/Kia-EV2-422-kWh
+
+### Offene Punkte
+
+- toyota-lexus.js nicht geprüft; hyundai-kia.js und geely-gruppe.js nur stichprobenartig (offen u. a. Hyundai Inster/Kona/IONIQ 5/6/9, Kia EV3–EV9/PV5, Genesis inkl. GV60 Magma, Hyundai/Kia-Plug-in-Hybride, Volvo EX30/EX60/ES90/EX90, Polestar, Lynk & Co, Lotus, Garantien).
+- Widersprüchlich bzw. nur eine Quelle, nicht eingetragen: Hyundai IONIQ 3 61 kWh netto (58 kWh laut ev-database-Liste) – vermutlich ist 61 kWh der Bruttowert, ebenso bei Kia EV2 Long Range; Zeekr 7GT 75 kWh DC-Leistung (480 kW laut electrive, 450 kW laut motor1), Netto-Kapazitäten und Zellhersteller (CATL Qilin nur ev-database); Zeekr HV-Garantie (8 Jahre / 200.000 km laut ADAC vs. 160.000 km im Bestand); Toyota C-HR+ 77 kWh FWD WLTP 607 km (electrek) vs. 600 km im Bestand; Volvo EX40 P8 Netto-Kapazität und Motortyp; Hyundai Santa Fe / Kia Sorento / Sportage Plug-in-Hybrid laut vision-mobility neu mit 212 kW (288 PS) Systemleistung – nur aus Überschriften, nicht geprüft.
+- Neuheiten außerhalb der Rotation nicht eingetragen: Tesla Model 3/Y RWD 60 kWh und Model 3 Premium AWD/Performance (Okt. 2026), Leapmotor B10 68,7 kWh und C10 RWD 81,9 kWh (MY27), Mazda 6e 78 kWh (MY27), BMW iX4 50 xDrive, Changan Deepal S07, Genesis GV60 Magma, Alfa Romeo Tonale PHEV / Audi Q3 e-hybrid (Neuauflage), Range Rover LWB P460e.
+- Geely E2: Systemspannung nicht angegeben (Feld leer gelassen).
+- Xpeng L03 (Mona) Base (china-weitere.js) ohne Antriebsart (layout) – nachtragen.
+- Syntaxprüfung: Node nicht installiert; alle Datendateien per Headless-Edge geladen, ohne Fehler, 71 Marken, 354 Modelle, Datenstand 2026-11-30.
 
 ## 2026-11-23 – Monatslauf (Rotationsdateien: stellantis.js, renault-nissan-mitsubishi.js, hyundai-kia.js) – nur teilweise
 

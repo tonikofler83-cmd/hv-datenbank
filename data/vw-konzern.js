@@ -23,8 +23,8 @@ EVDB.brand({
         { name: "79 kWh (170 kW)", net: 79, chem: "NMC", range: 630, kw: 170, nm: 350, dc: 183 },
         { name: "GTI (79 kWh, Vorverkauf ab Anfang 2027)", net: 79, chem: "NMC", range: 601, kw: 240, nm: 545, motorMaker: "VW Kassel, APP550", dc: 183, t: 29 }
       ] },
-    { name: "ID. Tiguan", type: "BEV", seg: "Kompakt-SUV", platform: "MEB", since: 2027, status: "planned", arch: "400 V",
-      notes: "Nachfolger von ID.4 und ID.5 (tiefgreifende Überarbeitung), Produktion in Emden, Marktstart Frühjahr 2027. Alle Werte Vorabangaben.",
+    { name: "ID. Tiguan", type: "BEV", seg: "Kompakt-SUV", platform: "MEB", since: 2027, arch: "400 V",
+      notes: "Nachfolger von ID.4 und ID.5 (tiefgreifende Überarbeitung), Produktion in Emden. Bestellbar seit Oktober 2026 (ab 42.695 €), Auslieferung ab Anfang 2027. Reichweiten noch Vorabangaben (Homologation ausstehend).",
       d: { motor: "PSM", ac: 11 },
       variants: [
         { name: "Pure (58 kWh, Vorabangabe)", net: 58, chem: "LFP", range: 450, layout: "RWD", kw: 140, dc: 105 },

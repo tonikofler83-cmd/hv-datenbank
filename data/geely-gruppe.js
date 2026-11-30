@@ -19,12 +19,12 @@ EVDB.brand({
         { name: "Single Motor Extended Range", net: 64, gross: 69, chem: "NMC", range: 476, layout: "RWD", kw: 200, nm: 343, dc: 153, t: 26 },
         { name: "Twin Motor Performance", net: 64, gross: 69, chem: "NMC", range: 450, layout: "AWD", kw: 315, nm: 543, dc: 153 }
       ] },
-    { name: "EX40 / EC40", type: "BEV", seg: "Kompakt-SUV", platform: "CMA", since: 2020, arch: "400 V", notes: "Seit Modelljahr 2023 Heckantrieb mit bei Volvo entwickelter PSM, Allrad mit ASM vorn.",
-      d: { chem: "NMC", ac: 11 },
+    { name: "EX40 / EC40", type: "BEV", seg: "Kompakt-SUV", platform: "CMA", since: 2020, arch: "400 V", notes: "Seit Modelljahr 2023 Heckantrieb mit bei Volvo entwickelter PSM. Facelift (MJ 2027.5) bestellbar seit September 2026, Auslieferung ab Ende 2026: neue Bezeichnungen P5 / P5 Long Range / P8 Performance AWD, Wärmepumpe serienmäßig; der bisherige Twin Motor mit 300 kW entfällt. P8: Frontmotor 135 kW, Heckmotor 190 kW.",
+      d: { chem: "NMC", pack: "prismatische Zellen", ac: 11 },
       variants: [
-        { name: "Single Motor", net: 66, gross: 69, range: 480, layout: "RWD", kw: 175, nm: 420, motor: "PSM", dc: 135 },
-        { name: "Single Motor Extended Range", net: 79, gross: 82, range: 575, layout: "RWD", kw: 185, nm: 420, motor: "PSM", dc: 205, t: 28 },
-        { name: "Twin Motor", net: 79, gross: 82, range: 540, layout: "AWD", kw: 300, nm: 670, motor: "PSM + ASM", dc: 205 }
+        { name: "P5", net: 67, gross: 70, range: 477, layout: "RWD", kw: 175, nm: 420, motor: "PSM", dc: 180, t: 26 },
+        { name: "P5 Long Range", net: 79, gross: 82, range: 576, layout: "RWD", kw: 185, nm: 420, motor: "PSM", pack: "108 prismatische Zellen (108s1p)", dc: 205, t: 28 },
+        { name: "P8 Performance AWD", gross: 82, range: 538, layout: "AWD", kw: 325, nm: 670, dc: 205, t: 28 }
       ] },
     { name: "EX60", type: "BEV", seg: "Mittelklasse-SUV", platform: "SPA3", since: 2026, arch: "800 V",
       notes: "SPA3: 800 V, Cell-to-Body-Batterie, Megacasting im Heck, selbst entwickelte E-Maschinen, zentrale Rechnerarchitektur (HuginCore). Gebaut in Torslanda.",
@@ -102,7 +102,14 @@ EVDB.brand({
         { name: "Long Range RWD (100 kWh)", net: 100, chem: "NMC", cellMaker: "CATL (Qilin)", range: 615, layout: "RWD", kw: 310, nm: 440, dc: 360, t: 16 },
         { name: "Privilege AWD (100 kWh)", net: 100, chem: "NMC", cellMaker: "CATL (Qilin)", range: 543, layout: "AWD", kw: 475, nm: 710, dc: 360, t: 16 }
       ] },
-    { name: "7GT", type: "BEV", seg: "Mittelklasse-Shooting-Brake", platform: "SEA (800 V)", since: 2026, status: "planned", arch: "800 V", notes: "Europa-Version des Zeekr 007 GT, angekündigt für 2026.", variants: [] }
+    { name: "7GT", type: "BEV", seg: "Mittelklasse-Shooting-Brake", platform: "SEA (800 V)", since: 2026, arch: "800 V",
+      notes: "Europa-Version des Zeekr 007 GT. Bestellbar seit Januar 2026 (ab 47.990 €), Auslieferung seit Juli 2026.",
+      d: { motor: "PSM", ac: 22 },
+      variants: [
+        { name: "RWD (75 kWh)", gross: 75, chem: "LFP", range: 519, layout: "RWD", kw: 310, nm: 440, t: 13 },
+        { name: "Long Range RWD (100 kWh)", gross: 100, chem: "NMC", range: 655, cons: 16.9, layout: "RWD", kw: 310, nm: 440, dc: 480, t: 16 },
+        { name: "Privilege AWD (100 kWh)", gross: 100, chem: "NMC", range: 558, layout: "AWD", kw: 475, nm: 710, dc: 480, t: 16 }
+      ] }
   ]
 });
 
@@ -141,7 +148,7 @@ EVDB.brand({
         { name: "Pro+ / Premium (100 kWh)", net: 94, gross: 100, chem: "NMC", range: 590, layout: "RWD", kw: 267, ac: 22, dc: 400, t: 18 },
         { name: "Brabus", net: 94, gross: 100, chem: "NMC", range: 540, layout: "AWD", kw: 475, nm: 710, ac: 22, dc: 400, t: 18 }
       ] },
-    { name: "#2", type: "BEV", seg: "Kleinstwagen (Zweisitzer)", since: 2026, status: "planned", arch: "400 V", notes: "Nachfolger des fortwo auf eigener Plattform (ECA), Vorstellung Ende 2026 angekündigt.", variants: [] }
+    { name: "#2", type: "BEV", seg: "Kleinstwagen (Zweisitzer)", since: 2026, status: "planned", arch: "400 V", notes: "Nachfolger des fortwo auf eigener Plattform (ECA); Vorverkauf seit Oktober 2026, Marktstart laut Neuheitenkalender Mai 2027.", variants: [] }
   ]
 });
 
@@ -166,6 +173,13 @@ EVDB.brand({
   models: [
     { name: "EX5", type: "BEV", seg: "Kompakt-SUV", platform: "GEA", since: 2025, arch: "400 V", notes: "11-in-1-Antriebseinheit, LFP-Kurzklingenzellen aus eigener Fertigung.",
       variants: [{ name: "EX5 (60,2 kWh)", net: 60.2, chem: "LFP", cellMaker: "Geely (Aegis Short Blade)", range: 430, layout: "FWD", kw: 160, nm: 320, motor: "PSM", ac: 11, dc: 160 }] },
+    { name: "E2", type: "BEV", seg: "Kleinwagen", platform: "GEA", since: 2026,
+      notes: "In Deutschland seit August 2026 (ab 19.990 €), Ausstattungen Pro, Max und Ultra; Max und Ultra technisch gleich. Hinterradantrieb, V2L bis 3,3 kW, AC-Laden auf 6,6 kW begrenzt.",
+      d: { layout: "RWD", nm: 150, motor: "PSM", ac: 6.6, t: 26 },
+      variants: [
+        { name: "Pro (35,35 kWh)", net: 34.28, gross: 35.35, chem: "LFP", range: 252, cons: 15.9, kw: 60, dc: 60 },
+        { name: "Max / Ultra (47,14 kWh)", net: 45.72, gross: 47.14, range: 345, cons: 15.5, kw: 85, dc: 80 }
+      ] },
     { name: "Starray EM-i", type: "PHEV", seg: "Kompakt-SUV", platform: "GEA", since: 2025, arch: "400 V", hybrid: "seriell-parallel: Hybridgetriebe mit einem Direktgang (überwiegend serieller Betrieb)",
       variants: [{ name: "EM-i (18,4 kWh)", gross: 18.4, chem: "LFP", range: 83, layout: "FWD", kw: 160, motor: "PSM", ice: "1.5 Vierzylinder-Sauger, 73 kW", gearbox: "1-Gang-DHT", ac: 6.6, dc: 30 }] }
   ]
