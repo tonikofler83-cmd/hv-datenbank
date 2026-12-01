@@ -1,33 +1,40 @@
 <title>HV-Datenbank Europa</title>
-<!-- Online-Fassung (claude.ai-Artifact). Inhalt identisch mit index.html, nur ohne html/head/body-Gerüst.
-     Wird zusammen mit styles.css, app.js und data/*.js veröffentlicht. -->
+<!-- Online-Fassung (claude.ai-Artifact). Inhalt wie index.html, nur ohne html/head/body-Gerüst und ohne App-Installation (pwa.js).
+     Wird zusammen mit styles.css, app.js, icons/logo.svg und data/*.js veröffentlicht. -->
 <link rel="stylesheet" href="styles.css">
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#start">⚡ HV-Datenbank <span>Elektro- &amp; Hybridfahrzeuge in Europa</span></a>
-    <div id="stats" class="stats"></div>
+    <a class="logo" href="#start"><img src="icons/logo.svg" alt="" width="32" height="32"> HV-Datenbank <span>Elektro- &amp; Hybridfahrzeuge in Europa</span></a>
+    <div class="topright"><div id="stats" class="stats"></div></div>
   </div>
 </header>
 
 <div class="wrap">
   <div class="toolbar">
-    <input id="q" type="search" placeholder="Suche: Hersteller, Modell, Plattform, Zellchemie, Motorhersteller …" autocomplete="off">
-    <div id="typeChips" class="chips"></div>
-    <select id="fStatus" title="Status">
+    <input id="q" type="search" placeholder="Suche: Hersteller, Modell, Plattform, Zellchemie, Motorhersteller …" autocomplete="off" aria-label="Suche">
+    <div id="typeChips" class="chips" role="group" aria-label="Antriebstyp"></div>
+    <select id="fStatus" title="Status" aria-label="Status">
       <option value="">Status: alle</option>
       <option value="available">verfügbar</option>
       <option value="planned">geplant / angekündigt</option>
     </select>
-    <select id="fVolt" title="Spannungslage">
+    <select id="fVolt" title="Spannungslage" aria-label="Spannungslage">
       <option value="">Spannungslage: alle</option>
       <option value="400">400-V-Klasse</option>
       <option value="800">800-V-Klasse</option>
     </select>
-    <select id="fDrive" title="Antrieb">
+    <select id="fDrive" title="Antrieb" aria-label="Antrieb">
       <option value="">Antrieb: alle</option>
       <option value="AWD">Allradantrieb</option>
       <option value="FWD">Vorderachsantrieb</option>
       <option value="RWD">Hinterachsantrieb</option>
+    </select>
+    <select id="fPrice" title="Listenpreis (nur Varianten mit Preisangabe)" aria-label="Listenpreis">
+      <option value="">Preis: alle</option>
+      <option value="30">bis 30.000 €</option>
+      <option value="50">30.000–50.000 €</option>
+      <option value="80">50.000–80.000 €</option>
+      <option value="max">über 80.000 €</option>
     </select>
     <nav class="views">
       <a href="#start" id="navBrands">Hersteller</a>
@@ -38,13 +45,22 @@
   <footer>
     <p id="metaNote"></p>
     <p>Alle Angaben ohne Gewähr. Reichweiten nach WLTP (sofern nicht anders angegeben), Kapazitäten in kWh, „k. A.“ = keine gesicherte Angabe.
+    Listenpreise: unverbindliche Preisempfehlung (UVP) für Deutschland inkl. MwSt., Grundpreis der jeweiligen Variante ohne Förderung und Rabatte, Stand laut Änderungsprotokoll;
+    der Preisfilter berücksichtigt nur Varianten mit Preisangabe.
     Garantiebedingungen sind marktabhängig – maßgeblich sind die Unterlagen des Herstellers/Importeurs im jeweiligen Land.
     Nicht enthalten: 12-/48-V-Mildhybride und Leichtfahrzeuge (L6e/L7e).</p>
-    <p>Quellen: Herstellerangaben (Webseiten, Pressemappen, technische Datenblätter) sowie die Referenzdatenbanken
+    <p>Quellen: Herstellerangaben (Webseiten, Konfiguratoren, Preislisten, Pressemappen, technische Datenblätter); Referenzdatenbanken
     <a href="https://ev-database.org/de" target="_blank" rel="noopener">ev-database.org</a>,
-    <a href="https://vision-mobility.de/" target="_blank" rel="noopener">vision-mobility.de</a> und
-    <a href="https://firstev.de/elektroautos-uebersicht/" target="_blank" rel="noopener">firstev.de</a>.
-    Einzelnachweise je Änderung im Änderungsprotokoll (data/CHANGELOG.md).</p>
+    <a href="https://vision-mobility.de/" target="_blank" rel="noopener">vision-mobility.de</a>,
+    <a href="https://firstev.de/elektroautos-uebersicht/" target="_blank" rel="noopener">firstev.de</a> und
+    <a href="https://www.adac.de/rund-ums-fahrzeug/autokatalog/" target="_blank" rel="noopener">ADAC Autokatalog</a>;
+    Fachmedien, u. a. <a href="https://www.electrive.net/" target="_blank" rel="noopener">electrive.net</a>,
+    <a href="https://ecomento.de/" target="_blank" rel="noopener">ecomento.de</a>,
+    <a href="https://insideevs.de/" target="_blank" rel="noopener">insideevs.de</a>,
+    <a href="https://www.auto-motor-und-sport.de/" target="_blank" rel="noopener">auto-motor-und-sport.de</a> und
+    <a href="https://www.heise.de/" target="_blank" rel="noopener">heise.de</a>.
+    Einzelnachweise je Änderung im <a href="https://github.com/tonikofler83-cmd/hv-datenbank/blob/main/data/CHANGELOG.md" target="_blank" rel="noopener">Änderungsprotokoll</a> (data/CHANGELOG.md).
+    Als Handy-App installierbar über <a href="https://tonikofler83-cmd.github.io/hv-datenbank/" target="_blank" rel="noopener">tonikofler83-cmd.github.io/hv-datenbank</a>.</p>
   </footer>
 </div>
 

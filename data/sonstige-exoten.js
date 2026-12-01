@@ -15,7 +15,7 @@ EVDB.brand({
     { name: "Range Rover Sport Electric", type: "BEV", seg: "Luxus-SUV", platform: "MLA-Flex", since: 2026, arch: "800 V",
       notes: "Seit 01.10.2026 bestellbar (ab 120.400 €), Auslieferung ab Anfang 2027. 118,5-kWh-Batterie, je eine E-Maschine (261 kW) pro Achse; in 10 min bis zu 220 km Reichweite nachladbar.",
       d: { range: 609, layout: "AWD", nm: 850, t: 22 },
-      variants: [{ name: "EV450", kw: 331 }, { name: "EV550", kw: 405 }] },
+      variants: [{ name: "EV450", price: 120400, kw: 331 }, { name: "EV550", kw: 405 }] },
     { name: "Range Rover Velar / Defender 110 Plug-in-Hybrid", type: "PHEV", seg: "Oberklasse-SUV / Geländewagen", since: 2020, arch: "400 V", hybrid: JLR_P2,
       variants: [{ name: "P300e / P400e", gross: 19.2, chem: "NMC", range: 64, layout: "AWD", kw: 105, motor: "PSM", ice: "2.0 Vierzylinder-Turbo (Ingenium), 221 kW", sysKw: 297, gearbox: "8-Gang-Automatik (ZF 8HP)", ac: 7, dc: 50 }] },
     { name: "Range Rover Evoque / Discovery Sport Plug-in-Hybrid", type: "PHEV", seg: "Kompakt-SUV", platform: "PTA", since: 2020, arch: "400 V",
@@ -95,7 +95,7 @@ EVDB.brand({
       variants: [{ name: "F80", gross: 2.28, v: 860, chem: "NMC", layout: "AWD", motor: "PSM", motorMaker: "Ferrari (Eigenentwicklung)", ice: "3.0 V6 Biturbo mit E-Turbos, 662 kW", sysKw: 883, gearbox: "8-Gang-DKG" }] },
     { name: "Luce (ehem. Elettrica)", type: "BEV", seg: "Sportwagen (viertürig)", since: 2026, arch: "800 V",
       notes: "Erster vollelektrischer Ferrari (vorgestellt am 25.05.2026, bestellbar seit Mai 2026, ab 550.000 €; erste Auslieferungen laut Medien ab Q4 2026): vier selbst entwickelte PSM (je Rad eine), Batterie in Maranello montiert und in den Unterboden integriert, 210 Pouch-Zellen in Reihe, Zellen von SK On. Garantie auf Antrieb, Batterie und Ladesystem laut Medien 8 Jahre ohne km-Begrenzung.",
-      variants: [{ name: "Luce", net: 115, gross: 122, chem: "NMC", cellMaker: "SK On", pack: "210 Pouch-Zellen in Reihe (210s1p)", range: 530, cons: 21.7, layout: "AWD", kw: 772, nm: 990, motor: "PSM", motorMaker: "Ferrari – vorn 2 × 105 kW (30.000/min), hinten 2 × 310 kW (25.500/min)", rpm: 30000, ac: 22, dc: 350, t: 23 }] }
+      variants: [{ name: "Luce", price: 550000, net: 115, gross: 122, chem: "NMC", cellMaker: "SK On", pack: "210 Pouch-Zellen in Reihe (210s1p)", range: 530, cons: 21.7, layout: "AWD", kw: 772, nm: 990, motor: "PSM", motorMaker: "Ferrari – vorn 2 × 105 kW (30.000/min), hinten 2 × 310 kW (25.500/min)", rpm: 30000, ac: 22, dc: 350, t: 23 }] }
   ]
 });
 

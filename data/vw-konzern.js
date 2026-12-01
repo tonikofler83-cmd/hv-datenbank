@@ -27,7 +27,7 @@ EVDB.brand({
       notes: "Nachfolger von ID.4 und ID.5 (tiefgreifende Überarbeitung), Produktion in Emden. Bestellbar seit Oktober 2026 (ab 42.695 €), Auslieferung ab Anfang 2027. Reichweiten noch Vorabangaben (Homologation ausstehend).",
       d: { motor: "PSM", ac: 11 },
       variants: [
-        { name: "Pure (58 kWh, Vorabangabe)", net: 58, chem: "LFP", range: 450, layout: "RWD", kw: 140, dc: 105 },
+        { name: "Pure (58 kWh, Vorabangabe)", price: 42695, net: 58, chem: "LFP", range: 450, layout: "RWD", kw: 140, dc: 105 },
         { name: "Pro (77 kWh, Vorabangabe)", net: 77, chem: "NMC", range: 600, layout: "RWD", kw: 210, dc: 165, t: 29 },
         { name: "Pro 4Motion (77 kWh, Vorabangabe)", net: 77, chem: "NMC", range: 560, layout: "AWD", kw: 220, dc: 165, t: 29 }
       ] },
@@ -110,7 +110,7 @@ EVDB.brand({
       notes: "Bestellbar seit 10.09.2026 (ab 38.200 €), Markteinführung Dezember 2026, gebaut in Ingolstadt. Heckmotor, Topmodell mit Allrad. LFP-Batterien in Cell-to-Pack-Bauweise, 79-kWh-Batterie mit NMC-Zellen in Modulbauweise. cW 0,24, Verbrauch ab 12,8 kWh/100 km (WLTP, vorläufig). Bidirektionales Laden optional. Reichweite der 170-kW-Version laut Vorabangaben bis ca. 646 km.",
       d: { motor: "PSM", ac: 11 },
       variants: [
-        { name: "125 kW (50 kWh)", net: 50, gross: 52, chem: "LFP", range: 423, layout: "RWD", kw: 125, nm: 350, dc: 100, t: 24 },
+        { name: "125 kW (50 kWh)", price: 38200, net: 50, gross: 52, chem: "LFP", range: 423, layout: "RWD", kw: 125, nm: 350, dc: 100, t: 24 },
         { name: "140 kW (58 kWh)", net: 58, gross: 61, chem: "LFP", range: 479, layout: "RWD", kw: 140, nm: 350, dc: 105 },
         { name: "170 kW (79 kWh)", net: 79, gross: 84, chem: "NMC", layout: "RWD", kw: 170, dc: 183 },
         { name: "240 kW quattro (79 kWh)", net: 79, gross: 84, chem: "NMC", range: 630, layout: "AWD", kw: 240, motor: undefined, dc: 183 }
@@ -197,7 +197,7 @@ EVDB.brand({
     { name: "Peaq", type: "BEV", seg: "SUV (7-Sitzer)", platform: "MEB", since: 2026, arch: "400 V",
       notes: "Serienversion der Studie Vision 7S, rund 4,9 m lang, bis zu sieben Sitze. Seit Sommer 2026 bestellbar (ab 49.900 €). Reichweiten: jeweils Bestwert der WLTP-Spanne.",
       variants: [
-        { name: "60", net: 59, gross: 63, range: 456, layout: "RWD", kw: 150 },
+        { name: "60", price: 49900, net: 59, gross: 63, range: 456, layout: "RWD", kw: 150 },
         { name: "90", net: 86, gross: 91, range: 642, layout: "RWD", kw: 210 },
         { name: "90x", net: 86, gross: 91, range: 609, layout: "AWD", kw: 218 }
       ] },

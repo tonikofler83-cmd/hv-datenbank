@@ -32,7 +32,7 @@ EVDB.brand({
       notes: "Elektrischer GLA (Weltpremiere 29.07.2026, Bestellstart 30.07.2026, Werk Rastatt), MMA-Plattform mit Antrieb und Batterie wie CLA/GLB. Variante mit 71 kWh NMC folgt Anfang 2027. AC 11 kW serienmäßig, 22 kW optional.",
       d: { chem: "NMC", motor: "PSM", motorMaker: "Mercedes-Benz eATS 2.0", ac: 11 },
       variants: [
-        { name: "GLA 200", net: 58, chem: "LFP", layout: "RWD", kw: 165, dc: 200 },
+        { name: "GLA 200", price: 48599.6, net: 58, chem: "LFP", layout: "RWD", kw: 165, dc: 200 },
         { name: "GLA 250+", net: 85, range: 657, layout: "RWD", kw: 200, dc: 320, t: 22 },
         { name: "GLA 350 4MATIC", net: 85, layout: "AWD", kw: 260, dc: 320, t: 22 }
       ] },

@@ -34,6 +34,7 @@ Jede Datendatei ruft pro Marke einmal `EVDB.brand({...})` auf. Eine neue Datei m
 | Feld | Einheit | Bedeutung |
 |---|---|---|
 | `name` | | Bezeichnung der Variante |
+| `price` | € | Listenpreis Deutschland: unverbindliche Preisempfehlung (UVP) inkl. MwSt., Grundpreis der Variante ohne Förderung/Rabatte; Zahl ohne Tausenderpunkt (z. B. `42695`). Quelle bevorzugt Hersteller-Preisliste/Konfigurator, sonst ADAC Autokatalog oder ev-database.org; Stand im CHANGELOG |
 | `type` | | nur wenn abweichend vom Modell (z. B. HEV-Variante in einem PHEV-Modell) |
 | `net`, `gross` | kWh | Batteriekapazität netto / brutto |
 | `v` | V | Nennspannung der Batterie |
@@ -66,7 +67,10 @@ Reihenfolge der Verlässlichkeit:
    - https://ev-database.org/de
    - https://vision-mobility.de/
    - https://firstev.de/elektroautos-uebersicht/
-3. Seriöse Fachmedien (z. B. electrive.net, heise.de, auto-motor-und-sport.de, ecomento.de).
+   - https://www.adac.de/rund-ums-fahrzeug/autokatalog/ (ADAC Autokatalog: Grundpreise, Batterie, Ladewerte, Garantie)
+3. Seriöse Fachmedien (z. B. electrive.net, ecomento.de, insideevs.de, heise.de, auto-motor-und-sport.de, elektroauto-news.net).
+
+Hinweise: firstev.de zeigt in der Übersicht Praxis-Reichweiten (nicht WLTP) und mit * markierte Preise sind Annahmen – beides nicht übernehmen. Die €/km-Liste von ev-database bezieht sich auf die Realreichweite und ist keine Preisquelle. Seiten von insideevs.de und kia.com sind beim automatischen Abruf teils nicht erreichbar.
 
 Widersprechen sich Quellen, gilt die Herstellerangabe; ohne Herstellerangabe nur Werte eintragen, die mindestens zwei unabhängige Quellen übereinstimmend nennen. Jede Änderung im CHANGELOG mit URL belegen.
 

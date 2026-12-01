@@ -2,37 +2,60 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HV-Datenbank – Elektro- & Hybridfahrzeuge Europa</title>
+<meta name="description" content="Technische Daten zu Batterie, Antrieb, Laden, Garantie und Listenpreisen von Elektro- und Hybridfahrzeugen in Europa.">
+<meta name="theme-color" content="#10202c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="HV-Datenbank">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#start">⚡ HV-Datenbank <span>Elektro- &amp; Hybridfahrzeuge in Europa</span></a>
-    <div id="stats" class="stats"></div>
+    <a class="logo" href="#start"><img src="icons/logo.svg" alt="" width="32" height="32"> HV-Datenbank <span>Elektro- &amp; Hybridfahrzeuge in Europa</span></a>
+    <div class="topright">
+      <div id="stats" class="stats"></div>
+      <button id="install" class="install" type="button" hidden>📲 App installieren</button>
+    </div>
   </div>
 </header>
+<div id="iosHint" class="ioshint" hidden>
+  <div class="wrap">Als App installieren: in Safari unten auf <b>Teilen</b> tippen und <b>„Zum Home-Bildschirm“</b> wählen. <button type="button" id="iosClose" aria-label="Hinweis schließen">✕</button></div>
+</div>
 
 <div class="wrap">
   <div class="toolbar">
-    <input id="q" type="search" placeholder="Suche: Hersteller, Modell, Plattform, Zellchemie, Motorhersteller …" autocomplete="off">
-    <div id="typeChips" class="chips"></div>
-    <select id="fStatus" title="Status">
+    <input id="q" type="search" placeholder="Suche: Hersteller, Modell, Plattform, Zellchemie, Motorhersteller …" autocomplete="off" aria-label="Suche">
+    <div id="typeChips" class="chips" role="group" aria-label="Antriebstyp"></div>
+    <select id="fStatus" title="Status" aria-label="Status">
       <option value="">Status: alle</option>
       <option value="available">verfügbar</option>
       <option value="planned">geplant / angekündigt</option>
     </select>
-    <select id="fVolt" title="Spannungslage">
+    <select id="fVolt" title="Spannungslage" aria-label="Spannungslage">
       <option value="">Spannungslage: alle</option>
       <option value="400">400-V-Klasse</option>
       <option value="800">800-V-Klasse</option>
     </select>
-    <select id="fDrive" title="Antrieb">
+    <select id="fDrive" title="Antrieb" aria-label="Antrieb">
       <option value="">Antrieb: alle</option>
       <option value="AWD">Allradantrieb</option>
       <option value="FWD">Vorderachsantrieb</option>
       <option value="RWD">Hinterachsantrieb</option>
+    </select>
+    <select id="fPrice" title="Listenpreis (nur Varianten mit Preisangabe)" aria-label="Listenpreis">
+      <option value="">Preis: alle</option>
+      <option value="30">bis 30.000 €</option>
+      <option value="50">30.000–50.000 €</option>
+      <option value="80">50.000–80.000 €</option>
+      <option value="max">über 80.000 €</option>
     </select>
     <nav class="views">
       <a href="#start" id="navBrands">Hersteller</a>
@@ -43,17 +66,26 @@
   <footer>
     <p id="metaNote"></p>
     <p>Alle Angaben ohne Gewähr. Reichweiten nach WLTP (sofern nicht anders angegeben), Kapazitäten in kWh, „k. A.“ = keine gesicherte Angabe.
+    Listenpreise: unverbindliche Preisempfehlung (UVP) für Deutschland inkl. MwSt., Grundpreis der jeweiligen Variante ohne Förderung und Rabatte, Stand laut Änderungsprotokoll;
+    der Preisfilter berücksichtigt nur Varianten mit Preisangabe.
     Garantiebedingungen sind marktabhängig – maßgeblich sind die Unterlagen des Herstellers/Importeurs im jeweiligen Land.
     Nicht enthalten: 12-/48-V-Mildhybride und Leichtfahrzeuge (L6e/L7e).</p>
-    <p>Quellen: Herstellerangaben (Webseiten, Pressemappen, technische Datenblätter) sowie die Referenzdatenbanken
+    <p>Quellen: Herstellerangaben (Webseiten, Konfiguratoren, Preislisten, Pressemappen, technische Datenblätter); Referenzdatenbanken
     <a href="https://ev-database.org/de" target="_blank" rel="noopener">ev-database.org</a>,
-    <a href="https://vision-mobility.de/" target="_blank" rel="noopener">vision-mobility.de</a> und
-    <a href="https://firstev.de/elektroautos-uebersicht/" target="_blank" rel="noopener">firstev.de</a>.
-    Einzelnachweise je Änderung im Änderungsprotokoll (data/CHANGELOG.md).</p>
+    <a href="https://vision-mobility.de/" target="_blank" rel="noopener">vision-mobility.de</a>,
+    <a href="https://firstev.de/elektroautos-uebersicht/" target="_blank" rel="noopener">firstev.de</a> und
+    <a href="https://www.adac.de/rund-ums-fahrzeug/autokatalog/" target="_blank" rel="noopener">ADAC Autokatalog</a>;
+    Fachmedien, u. a. <a href="https://www.electrive.net/" target="_blank" rel="noopener">electrive.net</a>,
+    <a href="https://ecomento.de/" target="_blank" rel="noopener">ecomento.de</a>,
+    <a href="https://insideevs.de/" target="_blank" rel="noopener">insideevs.de</a>,
+    <a href="https://www.auto-motor-und-sport.de/" target="_blank" rel="noopener">auto-motor-und-sport.de</a> und
+    <a href="https://www.heise.de/" target="_blank" rel="noopener">heise.de</a>.
+    Einzelnachweise je Änderung im <a href="https://github.com/tonikofler83-cmd/hv-datenbank/blob/main/data/CHANGELOG.md" target="_blank" rel="noopener">Änderungsprotokoll</a> (data/CHANGELOG.md).</p>
   </footer>
 </div>
 
 <script src="data/manifest.js"></script>
 <script src="app.js"></script>
+<script src="pwa.js"></script>
 </body>
 </html>

@@ -22,9 +22,9 @@ EVDB.brand({
     { name: "EX40 / EC40", type: "BEV", seg: "Kompakt-SUV", platform: "CMA", since: 2020, arch: "400 V", notes: "Seit Modelljahr 2023 Heckantrieb mit bei Volvo entwickelter PSM. Facelift (MJ 2027.5) bestellbar seit September 2026, Auslieferung ab Ende 2026: neue Bezeichnungen P5 / P5 Long Range / P8 Performance AWD, Wärmepumpe serienmäßig; der bisherige Twin Motor mit 300 kW entfällt. P8: Frontmotor 135 kW, Heckmotor 190 kW.",
       d: { chem: "NMC", pack: "prismatische Zellen", ac: 11 },
       variants: [
-        { name: "P5", net: 67, gross: 70, range: 477, layout: "RWD", kw: 175, nm: 420, motor: "PSM", dc: 180, t: 26 },
-        { name: "P5 Long Range", net: 79, gross: 82, range: 576, layout: "RWD", kw: 185, nm: 420, motor: "PSM", pack: "108 prismatische Zellen (108s1p)", dc: 205, t: 28 },
-        { name: "P8 Performance AWD", gross: 82, range: 538, layout: "AWD", kw: 325, nm: 670, dc: 205, t: 28 }
+        { name: "P5", price: 47490, net: 67, gross: 70, range: 477, layout: "RWD", kw: 175, nm: 420, motor: "PSM", dc: 180, t: 26 },
+        { name: "P5 Long Range", price: 53090, net: 79, gross: 82, range: 576, layout: "RWD", kw: 185, nm: 420, motor: "PSM", pack: "108 prismatische Zellen (108s1p)", dc: 205, t: 28 },
+        { name: "P8 Performance AWD", price: 60590, gross: 82, range: 538, layout: "AWD", kw: 325, nm: 670, dc: 205, t: 28 }
       ] },
     { name: "EX60", type: "BEV", seg: "Mittelklasse-SUV", platform: "SPA3", since: 2026, arch: "800 V",
       notes: "SPA3: 800 V, Cell-to-Body-Batterie, Megacasting im Heck, selbst entwickelte E-Maschinen, zentrale Rechnerarchitektur (HuginCore). Gebaut in Torslanda.",
@@ -106,9 +106,9 @@ EVDB.brand({
       notes: "Europa-Version des Zeekr 007 GT. Bestellbar seit Januar 2026 (ab 47.990 €), Auslieferung seit Juli 2026.",
       d: { motor: "PSM", ac: 22 },
       variants: [
-        { name: "RWD (75 kWh)", gross: 75, chem: "LFP", range: 519, layout: "RWD", kw: 310, nm: 440, t: 13 },
+        { name: "RWD (75 kWh)", price: 47990, gross: 75, chem: "LFP", range: 519, layout: "RWD", kw: 310, nm: 440, t: 13 },
         { name: "Long Range RWD (100 kWh)", gross: 100, chem: "NMC", range: 655, cons: 16.9, layout: "RWD", kw: 310, nm: 440, dc: 480, t: 16 },
-        { name: "Privilege AWD (100 kWh)", gross: 100, chem: "NMC", range: 558, layout: "AWD", kw: 475, nm: 710, dc: 480, t: 16 }
+        { name: "Privilege AWD (100 kWh)", price: 59490, gross: 100, chem: "NMC", range: 558, layout: "AWD", kw: 475, nm: 710, dc: 480, t: 16 }
       ] }
   ]
 });
@@ -177,8 +177,8 @@ EVDB.brand({
       notes: "In Deutschland seit August 2026 (ab 19.990 €), Ausstattungen Pro, Max und Ultra; Max und Ultra technisch gleich. Hinterradantrieb, V2L bis 3,3 kW, AC-Laden auf 6,6 kW begrenzt.",
       d: { layout: "RWD", nm: 150, motor: "PSM", ac: 6.6, t: 26 },
       variants: [
-        { name: "Pro (35,35 kWh)", net: 34.28, gross: 35.35, chem: "LFP", range: 252, cons: 15.9, kw: 60, dc: 60 },
-        { name: "Max / Ultra (47,14 kWh)", net: 45.72, gross: 47.14, range: 345, cons: 15.5, kw: 85, dc: 80 }
+        { name: "Pro (35,35 kWh)", price: 19990, net: 34.28, gross: 35.35, chem: "LFP", range: 252, cons: 15.9, kw: 60, dc: 60 },
+        { name: "Max / Ultra (47,14 kWh)", price: 23990, net: 45.72, gross: 47.14, range: 345, cons: 15.5, kw: 85, dc: 80 }
       ] },
     { name: "Starray EM-i", type: "PHEV", seg: "Kompakt-SUV", platform: "GEA", since: 2025, arch: "400 V", hybrid: "seriell-parallel: Hybridgetriebe mit einem Direktgang (überwiegend serieller Betrieb)",
       variants: [{ name: "EM-i (18,4 kWh)", gross: 18.4, chem: "LFP", range: 83, layout: "FWD", kw: 160, motor: "PSM", ice: "1.5 Vierzylinder-Sauger, 73 kW", gearbox: "1-Gang-DHT", ac: 6.6, dc: 30 }] }

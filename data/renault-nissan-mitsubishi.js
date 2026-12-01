@@ -47,7 +47,7 @@ EVDB.brand({
   warranty: { vehicle: "3 Jahre / 100.000 km (Dacia Zen bis 7 Jahre / 150.000 km bei Wartung im Netz)", hv: "8 Jahre / 120.000 km (Spring)", rust: "6 Jahre" },
   models: [
     { name: "Spring (2. Generation)", type: "BEV", seg: "Kleinstwagen", platform: "AmpR Small (RG-EV, wie Twingo)", since: 2026, arch: "400 V", notes: "Seit September 2026 bestellbar (ab 17.900 €), erste Auslieferungen Ende 2026; gebaut in Slowenien statt China. Serienmäßig 6,6 kW AC; Power-Paket mit 11 kW AC, 50 kW DC und V2L. Verbrauch 12,7 kWh/100 km.",
-      variants: [{ name: "Electric 80 (27,5 kWh)", net: 27.5, gross: 29, chem: "LFP", range: 250, cons: 12.7, layout: "FWD", kw: 60, nm: 175, ac: 6.6, dc: 50, t: 30 }] },
+      variants: [{ name: "Electric 80 (27,5 kWh)", price: 17900, net: 27.5, gross: 29, chem: "LFP", range: 250, cons: 12.7, layout: "FWD", kw: 60, nm: 175, ac: 6.6, dc: 50, t: 30 }] },
     { name: "Spring (1. Generation)", type: "BEV", seg: "Kleinstwagen", platform: "CMF-A", since: 2021, arch: "400 V", notes: "Gebaut in China (Dongfeng). Modelljahr 2026 mit LFP-Batterie und stärkeren Motoren. Wird durch die 2. Generation abgelöst.",
       d: { layout: "FWD", motor: "PSM", ac: 7 },
       variants: [
@@ -79,7 +79,7 @@ EVDB.brand({
   warranty: { vehicle: "3 Jahre / 100.000 km", hv: "8 Jahre / 160.000 km (Kapazitätsgarantie)", drive: "5 Jahre / 100.000 km auf EV-Komponenten" },
   models: [
     { name: "Pixo", type: "BEV", seg: "Kleinstwagen", platform: "AmpR Small (RG-EV, wie Renault Twingo)", since: 2027, arch: "400 V", notes: "Technikbruder des Renault Twingo E-Tech, erstes Nissan-Elektroauto mit LFP-Batterie. Bestellbar seit 03.11.2026 (ab 19.990 €), Auslieferung ab Anfang 2027. DC 15–80 % in 28 min laut Nissan; Höchstgeschwindigkeit 130 km/h.",
-      variants: [{ name: "60 kW (27,5 kWh)", net: 27.5, gross: 29, chem: "LFP", range: 259, cons: 12.4, layout: "FWD", kw: 60, nm: 175, ac: 11, dc: 50 }] },
+      variants: [{ name: "60 kW (27,5 kWh)", price: 19990, net: 27.5, gross: 29, chem: "LFP", range: 259, cons: 12.4, layout: "FWD", kw: 60, nm: 175, ac: 11, dc: 50 }] },
     { name: "Micra (6. Generation)", type: "BEV", seg: "Kleinwagen", platform: "AmpR Small", since: 2025, arch: "400 V", notes: "Technikbruder des Renault 5, gebaut in Douai.",
       d: { chem: "NMC", cellMaker: "AESC", layout: "FWD", motor: "EESM", motorMaker: "Renault (Cléon)", ac: 11 },
       variants: [{ name: "90 kW (40 kWh)", net: 40, range: 317, kw: 90, nm: 225, dc: 80 }, { name: "110 kW (52 kWh)", net: 52, range: 416, kw: 110, nm: 245, dc: 100 }] },

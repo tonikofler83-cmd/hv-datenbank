@@ -25,7 +25,7 @@ EVDB.brand({
       notes: "Seit 13.10.2026 in Deutschland bestellbar (ab 74.600 €), erste Auslieferungen Dezember 2026; Montage bei Magna in Graz. NCM-Batterie mit 110 kWh (brutto), Ladeleistung bis 540 kW, V2L bis 6 kW, Anhängelast 2 t. Verbrauch vorläufig 21,1–22,5 kWh/100 km, WLTP-Homologation noch offen.",
       d: { chem: "NCM", gross: 110, dc: 540, t: 12 },
       variants: [
-        { name: "RWD Long Range Ultra (7 Sitze)", range: 591, layout: "RWD", kw: 270 },
+        { name: "RWD Long Range Ultra (7 Sitze)", price: 74600, range: 591, layout: "RWD", kw: 270 },
         { name: "AWD Performance Ultra (6/7 Sitze)", range: 553, layout: "AWD", kw: 430, nm: 695 }
       ] },
     { name: "P7+", type: "BEV", seg: "Obere Mittelklasse (Fastback)", platform: "SEPA 2.0", since: 2026, arch: "800 V",
@@ -38,7 +38,7 @@ EVDB.brand({
       ] },
     { name: "L03 (Mona)", type: "BEV", seg: "Kompakt-SUV", since: 2026, arch: "400 V",
       notes: "Preislich ab 38.600 € genannt, Europa-Markteinführung 2026 laut Fachmedien; Batterie, Reichweite und Ladewerte für Europa noch nicht belegt (Fachmedien nennen 520 km, uneinheitlich).",
-      variants: [{ name: "Base", chem: "LFP", kw: 183 }] },
+      variants: [{ name: "Base", price: 38600, chem: "LFP", kw: 183 }] },
     { name: "X9", type: "BEV", seg: "Großraum-Van", platform: "SEPA 2.0", since: 2026, status: "planned", arch: "800 V", notes: "7-Sitzer mit Hinterradlenkung; Europa-Einführung in einzelnen Märkten angekündigt.", variants: [] }
   ]
 });

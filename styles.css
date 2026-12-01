@@ -21,11 +21,16 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 "Se
 a { color: var(--accent); }
 .muted { color: var(--muted); }
 
-.top { background: var(--head); color: var(--on-head); padding: 14px 0; }
-.top .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; }
-.logo { color: var(--on-head); text-decoration: none; font-size: 20px; font-weight: 700; }
-.logo span { font-weight: 400; font-size: 14px; opacity: .7; margin-left: 8px; }
+.top { background: var(--head); color: var(--on-head); padding: 12px 0; padding-top: calc(12px + env(safe-area-inset-top, 0px)); }
+.top .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; }
+.logo { color: var(--on-head); text-decoration: none; font-size: 20px; font-weight: 700; display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.logo img { width: 32px; height: 32px; border-radius: 8px; }
+.logo span { font-weight: 400; font-size: 14px; opacity: .7; }
+.topright { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .stats { font-size: 13px; opacity: .8; }
+button.install { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 600; padding: 6px 12px; }
+.ioshint { background: var(--accent-soft); color: var(--text); font-size: 14px; padding: 8px 0; }
+.ioshint button { float: right; padding: 0 8px; border: 0; background: transparent; }
 
 .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 14px 0; position: sticky; top: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 5; border-bottom: 1px solid var(--line); }
 .toolbar input[type=search] { flex: 1 1 280px; padding: 9px 12px; }
@@ -92,4 +97,26 @@ table.all tbody tr:hover { background: var(--accent-soft); }
 table.all td.num { text-align: right; font-variant-numeric: tabular-nums; }
 .tablebar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 10px; flex-wrap: wrap; }
 
-footer { color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--line); padding: 14px 0 30px; }
+footer { color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--line); padding: 14px 0 calc(30px + env(safe-area-inset-bottom, 0px)); }
+
+/* Handy: Werkzeugleiste kompakter und nicht klebend, Tabellen lesbar */
+@media (max-width: 700px) {
+  body { font-size: 14.5px; }
+  .wrap { padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px)); }
+  .logo { font-size: 18px; }
+  .logo span { display: none; }
+  .stats { font-size: 12px; }
+  .toolbar { position: static; gap: 8px; }
+  .toolbar input[type=search] { flex-basis: 100%; }
+  .toolbar select { flex: 1 1 calc(50% - 4px); min-width: 0; }
+  .views { margin-left: 0; width: 100%; }
+  .views a { flex: 1; text-align: center; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+  .bcard { padding: 10px 12px; }
+  .bcard .sub { min-height: 0; }
+  table.spec td:first-child { width: auto; white-space: normal; min-width: 130px; }
+  details.model summary { padding: 10px 12px; }
+  .mbody { padding: 0 10px 12px; }
+  dl.kv { grid-template-columns: 1fr; gap: 0; }
+  dl.kv dd { margin-bottom: 6px; }
+}

@@ -36,6 +36,24 @@ Zuletzt geprüft (30.11.2026): hyundai-kia.js (nur Staria Elektro, Kia EV2, Niro
 
 Nächste drei Dateien: toyota-lexus.js, tesla-ford-usa.js, japan-weitere.js (hyundai-kia.js und geely-gruppe.js gründlich wiederholen, ebenso stellantis.js und renault-nissan-mitsubishi.js sowie vw-konzern.js, bmw-group.js, mercedes.js, sonstige-exoten.js, byd-saic.js und china-weitere.js bei Gelegenheit gründlicher wiederholen)
 
+## 2026-12-01 – App-Überarbeitung, Handy-App, Listenpreise (auf Zuruf)
+
+### App
+- Neues Feld `price` (Listenpreis Deutschland, UVP ab, inkl. MwSt.) im Schema; Anzeige in den Modellkarten („ab … €“), in den Datenblättern, als Spalte „Preis ab“ in der Vergleichstabelle (sortierbar), im CSV-Export und als Preisfilter (bis 30.000 / 30–50.000 / 50–80.000 / über 80.000 €; nur Varianten mit Preisangabe).
+- Installierbare Handy-App (PWA): `manifest.webmanifest`, Service Worker `sw.js` (offline nutzbar, Daten werden online immer frisch geladen), `pwa.js` mit Installationsknopf (Android/Chrome/Edge) bzw. Hinweis für iPhone/iPad; Logo `icons/logo.svg` und Icons in 32/180/192/512 px (inkl. maskable).
+- Code: Datendateien werden parallel geladen (Reihenfolge bleibt erhalten), Suche entprellt, Zahlenformatierer zwischengespeichert, Modell-Anker ohne Leer-/Sonderzeichen, Typ-Chips als Buttons (Tastatur/Screenreader), Mobil-Layout (kompakte Werkzeugleiste, lesbare Datenblätter, Safe-Area für iPhone).
+- Quellenangaben im Fuß aktualisiert (ADAC Autokatalog und Fachmedien ergänzt, Link zum Änderungsprotokoll); SCHEMA.md um Preisregeln und Quellenhinweise ergänzt.
+
+### Listenpreise (UVP Deutschland, ab)
+- Hyundai STARIA Elektro 57.450 €, IONIQ 3 42 kWh 28.950 €: https://www.hyundai.news/de/articles/press-releases/hyundai-staria-elektro-bestellstart.html , https://ecomento.de/rubrik/fahrzeugangebot/neue-modelle/page/2/?antrieb=elektroauto
+- Kia EV2 42,2 kWh 26.600 €: https://ev-database.org/car/3490/Kia-EV2-422-kWh
+- Volvo EX40 P5 47.490 €, P5 Long Range 53.090 €, P8 Performance AWD 60.590 €: https://www.electrive.net/2026/09/11/volvo-ex40-neues-facelift-ist-ab-47-490-euro-bestellbar/
+- Zeekr 7GT RWD 47.990 €, Privilege AWD 59.490 €: https://www.electrive.net/2026/01/12/bestellstart-zeekr-ruft-fuer-neuen-elektro-kombi-7gt-ab-48-000-euro-auf/ , https://ev-database.org/de/pkw/3430/Zeekr-7GT-Privilege-AWD
+- Geely E2 Pro 19.990 €, Max 23.990 €: https://www.electrive.net/2026/08/08/eauto-geely-e2-ab-19-990-euro/
+- VW ID. Tiguan Pure 42.695 €: https://vision-mobility.de/elektroauto/kompaktklasse/volkswagen-id-tiguan-pure-voll-elektrisch-42695-euro-reichweite-355-km-190-ps-bestellbar-395027.html
+- Audi A2 e-tron 125 kW 38.200 €, Škoda Peaq 60 49.900 €, BMW iX5 60 xDrive 102.800 €, Mercedes GLA 200 48.599,60 €, Dacia Spring Electric 80 17.900 €, Nissan Pixo 19.990 €, Range Rover Electric EV450 120.400 €, Ferrari Luce 550.000 €, Xpeng G9L 74.600 €, Xpeng L03 38.600 €: Quellen jeweils in den früheren Einträgen dieses Protokolls (Bestellstart-Meldungen).
+- Offen: Listenpreise der übrigen rund 330 Modelle; künftig je Lauf mit der Rotationsprüfung ergänzen. Nicht eingetragen wegen widersprüchlicher Angaben: Zeekr 7GT Long Range RWD (50.990 / 52.990 / 53.490 €); firstev-Preise mit * (Annahmen).
+
 ## 2026-11-30 – Monatslauf (Rotationsdateien: hyundai-kia.js, toyota-lexus.js, geely-gruppe.js) – nur teilweise
 
 ### Teil A – Neuigkeiten
