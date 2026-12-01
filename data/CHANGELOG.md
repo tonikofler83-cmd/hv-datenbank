@@ -34,7 +34,31 @@ Zuletzt geprüft (23.11.2026): stellantis.js (nur Peugeot E-308, Citroën ë-C5 
 
 Zuletzt geprüft (30.11.2026): hyundai-kia.js (nur Staria Elektro, Kia EV2, Niro EV) und geely-gruppe.js (nur Volvo EX40, Zeekr 7GT, Geely E2, smart #2) – nur teilweise; toyota-lexus.js nicht geprüft.
 
-Nächste drei Dateien: toyota-lexus.js, tesla-ford-usa.js, japan-weitere.js (hyundai-kia.js und geely-gruppe.js gründlich wiederholen, ebenso stellantis.js und renault-nissan-mitsubishi.js sowie vw-konzern.js, bmw-group.js, mercedes.js, sonstige-exoten.js, byd-saic.js und china-weitere.js bei Gelegenheit gründlicher wiederholen)
+Nächste drei Dateien: toyota-lexus.js, tesla-ford-usa.js, sonstige-exoten.js (japan-weitere.js, geely-gruppe.js und china-weitere.js am 01.12.2026 nachgeholt, aber nur teilweise; hyundai-kia.js und geely-gruppe.js gründlich wiederholen, ebenso stellantis.js und renault-nissan-mitsubishi.js sowie vw-konzern.js, bmw-group.js, mercedes.js, sonstige-exoten.js, byd-saic.js und china-weitere.js bei Gelegenheit gründlicher wiederholen)
+
+## 2026-12-01 – Cloud-Lauf Nachholung A
+
+Geprüft: geely-gruppe.js, japan-weitere.js, china-weitere.js (Schwerpunkt Listenpreise, UVP Deutschland inkl. MwSt., Grundpreis). 27 neue Preise, 1 Variante ergänzt, 1 Modell entfernt. Syntaxprüfung bestanden (71 Marken, 349 Modelle, 320 Preise, alle Varianten mit layout).
+### geely-gruppe.js
+- Volvo EX60: P6 62.990 €, P10 AWD 65.990 €, P12 AWD 71.990 € (Plus-Ausstattung). Quellen: https://www.autobild.de/marken-modelle/volvo/ex60/ , https://www.carwow.de/volvo/ex60
+- Polestar 3 Rear Motor 78.900 €. Quelle: https://www.polestar.com/de/configure/
+- Polestar 4 Long Range Single Motor 61.900 € (Coupé). Quelle: https://www.polestar.com/de/offers/private/polestar-4-coupe/
+### japan-weitere.js
+- Mazda6e 68,8 kWh 44.900 € (https://ecomento.de/2025/03/19/mazda6e-ab-april-fuer-44900-euro-bestellbar/); Mazda CX-6e 49.990 € (https://ecomento.de/2026/09/04/mazda-cx-6e-startet-in-deutschland-ab-49990-euro/)
+- Suzuki e Vitara: 49 kWh 29.990 €, 61 kWh 2WD 36.490 €, 61 kWh Allgrip-e 39.490 € (jeweils Basisausstattung). Quellen: https://www.electrive.net/2025/12/17/suzuki-e-vitara-startet-bei-29-990-euro/ , https://www.autohaus.de/nachrichten/autohandel/bestellstart-suzuki-e-vitara-drei-antriebe-drei-ausstattungen-fuenf-preise-3751098
+- Subaru Uncharted FWD 43.490 €, AWD 47.990 € (https://www.autobild.de/marken-modelle/subaru/uncharted/); Solterra 45.990 € (https://www.mobiflip.de/?p=475926); E-Outback 51.990 € (https://www.auto-motor-und-sport.de/elektroauto/ , Grundausstattung Trend).
+- **Honda e:Ny1 entfernt**: in Deutschland seit April 2026 nicht mehr konfigurierbar, nur Restbestände. Quellen: https://ecomento.de/2026/04/16/honda-eny1-in-deutschland-nicht-mehr-konfigurierbar/ , https://insideevs.de/news/793116/honda-e:ny1-elektrosuv-ausgelaufen/
+### china-weitere.js
+- Xpeng L03 (Mona): Antriebsart ergänzt (RWD, 180 kW); Variante „Base“ präzisiert als RWD Long Range (71,2 kWh, 520 km WLTP, 38.600 €); neue Variante RWD Standard Range (58,3 kWh, 445 km, 35.600 €). Quellen: https://ecomento.de/2026/07/16/xpeng-l03-ab-35600-euro-bestellbar/ , https://www.electrive.net/2026/07/16/weltpremiere-xpeng-l03-spitzen-ladeleistung-zum-schnaeppchen-preis/
+- Xpeng P7+: 46.600 / 49.600 / 53.600 € (https://ecomento.de/2026/01/09/xpeng-stellt-elektroauto-limousine-p7-plus-fuer-europa-vor/ , https://www.autobild.de/marken-modelle/xpeng/p7plus/); G6 Long Range 47.600 € (https://www.xpeng.com/de/news/0197f5ede48c97e8d9368a02811e004b); G9L AWD Performance Ultra (6 Sitze) 79.600 € (https://ev-database.org/de/pkw/3840/XPENG-G9L-AWD-Performance , https://www.electrive.net/2026/10/13/xpeng-g9l-74600-euro/)
+- Jaecoo 5 EV 32.400 € (https://insideevs.de/news/812847/jaecoo-5-ev-preise-daten/ , https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaecoo/jaecoo-5/)
+- Deepal S07 44.990 €; S05 RWD 38.990 €, S05 AWD 44.990 € (https://www.auto-motor-und-sport.de/elektroauto/elektro-suv-changan-deepal-s05-guenstiger-gegner-fuer-den-vw-id-4/ , https://de.motor1.com/news/785672/changan-neuheiten-2026-ueberblick/)
+### Offen
+- Xpeng G6 Standard Range und AWD Performance, G9 (Preise widersprüchlich/ohne belastbare Quelle); P7+-Preise stammen aus Fachmedien, nicht aus Herstellerliste.
+- Zeekr 7X: Facelift MY2027 bestellbar (54.990 / 59.990 / 66.990 €, Auslieferung Q1 2027), Zuordnung zu den Datenbankvarianten und neue Technikdaten ungeklärt; Zeekr X/001, 7GT Long Range ohne belastbaren Preis.
+- smart #1/#3/#5 (Preise MY2027 widersprüchlich), Polestar 2 (57.690 € nur Konfigurator-Ab-Preis, Variante unklar), Lynk & Co 02, Lotus Eletre/Emeya, Omoda 5 EV (34.900 vs. 36.900 €), Hongqi, GAC Aion (Deutschlandstart unklar), Ora 03/07 (Status unklar).
+- Geely EX5 heißt in Europa offenbar E5 (68 kWh, bis 475 km WLTP, 37.990–42.990 €); Daten der Datenbank (60,2 kWh, 430 km) müssen anhand der Herstellerdaten überarbeitet werden (https://insideevs.de/news/792086/geely-e5-elektrosuv-daten-preise/).
+- Honda, Mazda-Hybride, Subaru, Suzuki-Hybride, Lexus-ähnliche HEV/PHEV-Preise nicht geprüft.
 
 ## 2026-12-01 – Sonderlauf Listenpreise und Datenprüfung (auf Zuruf, Testlauf bis 90 % des 5-Stunden-Limits)
 

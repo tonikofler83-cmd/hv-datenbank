@@ -11,7 +11,7 @@ EVDB.brand({
       d: { chem: "LFP", pack: "Cell-to-Body", motor: "PSM", ac: 11 },
       variants: [
         { name: "Standard Range RWD (68,5 kWh)", net: 67.8, gross: 68.5, range: 480, layout: "RWD", kw: 185, nm: 440, dc: 382 },
-        { name: "Long Range RWD (80,8 kWh)", net: 80.8, range: 525, layout: "RWD", kw: 218, nm: 440, dc: 451, t: 12 },
+        { name: "Long Range RWD (80,8 kWh)", price: 47600, net: 80.8, range: 525, layout: "RWD", kw: 218, nm: 440, dc: 451, t: 12 },
         { name: "AWD Performance (80,8 kWh)", net: 80.8, range: 510, layout: "AWD", kw: 358, nm: 660, dc: 451, t: 12 }
       ] },
     { name: "G9 (Überarbeitung 2025)", type: "BEV", seg: "Oberklasse-SUV", platform: "SEPA (Edward)", since: 2023, arch: "800 V", notes: "800 V, Luftfederung; Überarbeitung 2025 mit 5C-LFP-Batterien.",
@@ -26,19 +26,22 @@ EVDB.brand({
       d: { chem: "NCM", gross: 110, dc: 540, t: 12 },
       variants: [
         { name: "RWD Long Range Ultra (7 Sitze)", price: 74600, range: 591, layout: "RWD", kw: 270 },
-        { name: "AWD Performance Ultra (6/7 Sitze)", range: 553, layout: "AWD", kw: 430, nm: 695 }
+        { name: "AWD Performance Ultra (6/7 Sitze)", price: 79600, range: 553, layout: "AWD", kw: 430, nm: 695 }
       ] },
     { name: "P7+", type: "BEV", seg: "Obere Mittelklasse (Fastback)", platform: "SEPA 2.0", since: 2026, arch: "800 V",
       notes: "Europa-Start April 2026, Montage bei Magna in Graz. Netto-/Bruttowerte der Batterie laut InsideEVs (61,1/61,7 und 74,9/76,8 kWh), nicht einheitlich belegt.",
       d: { chem: "LFP" },
       variants: [
-        { name: "Standard Range RWD (61 kWh)", net: 61.1, gross: 61.7, range: 455, layout: "RWD", kw: 180, nm: 450, dc: 350 },
-        { name: "Long Range RWD (75 kWh)", net: 74.9, gross: 76.8, range: 530, layout: "RWD", kw: 230, nm: 450, dc: 446, t: 12 },
-        { name: "AWD Performance (75 kWh)", net: 74.9, gross: 76.8, range: 500, layout: "AWD", kw: 370, nm: 670, dc: 446, t: 12 }
+        { name: "Standard Range RWD (61 kWh)", price: 46600, net: 61.1, gross: 61.7, range: 455, layout: "RWD", kw: 180, nm: 450, dc: 350 },
+        { name: "Long Range RWD (75 kWh)", price: 49600, net: 74.9, gross: 76.8, range: 530, layout: "RWD", kw: 230, nm: 450, dc: 446, t: 12 },
+        { name: "AWD Performance (75 kWh)", price: 53600, net: 74.9, gross: 76.8, range: 500, layout: "AWD", kw: 370, nm: 670, dc: 446, t: 12 }
       ] },
     { name: "L03 (Mona)", type: "BEV", seg: "Kompakt-SUV", since: 2026, arch: "400 V",
-      notes: "Preislich ab 38.600 € genannt, Europa-Markteinführung 2026 laut Fachmedien; Batterie, Reichweite und Ladewerte für Europa noch nicht belegt (Fachmedien nennen 520 km, uneinheitlich).",
-      variants: [{ name: "Base", price: 38600, chem: "LFP", kw: 183 }] },
+      notes: "In Deutschland seit Juli 2026 bestellbar: Standard Range ab 35.600 €, Long Range ab 38.600 €; Hinterradantrieb, LFP. Batteriekapazität netto/brutto und Ladewerte noch nicht einheitlich belegt.",
+      variants: [
+        { name: "RWD Standard Range (58,3 kWh)", price: 35600, chem: "LFP", range: 445, layout: "RWD" },
+        { name: "RWD Long Range (71,2 kWh)", price: 38600, chem: "LFP", range: 520, layout: "RWD", kw: 183 }
+      ] },
     { name: "X9", type: "BEV", seg: "Großraum-Van", platform: "SEPA 2.0", since: 2026, status: "planned", arch: "800 V", notes: "7-Sitzer mit Hinterradlenkung; Europa-Einführung in einzelnen Märkten angekündigt.", variants: [] }
   ]
 });
@@ -93,7 +96,7 @@ EVDB.brand({
     { name: "Omoda 5 EV (E5)", type: "BEV", seg: "Kompakt-SUV", since: 2024, arch: "400 V",
       variants: [{ name: "E5 (61 kWh)", gross: 61, chem: "LFP", range: 430, layout: "FWD", kw: 150, nm: 340, motor: "PSM", ac: 11, dc: 80 }] },
     { name: "Jaecoo 5 EV (E5)", type: "BEV", seg: "Kompakt-SUV", since: 2025, arch: "400 V",
-      variants: [{ name: "E5 (61 kWh)", gross: 61, chem: "LFP", range: 400, layout: "FWD", kw: 155, nm: 288, motor: "PSM", ac: 11, dc: 130 }] },
+      variants: [{ name: "E5 (61 kWh)", price: 32400, gross: 61, chem: "LFP", range: 400, layout: "FWD", kw: 155, nm: 288, motor: "PSM", ac: 11, dc: 130 }] },
     { name: "Jaecoo 7 SHS / Omoda 7 SHS", type: "PHEV", seg: "Kompakt-SUV", since: 2025, arch: "400 V", hybrid: SHS,
       variants: [{ name: "1.5 TGDI SHS (18,3 kWh)", gross: 18.3, chem: "LFP", range: 90, layout: "FWD", kw: 150, nm: 310, motor: "PSM", ice: "1.5 Vierzylinder-Turbo (Miller), 105 kW", sysKw: 205, gearbox: "1-Gang-DHT", ac: 6.6, dc: 40 }] },
     { name: "Omoda 9 SHS", type: "PHEV", seg: "Mittelklasse-SUV", since: 2025, arch: "400 V", hybrid: SHS + "; 3-Gang-DHT und zusätzliche E-Maschine hinten (Allrad)",
@@ -152,9 +155,9 @@ EVDB.brand({
   note: "Europa-Start 2025 (u. a. Norwegen, Deutschland, Großbritannien, Niederlande).",
   models: [
     { name: "Deepal S07", type: "BEV", seg: "Mittelklasse-SUV", platform: "EPA1", since: 2025, arch: "400 V",
-      variants: [{ name: "S07 RWD (80 kWh)", gross: 80, chem: "NMC", range: 475, layout: "RWD", kw: 160, nm: 320, motor: "PSM", ac: 11, dc: 92 }] },
+      variants: [{ name: "S07 RWD (80 kWh)", price: 44990, gross: 80, chem: "NMC", range: 475, layout: "RWD", kw: 160, nm: 320, motor: "PSM", ac: 11, dc: 92 }] },
     { name: "Deepal S05", type: "BEV", seg: "Kompakt-SUV", platform: "EPA1", since: 2025, arch: "400 V", d: { gross: 68.8, chem: "LFP", motor: "PSM", ac: 11, dc: 150 },
-      variants: [{ name: "S05 RWD", range: 485, layout: "RWD", kw: 200, nm: 290 }, { name: "S05 AWD", range: 445, layout: "AWD", kw: 320, nm: 502 }] },
+      variants: [{ name: "S05 RWD", price: 38990, range: 485, layout: "RWD", kw: 200, nm: 290 }, { name: "S05 AWD", price: 44990, range: 445, layout: "AWD", kw: 320, nm: 502 }] },
     { name: "Avatr 11 / 12", type: "BEV", seg: "Oberklasse", platform: "CHN (mit Huawei und CATL)", since: 2026, status: "planned", arch: "800 V", notes: "Premium-Marke mit Huawei-Antriebstechnik (DriveONE) und CATL-Batterien; Europa-Start angekündigt.", variants: [] }
   ]
 });

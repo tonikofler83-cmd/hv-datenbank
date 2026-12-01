@@ -7,8 +7,6 @@ EVDB.brand({
   id: "honda", name: "Honda", country: "Japan", group: "Honda Motor Co.",
   warranty: { vehicle: "3 Jahre / 100.000 km", hv: "BEV-Batterie: 8 Jahre / 160.000 km; Hybridkomponenten: 5 Jahre / 100.000 km", rust: "12 Jahre" },
   models: [
-    { name: "e:Ny1", type: "BEV", seg: "Kompakt-SUV", platform: "e:N Architecture F", since: 2023, arch: "400 V",
-      variants: [{ name: "e:Ny1", net: 61.9, gross: 68.8, chem: "NMC", cellMaker: "CATL", range: 412, layout: "FWD", kw: 150, nm: 310, motor: "PSM", ac: 11, dc: 78, t: 45 }] },
     { name: "Jazz / Jazz Crosstar e:HEV", type: "HEV", seg: "Kleinwagen", since: 2020, arch: "ca. 570 V (Batterie 172,8 V)", hybrid: EHEV, d: EH,
       variants: [{ name: "1.5 e:HEV", gross: 0.9, v: 172.8, kw: 90, nm: 253, ice: "1.5 Vierzylinder (Atkinson), 79 kW" }] },
     { name: "HR-V e:HEV", type: "HEV", seg: "Kleinwagen-SUV", since: 2021, arch: "ca. 570 V", hybrid: EHEV, d: EH,
@@ -33,11 +31,11 @@ EVDB.brand({
     { name: "Mazda6e", type: "BEV", seg: "Mittelklasse-Fließheck", platform: "Changan EPA1", since: 2025, arch: "400 V", notes: "Gemeinsam mit Changan entwickelt und in Nanjing gebaut (Basis Deepal L07). Die LFP-Version lädt deutlich schneller als die NMC-Long-Range.",
       d: { layout: "RWD", nm: 320, motor: "PSM", ac: 11 },
       variants: [
-        { name: "68,8 kWh (LFP)", net: 68.8, chem: "LFP", range: 479, kw: 190, dc: 165, t: 24 },
+        { name: "68,8 kWh (LFP)", price: 44900, net: 68.8, chem: "LFP", range: 479, kw: 190, dc: 165, t: 24 },
         { name: "Long Range 80 kWh (NMC)", net: 80, chem: "NMC", range: 552, kw: 180, dc: 90, t: 47 }
       ] },
     { name: "CX-6e", type: "BEV", seg: "Mittelklasse-SUV", platform: "Changan EPA1", since: 2026, arch: "400 V", notes: "SUV-Ableger des Mazda6e (Basis Deepal S07), Europa-Start 2026.",
-      variants: [{ name: "78 kWh (LFP)", net: 78, chem: "LFP", range: 484, layout: "RWD", kw: 190, nm: 290, motor: "PSM", ac: 11, dc: 195, t: 24 }] },
+      variants: [{ name: "78 kWh (LFP)", price: 49990, net: 78, chem: "LFP", range: 484, layout: "RWD", kw: 190, nm: 290, motor: "PSM", ac: 11, dc: 195, t: 24 }] },
     { name: "CX-60 / CX-80 Plug-in-Hybrid", type: "PHEV", seg: "Mittelklasse-SUV / 7-Sitzer", platform: "Large Product Group (Längsmotor)", since: 2022, arch: "355 V",
       hybrid: "parallel (P2): E-Maschine zwischen Verbrenner und 8-Gang-Automatik (Lamellenkupplung statt Wandler), mechanischer Allrad",
       variants: [{ name: "e-Skyactiv PHEV AWD", gross: 17.8, v: 355, chem: "NMC", cellMaker: "Panasonic", range: 63, layout: "AWD", kw: 129, nm: 270, motor: "PSM", ice: "2.5 Vierzylinder-Sauger, 141 kW", sysKw: 241, gearbox: "8-Gang-Automatik", ac: 7.2 }] },
@@ -57,11 +55,11 @@ EVDB.brand({
   note: "Die e-Boxer-Modelle (118 V, 12 kW) zählen als Mildhybride und sind hier nicht aufgeführt.",
   models: [
     { name: "Solterra (Überarbeitung 2025)", type: "BEV", seg: "Mittelklasse-SUV", platform: "e-Subaru Global Platform (e-TNGA)", since: 2022, arch: "400 V", notes: "Technikbruder des Toyota bZ4X, permanenter Allrad mit zwei eAxles.", d: SUBD,
-      variants: [{ name: "AWD (73,1 kWh)", gross: 73.1, v: 355, range: 500, layout: "AWD", kw: 252 }] },
+      variants: [{ name: "AWD (73,1 kWh)", price: 45990, gross: 73.1, v: 355, range: 500, layout: "AWD", kw: 252 }] },
     { name: "Uncharted", type: "BEV", seg: "Kompakt-SUV-Coupé", platform: "e-TNGA", since: 2026, arch: "400 V", notes: "Technikbruder des Toyota C-HR+.", d: SUBD,
-      variants: [{ name: "FWD (77 kWh)", gross: 77, range: 585, layout: "FWD", kw: 165 }, { name: "AWD (77 kWh)", gross: 77, range: 525, layout: "AWD", kw: 252 }] },
+      variants: [{ name: "FWD (77 kWh)", price: 43490, gross: 77, range: 585, layout: "FWD", kw: 165 }, { name: "AWD (77 kWh)", price: 47990, gross: 77, range: 525, layout: "AWD", kw: 252 }] },
     { name: "E-Outback (Trailseeker)", type: "BEV", seg: "Mittelklasse-Kombi-SUV", platform: "e-TNGA", since: 2026, arch: "400 V", notes: "Technikbruder des Toyota bZ4X Touring.", d: SUBD,
-      variants: [{ name: "AWD (74,7 kWh)", gross: 74.7, range: 500, layout: "AWD", kw: 280 }] }
+      variants: [{ name: "AWD (74,7 kWh)", price: 51990, gross: 74.7, range: 500, layout: "AWD", kw: 280 }] }
   ]
 });
 
@@ -72,9 +70,9 @@ EVDB.brand({
     { name: "e Vitara", type: "BEV", seg: "Kleinwagen-SUV", platform: "Heartect-e", since: 2025, arch: "400 V", notes: "Erstes Elektroauto der Marke, gebaut in Gujarat (Indien). Allrad „Allgrip-e“ mit zweiter eAxle hinten.",
       d: { chem: "LFP", cellMaker: "FinDreams (BYD)", motor: "PSM", motorMaker: "BluE Nexus eAxle", ac: 11, dc: 70, t: 45 },
       variants: [
-        { name: "49 kWh 2WD", gross: 49, range: 344, layout: "FWD", kw: 106, nm: 193 },
-        { name: "61 kWh 2WD", gross: 61, range: 426, layout: "FWD", kw: 128, nm: 193 },
-        { name: "61 kWh Allgrip-e", gross: 61, range: 395, layout: "AWD", kw: 135, nm: 307 }
+        { name: "49 kWh 2WD", price: 29990, gross: 49, range: 344, layout: "FWD", kw: 106, nm: 193 },
+        { name: "61 kWh 2WD", price: 36490, gross: 61, range: 426, layout: "FWD", kw: 128, nm: 193 },
+        { name: "61 kWh Allgrip-e", price: 39490, gross: 61, range: 395, layout: "AWD", kw: 135, nm: 307 }
       ] },
     { name: "Vitara / S-Cross 1.5 Hybrid (140 V)", type: "HEV", seg: "Kleinwagen-SUV", since: 2022, arch: "140 V",
       hybrid: "parallel: E-Maschine (MGU) am automatisierten 6-Gang-Schaltgetriebe (AGS), füllt die Zugkraftunterbrechung",

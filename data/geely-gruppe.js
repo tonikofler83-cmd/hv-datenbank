@@ -30,9 +30,9 @@ EVDB.brand({
       notes: "SPA3: 800 V, Cell-to-Body-Batterie, Megacasting im Heck, selbst entwickelte E-Maschinen, zentrale Rechnerarchitektur (HuginCore). Gebaut in Torslanda.",
       d: { chem: "NMC", pack: "Cell-to-Body", motor: "PSM", ac: 11 },
       variants: [
-        { name: "P6 (RWD)", net: 80, gross: 83, range: 620, layout: "RWD", kw: 275, dc: 320 },
-        { name: "P10 AWD", net: 91, gross: 95, range: 660, layout: "AWD", kw: 375, dc: 370 },
-        { name: "P12 AWD", net: 112, gross: 117, range: 810, layout: "AWD", kw: 500, dc: 370 }
+        { name: "P6 (RWD)", price: 62990, net: 80, gross: 83, range: 620, layout: "RWD", kw: 275, dc: 320 },
+        { name: "P10 AWD", price: 65990, net: 91, gross: 95, range: 660, layout: "AWD", kw: 375, dc: 370 },
+        { name: "P12 AWD", price: 71990, net: 112, gross: 117, range: 810, layout: "AWD", kw: 500, dc: 370 }
       ] },
     { name: "ES90", type: "BEV", seg: "Obere Mittelklasse", platform: "SPA2", since: 2025, arch: "800 V", notes: "Erster Volvo mit 800 V. Gebaut in Chengdu.",
       d: { chem: "NMC", cellMaker: "CATL", motor: "PSM", ac: 11 },
@@ -71,13 +71,13 @@ EVDB.brand({
     { name: "Polestar 3", type: "BEV", seg: "Oberklasse-SUV", platform: "SPA2", since: 2024, arch: "800 V", notes: "Zum Start 400 V (111 kWh, DC 250 kW); ab Modelljahr 2026 800 V mit neuen Batterien und selbst entwickelter PSM hinten.",
       d: { chem: "NMC", cellMaker: "CATL", motor: "PSM", ac: 11 },
       variants: [
-        { name: "Rear Motor (MJ 2026)", gross: 92, range: 604, layout: "RWD", kw: 245, dc: 310 },
+        { name: "Rear Motor (MJ 2026)", price: 78900, gross: 92, range: 604, layout: "RWD", kw: 245, dc: 310 },
         { name: "Dual Motor (MJ 2026)", gross: 106, range: 635, layout: "AWD", kw: 400, dc: 350, t: 22 },
         { name: "Performance (MJ 2026)", gross: 106, range: 593, layout: "AWD", kw: 500, dc: 350 }
       ] },
     { name: "Polestar 4", type: "BEV", seg: "SUV-Coupé", platform: "SEA", since: 2024, arch: "400 V", notes: SEA + " Ohne Heckscheibe (Kamera-Rückspiegel).",
       d: { net: 94, gross: 100, chem: "NMC", cellMaker: "CATL", motor: "PSM", ac: 22, dc: 200, t: 30 },
-      variants: [{ name: "Long Range Single Motor", range: 620, layout: "RWD", kw: 200, nm: 343 }, { name: "Long Range Dual Motor", range: 590, layout: "AWD", kw: 400, nm: 686 }] },
+      variants: [{ name: "Long Range Single Motor", price: 61900, range: 620, layout: "RWD", kw: 200, nm: 343 }, { name: "Long Range Dual Motor", range: 590, layout: "AWD", kw: 400, nm: 686 }] },
     { name: "Polestar 5", type: "BEV", seg: "Gran Turismo (4-Türer)", platform: "PPA (geklebte Aluminiumstruktur)", since: 2025, arch: "800 V",
       notes: "Eigene Plattform mit geklebtem Aluminium-Chassis, selbst entwickelte Heck-PSM, Zellen von SK On.",
       d: { net: 106, gross: 112, chem: "NMC", cellMaker: "SK On", layout: "AWD", motor: "PSM", ac: 11, dc: 350, t: 22 },
