@@ -18,9 +18,9 @@ EVDB.brand({
       notes: "Große Überarbeitung des ID.3 (bestellbar seit 16.04.2026): neuer Heckmotor APP350 (PSM, 350 Nm) statt APP310, Einstiegs- und mittlere Batterie jetzt mit LFP-Zellen (Cell-to-Pack), große Batterie weiter NMC in Modulbauweise. DC-Laden 10–80 % je nach Batterie in ca. 26–29 min. ID.3 GTI (ersetzt den GTX) am 16.09.2026 vorgestellt, Vorverkauf ab Anfang 2027.",
       d: { layout: "RWD", motor: "PSM", motorMaker: "VW Kassel, APP350", ac: 11 },
       variants: [
-        { name: "50 kWh (125 kW)", net: 50, chem: "LFP", range: 417, kw: 125, nm: 350, dc: 105 },
-        { name: "58 kWh (140 kW)", net: 58, chem: "LFP", range: 494, kw: 140, nm: 350, dc: 105 },
-        { name: "79 kWh (170 kW)", net: 79, chem: "NMC", range: 630, kw: 170, nm: 350, dc: 183 },
+        { name: "50 kWh (125 kW)", price: 33995, net: 50, chem: "LFP", range: 417, kw: 125, nm: 350, dc: 105 },
+        { name: "58 kWh (140 kW)", price: 39195, net: 58, chem: "LFP", range: 494, kw: 140, nm: 350, dc: 105 },
+        { name: "79 kWh (170 kW)", price: 44995, net: 79, chem: "NMC", range: 630, kw: 170, nm: 350, dc: 183 },
         { name: "GTI (79 kWh, Vorverkauf ab Anfang 2027)", net: 79, chem: "NMC", range: 601, kw: 240, nm: 545, motorMaker: "VW Kassel, APP550", dc: 183, t: 29 }
       ] },
     { name: "ID. Tiguan", type: "BEV", seg: "Kompakt-SUV", platform: "MEB", since: 2027, arch: "400 V",
@@ -28,8 +28,8 @@ EVDB.brand({
       d: { motor: "PSM", ac: 11 },
       variants: [
         { name: "Pure (58 kWh, Vorabangabe)", price: 42695, net: 58, chem: "LFP", range: 450, layout: "RWD", kw: 140, dc: 105 },
-        { name: "Pro (77 kWh, Vorabangabe)", net: 77, chem: "NMC", range: 600, layout: "RWD", kw: 210, dc: 165, t: 29 },
-        { name: "Pro 4Motion (77 kWh, Vorabangabe)", net: 77, chem: "NMC", range: 560, layout: "AWD", kw: 220, dc: 165, t: 29 }
+        { name: "Pro (77 kWh, Vorabangabe)", price: 51350, net: 77, gross: 82, chem: "NMC", range: 600, layout: "RWD", kw: 210, nm: 545, dc: 165, t: 29 },
+        { name: "Pro 4Motion (77 kWh, Vorabangabe)", price: 53775, net: 77, gross: 82, chem: "NMC", range: 560, layout: "AWD", kw: 220, dc: 165, t: 29 }
       ] },
     { name: "ID.4 / ID.5", type: "BEV", seg: "Kompakt-SUV / SUV-Coupé", platform: "MEB", since: 2021, arch: "400 V", notes: MEB + " Auslaufmodell: wird im Frühjahr 2027 vom ID. Tiguan abgelöst.",
       d: { chem: "NMC", cellMaker: "LG Energy Solution / SK On", motor: "PSM", motorMaker: "VW Kassel, APP550", ac: 11 },
@@ -41,9 +41,9 @@ EVDB.brand({
     { name: "ID.7 / ID.7 Tourer", type: "BEV", seg: "Obere Mittelklasse", platform: "MEB", since: 2023, arch: "400 V", notes: MEB,
       d: { chem: "NMC", motor: "PSM", motorMaker: "VW Kassel, APP550", ac: 11 },
       variants: [
-        { name: "Pro (77 kWh)", net: 77, gross: 82, v: 352, range: 621, layout: "RWD", kw: 210, kwCont: 89, nm: 545, dc: 175 },
-        { name: "Pro S (86 kWh)", net: 86, gross: 91, pack: "13 Module", range: 709, layout: "RWD", kw: 210, kwCont: 89, nm: 545, dc: 200 },
-        { name: "GTX 4Motion (86 kWh)", net: 86, gross: 91, range: 595, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM", dc: 200 }
+        { name: "Pro (77 kWh)", price: 54505, net: 77, gross: 82, v: 352, range: 621, layout: "RWD", kw: 210, kwCont: 89, nm: 545, dc: 175 },
+        { name: "Pro S (86 kWh)", price: 59495, net: 86, gross: 91, pack: "13 Module", range: 709, layout: "RWD", kw: 210, kwCont: 89, nm: 545, dc: 200 },
+        { name: "GTX 4Motion (86 kWh)", price: 63835, net: 86, gross: 91, range: 595, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM", dc: 200 }
       ] },
     { name: "ID. Buzz", type: "BEV", seg: "Van / Bus", platform: "MEB", since: 2022, arch: "400 V", notes: MEB,
       d: { chem: "NMC", motor: "PSM", motorMaker: "VW Kassel, APP550", ac: 11 },
@@ -56,18 +56,18 @@ EVDB.brand({
       notes: "Erste MEB+-Generation mit Frontantrieb, Cell-to-Pack-Batterie mit Konzern-Einheitszelle (PowerCo, prismatisch), neuer Frontmotor APP290 mit 1-Gang-Getriebe. Vehicle-to-Load serienmäßig bis 3,6 kW. Auslieferung seit September 2026.",
       d: { layout: "FWD", motor: "PSM", motorMaker: "VW, APP290", cellMaker: "PowerCo (Einheitszelle)", pack: "Cell-to-Pack", nm: 290, ac: 11 },
       variants: [
-        { name: "37 kWh (85 kW)", net: 37, chem: "LFP", range: 329, kw: 85, dc: 90, t: 23 },
-        { name: "37 kWh (99 kW)", net: 37, chem: "LFP", range: 329, kw: 99, dc: 90, t: 23 },
-        { name: "52 kWh (155 kW)", net: 52, chem: "NMC", range: 454, kw: 155, dc: 105, t: 24 },
-        { name: "GTI (52 kWh, Vorverkauf Herbst 2026)", net: 52, chem: "NMC", range: 424, kw: 166, dc: 105, t: 24 }
+        { name: "37 kWh (85 kW)", price: 24995, net: 37, chem: "LFP", range: 329, kw: 85, dc: 90, t: 23 },
+        { name: "37 kWh (99 kW)", price: 29195, net: 37, chem: "LFP", range: 329, kw: 99, dc: 90, t: 23 },
+        { name: "52 kWh (155 kW)", price: 33795, net: 52, chem: "NMC", range: 454, kw: 155, dc: 105, t: 24 },
+        { name: "GTI (52 kWh, Vorverkauf Herbst 2026)", price: 39995, net: 52, chem: "NMC", range: 424, kw: 166, dc: 105, t: 24 }
       ] },
     { name: "ID. Cross", type: "BEV", seg: "Kleinwagen-SUV", platform: "MEB+ (Frontantrieb)", since: 2026, arch: "400 V",
-      notes: "Technikbruder des ID. Polo (Cell-to-Pack, Einheitszelle, Frontmotor APP290). Seit Juli 2026 mit 155 kW bestellbar, Auslieferung ab Herbst 2026; die 37-kWh-Versionen (85/99 kW) folgen laut VW ab Mitte Oktober 2026.",
+      notes: "Technikbruder des ID. Polo (Cell-to-Pack, Einheitszelle, Frontmotor APP290). Seit Juli 2026 mit 155 kW bestellbar, Auslieferung ab Herbst 2026; die 37-kWh-Versionen (85/99 kW) sind seit Oktober 2026 erhältlich.",
       d: { layout: "FWD", motor: "PSM", motorMaker: "VW, APP290", cellMaker: "PowerCo (Einheitszelle)", pack: "Cell-to-Pack", ac: 11 },
       variants: [
-        { name: "52 kWh (155 kW)", net: 52, chem: "NMC", range: 427, kw: 155, dc: 105, t: 24 },
-        { name: "37 kWh (85 kW, ab Mitte Oktober 2026)", net: 37, chem: "LFP", range: 316, kw: 85, dc: 90 },
-        { name: "37 kWh (99 kW, ab Herbst 2026)", net: 37, chem: "LFP", kw: 99, dc: 90 }
+        { name: "52 kWh (155 kW)", price: 36525, net: 52, chem: "NMC", range: 427, kw: 155, dc: 105, t: 24 },
+        { name: "37 kWh (85 kW)", price: 27995, net: 37, chem: "LFP", range: 316, kw: 85, dc: 90 },
+        { name: "37 kWh (99 kW)", price: 31925, net: 37, chem: "LFP", kw: 99, dc: 90 }
       ] },
     { name: "ID. Every1", type: "BEV", seg: "Kleinstwagen", platform: "MEB+ (Frontantrieb)", since: 2027, status: "planned", arch: "400 V",
       notes: "Einstiegsmodell um 20.000 €, Serienstart 2027 angekündigt. Studie: 70 kW, mind. 250 km.",
@@ -107,44 +107,45 @@ EVDB.brand({
   warranty: { vehicle: "2 Jahre ohne km-Begrenzung (Anschlussgarantie bis 5 Jahre optional)", hv: HV, rust: "12 Jahre" },
   models: [
     { name: "A2 e-tron", type: "BEV", seg: "Kompaktklasse", platform: "MEB+", since: 2026, arch: "400 V",
-      notes: "Bestellbar seit 10.09.2026 (ab 38.200 €), Markteinführung Dezember 2026, gebaut in Ingolstadt. Heckmotor, Topmodell mit Allrad. LFP-Batterien in Cell-to-Pack-Bauweise, 79-kWh-Batterie mit NMC-Zellen in Modulbauweise. cW 0,24, Verbrauch ab 12,8 kWh/100 km (WLTP, vorläufig). Bidirektionales Laden optional. Reichweite der 170-kW-Version laut Vorabangaben bis ca. 646 km.",
+      notes: "Bestellbar seit 10.09.2026 (ab 38.200 €), Markteinführung Dezember 2026, gebaut in Ingolstadt. Heckantrieb in allen Versionen (E-Maschine APP350 bzw. im Topmodell APP550). LFP-Batterien in Cell-to-Pack-Bauweise, 79-kWh-Batterie mit NMC-Zellen in Modulbauweise. cW 0,24, Verbrauch ab 12,8 kWh/100 km (WLTP, vorläufig). Bidirektionales Laden optional. Reichweite der 170-kW-Version laut Vorabangaben bis ca. 646 km.",
       d: { motor: "PSM", ac: 11 },
       variants: [
         { name: "125 kW (50 kWh)", price: 38200, net: 50, gross: 52, chem: "LFP", range: 423, layout: "RWD", kw: 125, nm: 350, dc: 100, t: 24 },
-        { name: "140 kW (58 kWh)", net: 58, gross: 61, chem: "LFP", range: 479, layout: "RWD", kw: 140, nm: 350, dc: 105 },
-        { name: "170 kW (79 kWh)", net: 79, gross: 84, chem: "NMC", layout: "RWD", kw: 170, dc: 183 },
-        { name: "240 kW quattro (79 kWh)", net: 79, gross: 84, chem: "NMC", range: 630, layout: "AWD", kw: 240, motor: undefined, dc: 183 }
+        { name: "140 kW (58 kWh)", price: 41900, net: 58, gross: 61, chem: "LFP", range: 515, layout: "RWD", kw: 140, nm: 350, dc: 105, t: 26 },
+        { name: "170 kW (79 kWh)", price: 48900, net: 79, gross: 84, chem: "NMC", range: 646, layout: "RWD", kw: 170, nm: 350, dc: 183, t: 29 },
+        { name: "240 kW (79 kWh)", price: 51200, net: 79, gross: 84, chem: "NMC", range: 630, layout: "RWD", kw: 240, nm: 545, dc: 183, t: 29 }
       ] },
     { name: "Q4 e-tron / Q4 Sportback e-tron (Facelift 2026)", type: "BEV", seg: "Kompakt-SUV", platform: "MEB", since: 2021, arch: "400 V",
       notes: MEB + " Facelift (vorgestellt 27.04.2026, bestellbar seit 01.05.2026): effizienterer Antrieb, Reichweite je nach Karosserie und Batterie 440–592 km, bidirektionales Laden (V2L bis 2 kW, V2H), DC bis 185 kW.",
       d: { chem: "NMC", motor: "PSM", motorMaker: "VW Kassel, APP550", ac: 11 },
       variants: [
-        { name: "Basis (63 kWh)", net: 59, gross: 63, layout: "RWD", kw: 150, nm: 310, motorMaker: "VW Kassel, APP310", dc: 160 },
-        { name: "performance (82 kWh)", net: 77, gross: 82, v: 352, range: 578, layout: "RWD", kw: 210, kwCont: 89, nm: 545 },
-        { name: "quattro performance (82 kWh)", net: 77, gross: 82, v: 352, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM", dc: 185, t: 27 }
+        { name: "Basis (63 kWh)", price: 47500, net: 59, gross: 63, range: 440, layout: "RWD", kw: 150, nm: 350, motorMaker: undefined, dc: 160 },
+        { name: "performance (82 kWh)", price: 53500, net: 77, gross: 82, v: 352, range: 578, layout: "RWD", kw: 210, kwCont: 89, nm: 545, dc: 165 },
+        { name: "quattro (82 kWh)", net: 77, gross: 82, range: 558, layout: "AWD", kw: 220, motor: "PSM + ASM", motorMaker: undefined, dc: 165 },
+        { name: "quattro performance (82 kWh)", net: 77, gross: 82, v: 352, range: 541, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM", dc: 185, t: 27 }
       ] },
     { name: "Q6 e-tron / SQ6 e-tron", type: "BEV", seg: "Mittelklasse-SUV", platform: "PPE", since: 2024, arch: "800 V", notes: PPE,
       d: { chem: "NMC", cellMaker: "CATL", ac: 11, t: 21 },
       variants: [
-        { name: "Q6 e-tron (83 kWh)", net: 75.8, gross: 83, range: 530, layout: "RWD", kw: 215, motor: "PSM", dc: 225 },
-        { name: "Q6 e-tron performance", net: 94.9, gross: 100, v: 662, range: 640, layout: "RWD", kw: 225, nm: 485, motor: "PSM", dc: 270 },
-        { name: "Q6 e-tron quattro", net: 94.9, gross: 100, v: 662, range: 625, layout: "AWD", kw: 285, motor: "PSM + ASM", dc: 270 },
-        { name: "SQ6 e-tron", net: 94.9, gross: 100, v: 662, range: 598, layout: "AWD", kw: 360, motor: "PSM + ASM", dc: 270 }
+        { name: "Q6 e-tron (83 kWh)", price: 63500, net: 75.8, gross: 83, range: 530, layout: "RWD", kw: 215, motor: "PSM", dc: 225 },
+        { name: "Q6 e-tron performance", price: 68800, net: 94.9, gross: 100, v: 662, range: 640, layout: "RWD", kw: 225, nm: 485, motor: "PSM", dc: 270 },
+        { name: "Q6 e-tron quattro", price: 74700, net: 94.9, gross: 100, v: 662, range: 625, layout: "AWD", kw: 285, motor: "PSM + ASM", dc: 270 },
+        { name: "SQ6 e-tron", price: 93800, net: 94.9, gross: 100, v: 662, range: 598, layout: "AWD", kw: 360, motor: "PSM + ASM", dc: 270 }
       ] },
     { name: "A6 e-tron / S6 e-tron (Sportback & Avant)", type: "BEV", seg: "Obere Mittelklasse", platform: "PPE", since: 2024, arch: "800 V", notes: PPE,
       d: { chem: "NMC", cellMaker: "CATL", ac: 11, t: 21 },
       variants: [
-        { name: "A6 e-tron (83 kWh)", net: 75.8, gross: 83, range: 627, layout: "RWD", kw: 210, nm: 435, motor: "PSM", dc: 225 },
-        { name: "A6 e-tron performance", net: 94.9, gross: 100, v: 662, range: 756, layout: "RWD", kw: 270, nm: 565, motor: "PSM", dc: 270 },
-        { name: "A6 e-tron quattro", net: 94.9, gross: 100, v: 662, range: 716, layout: "AWD", kw: 315, motor: "PSM + ASM", dc: 270 },
-        { name: "S6 e-tron", net: 94.9, gross: 100, v: 662, range: 675, layout: "AWD", kw: 370, motor: "PSM + ASM", dc: 270 }
+        { name: "A6 e-tron (83 kWh)", price: 62800, net: 75.8, gross: 83, range: 627, layout: "RWD", kw: 210, nm: 435, motor: "PSM", dc: 225 },
+        { name: "A6 e-tron performance", price: 75600, net: 94.9, gross: 100, v: 662, range: 756, layout: "RWD", kw: 270, nm: 565, motor: "PSM", dc: 270 },
+        { name: "A6 e-tron quattro", price: 79800, net: 94.9, gross: 100, v: 662, range: 716, layout: "AWD", kw: 315, motor: "PSM + ASM", dc: 270 },
+        { name: "S6 e-tron", price: 99500, net: 94.9, gross: 100, v: 662, range: 675, layout: "AWD", kw: 370, motor: "PSM + ASM", dc: 270 }
       ] },
     { name: "e-tron GT (S / RS / RS performance)", type: "BEV", seg: "Sportwagen / Gran Turismo", platform: "J1 II", since: 2021, arch: "800 V",
       notes: "Technikbruder des Porsche Taycan: 800 V, 2-Gang-Getriebe an der Hinterachse, PSM an beiden Achsen, Batterie mit 33 Modulen (198s2p, LG-Pouchzellen). Facelift 2024 mit 105 kWh brutto.",
       d: { net: 97, gross: 105, chem: "NMC", cellMaker: "LG Energy Solution", layout: "AWD", motor: "PSM", gearbox: undefined, ratio: "vorn 1-Gang, hinten 2-Gang", ac: 11, dc: 320, t: 18 },
       variants: [
         { name: "S e-tron GT", range: 609, kw: 500 },
-        { name: "RS e-tron GT", range: 598, kw: 630 },
+        { name: "RS e-tron GT", price: 147500, range: 598, kw: 630 },
         { name: "RS e-tron GT performance", range: 592, kw: 680, nm: 1027 }
       ] },
     { name: "A3 Sportback TFSI e", type: "PHEV", seg: "Kompaktklasse", platform: "MQB evo", since: 2024, arch: "400 V", hybrid: PHEV_MQB, notes: MQB_NOTE, d: MQB_D,
@@ -173,33 +174,33 @@ EVDB.brand({
     { name: "Elroq", type: "BEV", seg: "Kompakt-SUV", platform: "MEB", since: 2025, arch: "400 V", notes: MEB,
       d: { chem: "NMC", motor: "PSM", ac: 11 },
       variants: [
-        { name: "50", net: 52, gross: 55, range: 375, layout: "RWD", kw: 125, nm: 310, motorMaker: "VW Kassel, APP310", dc: 145 },
-        { name: "60", net: 59, gross: 63, range: 428, layout: "RWD", kw: 150, nm: 310, motorMaker: "VW Kassel, APP310", dc: 165 },
-        { name: "85", net: 77, gross: 82, v: 352, range: 579, layout: "RWD", kw: 210, kwCont: 89, nm: 545, motorMaker: "VW Kassel, APP550", dc: 175 },
-        { name: "RS", net: 79, gross: 84, range: 547, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM", dc: 185 }
+        { name: "60 (LFP, Modelljahr 2027)", price: 37890, net: 58, chem: "LFP", range: 453, layout: "RWD", kw: 140, nm: 350, dc: 105, t: 26 },
+        { name: "85", price: 46890, net: 77, gross: 82, v: 352, range: 579, layout: "RWD", kw: 210, kwCont: 89, nm: 545, motorMaker: "VW Kassel, APP550", dc: 165, t: 29 },
+        { name: "85x", price: 49190, net: 77, gross: 82, range: 576, layout: "AWD", kw: 220, motor: "PSM + ASM", dc: 165 },
+        { name: "RS", net: 77, gross: 82, range: 554, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM", dc: 165 }
       ] },
     { name: "Enyaq / Enyaq Coupé", type: "BEV", seg: "Mittelklasse-SUV", platform: "MEB", since: 2021, arch: "400 V", notes: MEB,
       d: { chem: "NMC", motor: "PSM", ac: 11 },
       variants: [
-        { name: "60", net: 59, gross: 63, range: 431, layout: "RWD", kw: 150, nm: 310, motorMaker: "VW Kassel, APP310", dc: 165 },
-        { name: "85", net: 77, gross: 82, v: 352, range: 579, layout: "RWD", kw: 210, kwCont: 89, nm: 545, motorMaker: "VW Kassel, APP550", dc: 135 },
-        { name: "85x", net: 77, gross: 82, v: 352, range: 536, layout: "AWD", kw: 210, nm: 545, motor: "PSM + ASM", dc: 175 },
-        { name: "RS", net: 79, gross: 84, range: 560, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM", dc: 185 }
+        { name: "60 (LFP, Modelljahr 2027)", price: 42990, net: 58, gross: 61, chem: "LFP", range: 455, layout: "RWD", kw: 140, dc: 105, t: 26 },
+        { name: "85", price: 50450, net: 77, gross: 82, v: 352, range: 581, layout: "RWD", kw: 210, kwCont: 89, nm: 545, motorMaker: "VW Kassel, APP550", dc: 165, t: 29 },
+        { name: "85x", price: 53250, net: 77, gross: 82, v: 352, range: 536, layout: "AWD", kw: 220, nm: 545, motor: "PSM + ASM", dc: 165, t: 29 },
+        { name: "RS", net: 79, gross: 84, range: 560, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM", dc: 165, t: 29 }
       ] },
     { name: "Epiq", type: "BEV", seg: "Kleinwagen-SUV", platform: "MEB+ (Frontantrieb)", since: 2026, arch: "400 V",
-      notes: "Technikbruder von VW ID. Cross / Cupra Raval, Serienfertigung in Pamplona seit 08.06.2026. Epiq 55 bestellbar seit 19.05.2026, Epiq 40 seit 17.09.2026, Epiq 35 für Oktober 2026 angekündigt.",
+      notes: "Technikbruder von VW ID. Cross / Cupra Raval, Serienfertigung in Pamplona seit 08.06.2026. Epiq 55 bestellbar seit 19.05.2026, Epiq 40 seit 17.09.2026, Epiq 35 seit Oktober 2026.",
       d: { layout: "FWD", motor: "PSM", pack: "Cell-to-Pack", ac: 11 },
       variants: [
-        { name: "35 (ab Oktober 2026)", net: 37, gross: 38.5, chem: "LFP", range: 315, kw: 85 },
+        { name: "35", price: 25900, net: 37, gross: 38.5, chem: "LFP", range: 315, kw: 85 },
         { name: "40", net: 37, gross: 38.5, chem: "LFP", range: 327, kw: 99 },
-        { name: "55", net: 51.7, gross: 55, chem: "NMC", range: 441, kw: 155, dc: 105, t: 24 }
+        { name: "55", price: 32100, net: 51.7, gross: 55, chem: "NMC", range: 441, kw: 155, dc: 105, t: 24 }
       ] },
     { name: "Peaq", type: "BEV", seg: "SUV (7-Sitzer)", platform: "MEB", since: 2026, arch: "400 V",
       notes: "Serienversion der Studie Vision 7S, rund 4,9 m lang, bis zu sieben Sitze. Seit Sommer 2026 bestellbar (ab 49.900 €). Reichweiten: jeweils Bestwert der WLTP-Spanne.",
       variants: [
         { name: "60", price: 49900, net: 59, gross: 63, range: 456, layout: "RWD", kw: 150 },
-        { name: "90", net: 86, gross: 91, range: 642, layout: "RWD", kw: 210 },
-        { name: "90x", net: 86, gross: 91, range: 609, layout: "AWD", kw: 218 }
+        { name: "90", price: 57900, net: 86, gross: 91, range: 642, layout: "RWD", kw: 210 },
+        { name: "90x", price: 60400, net: 86, gross: 91, range: 609, layout: "AWD", kw: 220 }
       ] },
     { name: "Superb iV", type: "PHEV", seg: "Mittelklasse Kombi", platform: "MQB evo", since: 2024, arch: "400 V", hybrid: PHEV_MQB, notes: MQB_NOTE, d: MQB_D,
       variants: [{ name: "iV 150 kW", net: 19.7, gross: 25.7, range: 135, kw: 85, nm: 330, ice: "1.5 TSI, 110 kW", sysKw: 150 }] },
@@ -216,9 +217,9 @@ EVDB.brand({
       notes: "Facelift 2026 (Technik wie VW ID.3 Neo, Fertigung in Zwickau): Einstiegsbatterie jetzt mit LFP-Zellen, große Batterie 79 kWh netto (NMC).",
       d: { layout: "RWD", motor: "PSM", ac: 11 },
       variants: [
-        { name: "Born (58 kWh)", net: 58, chem: "LFP", range: 420, kw: 140, dc: 105 },
-        { name: "Born Endurance (79 kWh)", net: 79, chem: "NMC", range: 600, kw: 170 },
-        { name: "Born VZ (79 kWh)", net: 79, chem: "NMC", kw: 240, nm: 545, motorMaker: "VW Kassel, APP550" }
+        { name: "Born (58 kWh)", price: 39990, net: 58, chem: "LFP", range: 420, kw: 140, dc: 105 },
+        { name: "Born Endurance (79 kWh)", price: 45990, net: 79, chem: "NMC", range: 600, kw: 170 },
+        { name: "Born VZ (79 kWh)", price: 50990, net: 79, chem: "NMC", kw: 240, nm: 545, motorMaker: "VW Kassel, APP550" }
       ] },
     { name: "Cupra Tavascan", type: "BEV", seg: "SUV-Coupé", platform: "MEB", since: 2024, arch: "400 V", notes: MEB + " Produktion in Anhui (China).",
       d: { net: 77, gross: 82, v: 352, chem: "NMC", motor: "PSM", motorMaker: "VW Kassel, APP550", ac: 11, dc: 135 },
@@ -227,10 +228,10 @@ EVDB.brand({
       notes: "Technikbruder des VW ID. Polo, gebaut in Martorell. Bestellbar seit April 2026; die 37-kWh-LFP-Versionen laufen seit Herbst 2026 an.",
       d: { layout: "FWD", motor: "PSM", pack: "Cell-to-Pack", ac: 11 },
       variants: [
-        { name: "Raval (37 kWh, 85 kW)", net: 37, chem: "LFP", kw: 85 },
-        { name: "Raval Plus (37 kWh, 99 kW)", net: 37, chem: "LFP", range: 328, kw: 99, t: 23 },
-        { name: "Raval Endurance (52 kWh, 155 kW)", net: 52, chem: "NMC", range: 446, kw: 155, t: 24 },
-        { name: "Raval VZ (52 kWh, 166 kW)", net: 51.7, gross: 56, chem: "NMC", range: 387, kw: 166, nm: 290 }
+        { name: "Raval (37 kWh, 85 kW)", price: 25950, net: 37, chem: "LFP", kw: 85 },
+        { name: "Raval Plus (37 kWh, 99 kW)", price: 29850, net: 37, chem: "LFP", range: 328, kw: 99, t: 23 },
+        { name: "Raval Endurance (52 kWh, 155 kW)", price: 34790, net: 52, chem: "NMC", range: 446, kw: 155, t: 24 },
+        { name: "Raval VZ (52 kWh, 166 kW)", price: 39990, net: 51.7, gross: 56, chem: "NMC", range: 387, kw: 166, nm: 290 }
       ] },
     { name: "Cupra Leon / Formentor / Terramar e-Hybrid", type: "PHEV", seg: "Kompaktklasse / SUV", platform: "MQB evo", since: 2024, arch: "400 V", hybrid: PHEV_MQB, notes: MQB_NOTE, d: MQB_D, variants: mqbPhev(125, 118) },
     { name: "SEAT Leon e-Hybrid", type: "PHEV", seg: "Kompaktklasse", platform: "MQB evo", since: 2024, arch: "400 V", hybrid: PHEV_MQB, notes: MQB_NOTE, d: MQB_D,
@@ -246,24 +247,25 @@ EVDB.brand({
       notes: "Erstes Serienfahrzeug mit 800 V. PSM an beiden Achsen (Hairpin-Wicklung), 2-Gang-Getriebe an der Hinterachse, SiC-Pulswechselrichter hinten (Facelift 2024). Batterie: 33 Module, 198s2p (Performance Plus), LG-Pouchzellen. An 400-V-Säulen Laden über DC/DC-Booster (150 kW).",
       d: { chem: "NMC", cellMaker: "LG Energy Solution", motor: "PSM", motorMaker: "Porsche (Zuffenhausen)", rpm: 16000, ratio: "vorn 8,05 : 1; hinten 2-Gang", ac: 11, t: 18 },
       variants: [
-        { name: "Taycan (Performance-Batterie)", net: 82.3, gross: 89, range: 590, layout: "RWD", kw: 300, dc: 270 },
+        { name: "Taycan (Performance-Batterie)", price: 102600, net: 82.3, gross: 89, range: 590, layout: "RWD", kw: 300, dc: 270 },
         { name: "Taycan 4S (Performance Plus)", net: 97, gross: 105, v: 725, range: 642, layout: "AWD", kw: 440, dc: 320 },
-        { name: "Taycan Turbo S", net: 97, gross: 105, v: 725, range: 630, layout: "AWD", kw: 700, nm: 1110, dc: 320 },
-        { name: "Taycan Turbo GT", net: 97, gross: 105, v: 725, range: 555, layout: "AWD", kw: 760, nm: 1340, dc: 320 }
+        { name: "Taycan Turbo S", price: 211000, net: 97, gross: 105, v: 725, range: 630, layout: "AWD", kw: 700, nm: 1110, dc: 320 },
+        { name: "Taycan Turbo GT", price: 241100, net: 97, gross: 105, v: 725, range: 555, layout: "AWD", kw: 760, nm: 1340, dc: 320 }
       ] },
     { name: "Macan Electric", type: "BEV", seg: "Mittelklasse-SUV", platform: "PPE", since: 2024, arch: "800 V", notes: PPE,
       d: { net: 95, gross: 100, v: 662, chem: "NMC", cellMaker: "CATL", motor: "PSM", ac: 11, dc: 270, t: 21 },
       variants: [
-        { name: "Macan", range: 641, layout: "RWD", kw: 265, nm: 563 },
-        { name: "Macan 4", range: 613, layout: "AWD", kw: 300, nm: 650 },
-        { name: "Macan 4S", range: 606, layout: "AWD", kw: 380, nm: 820 },
-        { name: "Macan Turbo", range: 591, layout: "AWD", kw: 470, nm: 1130 }
+        { name: "Macan", price: 82200, range: 641, layout: "RWD", kw: 265, nm: 563 },
+        { name: "Macan 4", price: 85600, range: 613, layout: "AWD", kw: 300, nm: 650 },
+        { name: "Macan 4S", price: 92200, range: 606, layout: "AWD", kw: 380, nm: 820 },
+        { name: "Macan GTS", price: 106100, layout: "AWD", kw: 420 },
+        { name: "Macan Turbo", price: 117800, range: 591, layout: "AWD", kw: 470, nm: 1130 }
       ] },
     { name: "Cayenne Electric", type: "BEV", seg: "Oberklasse-SUV", platform: "PPE (weiterentwickelt)", since: 2026, arch: "800 V",
       notes: "Batterie als tragendes Bauteil mit doppelseitiger Kühlung, DC-Laden bis 400 kW, optional induktives Laden (11 kW). Turbo mit direkt ölgekühlter Hinterachs-E-Maschine.",
       d: { net: 108, gross: 113, chem: "NMC", pack: "6 Module, 192 Zellen, beidseitig flüssigkeitsgekühlt", layout: "AWD", motor: "PSM", ac: 11, dc: 400, t: 16 },
       variants: [
-        { name: "Cayenne Electric", range: 642, kw: 325 },
+        { name: "Cayenne Electric", price: 105200, range: 642, kw: 325 },
         { name: "Cayenne S Electric (400 kW, mit Overboost 490 kW)", range: 653, kw: 490 },
         { name: "Cayenne Turbo Electric", range: 623, kw: 850, nm: 1500 }
       ] },

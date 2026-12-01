@@ -36,6 +36,142 @@ Zuletzt geprüft (30.11.2026): hyundai-kia.js (nur Staria Elektro, Kia EV2, Niro
 
 Nächste drei Dateien: toyota-lexus.js, tesla-ford-usa.js, japan-weitere.js (hyundai-kia.js und geely-gruppe.js gründlich wiederholen, ebenso stellantis.js und renault-nissan-mitsubishi.js sowie vw-konzern.js, bmw-group.js, mercedes.js, sonstige-exoten.js, byd-saic.js und china-weitere.js bei Gelegenheit gründlicher wiederholen)
 
+## 2026-12-01 – Sonderlauf Listenpreise und Datenprüfung (auf Zuruf, Testlauf bis 90 % des 5-Stunden-Limits)
+
+Geprüft (je Datei teilweise, Schwerpunkt Listenpreise der Elektromodelle): vw-konzern.js, bmw-group.js, mercedes.js, stellantis.js, renault-nissan-mitsubishi.js, hyundai-kia.js, toyota-lexus.js, tesla-ford-usa.js, byd-saic.js. Nicht bearbeitet: geely-gruppe.js (Stand 30.11.), japan-weitere.js, china-weitere.js, sonstige-exoten.js. Preise: UVP Deutschland inkl. MwSt., Grundpreis der Variante. Hinweis: Ford-Ranger-PHEV-Preis und einige Genesis-/Kia-EV5-Preise sind aus Netto- bzw. Überführungsangaben umgerechnet (jeweils vermerkt).
+### vw-konzern.js
+- VW ID.3 Neo: 33.995 / 39.195 / 44.995 €. Quellen: https://www.electrive.net/2026/04/17/vw-id-3-neo-ab-33-995-euro-verfuegbar/ , https://ev-database.org/de/pkw/3522/Volkswagen-ID3-Neo-170-kW---79-kWh
+- VW ID. Tiguan Pro 51.350 € (brutto 82 kWh, 545 Nm), Pro 4Motion 53.775 € (brutto 82 kWh). Quellen: https://ev-database.org/de/pkw/3831/Volkswagen-ID-Tiguan-Pro , https://ev-database.org/de/pkw/3832/Volkswagen-ID-Tiguan-Pro-4MOTION
+- VW ID.7: Pro 54.505 €, Pro S 59.495 €, GTX 63.835 €. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id7/1generation/
+- VW ID. Polo: 24.995 / 29.195 / 33.795 €, GTI 39.995 €. Quellen: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id-polo/1generation/ , https://www.electrive.net/2026/10/07/vw-ruft-fuer-id-polo-gti-knapp-unter-40-000-euro-auf/
+- VW ID. Cross: 27.995 / 31.925 / 36.525 €. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id-cross/1generation/
+- Audi A2 e-tron: Topversion 240 kW laut Audi mit Heckantrieb (bisher als quattro/AWD eingetragen) – korrigiert, 545 Nm, 51.200 €, 29 min; 140 kW 41.900 €, WLTP 515 km, 26 min; 170 kW 48.900 €, 646 km, 350 Nm, 29 min. Quelle: https://www.audi.com/de/pressemitteilungen/audi-a2-e-tron-effizienz-neu-gedacht-18299
+- Audi Q4 e-tron (Facelift): Basis 47.500 €, 440 km, 350 Nm; performance 53.500 €, DC 165 kW; quattro performance 541 km; neue Variante quattro 82 kWh (220 kW, 558 km). Quelle: https://www.electrive.net/2026/04/27/audi-ueberarbeitet-den-q4-e-tron/
+- Audi Q6 e-tron 63.500 / 68.800 / 74.700 €, SQ6 93.800 €. Quelle: https://www.autobild.de/marken-modelle/audi/q6-e-tron/
+- Audi A6 e-tron (Sportback) 62.800 / 75.600 / 79.800 €, S6 99.500 €. Quellen: https://www.audi.com/en/media-releases/audi-a6-e-tron-new-attractively-priced-entry-level-models-are-introduced-16315 , https://www.autobild.de/marken-modelle/audi/a6/c9/
+- Audi RS e-tron GT 147.500 € (Portal-/Presseangaben).
+- Škoda Elroq: 60 jetzt LFP (MJ 2027): netto 58 kWh, 453 km, 140 kW, DC 105 kW, 26 min, 37.890 €; 85 46.890 €, DC 165 kW, 29 min; neue Variante 85x (220 kW, AWD, 576 km, 49.190 €); RS 77/82 kWh, 554 km, DC 165 kW. **Elroq 50 entfernt** (nur 01/2025–01/2026 angeboten). Quellen: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/elroq/1generation/ , https://insideevs.de/news/804489/skoda-elroq-2026-modell%C3%BCbersicht/
+- Škoda Enyaq: 60 jetzt LFP (MJ 2027): 58/61 kWh, 455 km, 140 kW, DC 105 kW, 26 min, 42.990 €; 85 50.450 €, 581 km, DC 165 kW, 29 min; 85x 220 kW, DC 165 kW, 53.250 €; RS DC 165 kW, 29 min. Quellen: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/enyaq/1generation-facelift/ , https://automobilsalon-bellemann.de/news/skoda-enyaq-60-2027-reichweite-ladezeit-akku/
+- Škoda Epiq 35 25.900 €, 55 32.100 €. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/epiq/1generation/353559/
+- Škoda Peaq 90 57.900 €, 90x 60.400 € (220 kW). Quelle: https://www.autoscout24.de/informieren/news/skoda-peaq-2026-preis-reichweite-daten-elektro-suv/
+- Cupra Born (Facelift) 39.990 / 45.990 / 50.990 €. Quellen: https://www.autobild.de/marken-modelle/cupra/born/1/ , https://insideevs.de/news/789047/cupra-born-2026-facelift-daten/
+- Cupra Raval 25.950 / 29.850 / 34.790 / 39.990 €. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/raval/1generation/
+- Porsche Taycan 102.600 €, Turbo S 211.000 €, Turbo GT 241.100 €. Quelle: https://www.porsche.com/germany/models/taycan/taycan-models/
+- Porsche Macan Electric 82.200 / 85.600 / 92.200 / 117.800 €; neue Variante Macan GTS (420 kW, 106.100 €). Quelle: https://www.porsche.com/germany/models/macan/macan-electric-models/
+- Porsche Cayenne Electric 105.200 €. Quelle: https://configurator.porsche.com/de-DE/mode/model/X1AAA1/
+- Offen: Antriebsart A2 e-tron 240 kW gegen frühere Meldung „Topmodell mit Allrad“ (heise) – nach Audi-Pressemitteilung RWD eingetragen, bitte gegenprüfen; ID. Buzz und Cupra Tavascan Preise widersprüchlich; nur eine Quelle: Q4 quattro / quattro performance, S/RS e-tron GT, Elroq RS, Epiq 40, Cayenne S/Turbo; Taycan 4S Variantenzuordnung; Q6-Basisleistung, Enyaq 85x WLTP, Enyaq RS Batterie; nicht geprüft: ID.4/ID.5, ID. Every1, alle Hybride, Bentley, Lamborghini.
+
+### bmw-group.js
+- BMW i4: eDrive35 58.200 € (WLTP 514 km, 32 min), eDrive40 61.300 € (613 km, 30 min), xDrive40 64.800 € (30 min), M60 xDrive 73.700 € (30 min). Quellen: https://ev-database.org/de/pkw/3204/BMW-i4-eDrive35 , https://ev-database.org/de/pkw/3205/BMW-i4-eDrive40 , https://ev-database.org/de/pkw/3206/BMW-i4-xDrive40 , https://ev-database.org/de/pkw/3207/BMW-i4-M60-xDrive
+- BMW i5 (Limousine): 70.900 / 76.300 / 100.200 €. Quellen: https://ev-database.org/de/pkw/3112/BMW-i5-eDrive40-Limousine , https://ev-database.org/de/pkw/3113/BMW-i5-xDrive40-Limousine , https://ev-database.org/de/pkw/3114/BMW-i5-M60-xDrive-Limousine
+- BMW i7: 121.400 / 140.100 / 182.400 €. Quellen: https://ecomento.de/2026/04/23/neuer-bmw-i7-startet-in-drei-versionen-ab-121-400-euro/ , https://insideevs.de/news/791027/bmw-i7-facelift2026-daten-preise/
+- BMW iX: xDrive45 83.500 €, xDrive60 99.900 €, M70 126.500 €. Quellen: https://www.autobild.de/marken-modelle/bmw/ix/ , https://www.bimmertoday.de/2025/01/29/bmw-ix-xdrive45-in-dune-grey-facelift-preise-ab-83-500-euro
+- BMW iX3 (Neue Klasse): 40 63.400 €, 50 xDrive 70.900 €, 40 xDrive 65.900 € (brutto 86,9 kWh, 520 Nm, DC 300 kW, 21 min). Quellen: https://www.electrive.net/2026/03/31/bmw-bringt-neue-ix3-version-mit-heckantrieb-ab-63-400-euro/ , https://ev-database.org/de/pkw/3823/BMW-iX3-40-xDrive
+- BMW i3 (Neue Klasse): 40 xDrive 59.900 €, 50 xDrive 65.900 €. Quellen: https://www.autobild.de/marken-modelle/bmw/i3/ , https://www.mobiflip.de/bmw-i3-hat-einen-preis-das-kostet-der-elektrische-3er-in-deutschland/
+- BMW Plug-in-Hybride: 330e 63.300 €, 530e 66.700 €, X3 30e xDrive 66.900 €, 750e xDrive 133.900 €, M760e xDrive 159.900 €. Quellen: https://www.autobild.de/marken-modelle/bmw/3er/g20/ , https://www.autobild.de/marken-modelle/bmw/5er/g60/ , https://www.autobild.de/marken-modelle/bmw/x3/g45/ , https://www.electrive.net/2026/04/22/bmw-bringt-neue-klasse-technologien-in-den-i7/
+- MINI Countryman E / SE ALL4: brutto 66,5 kWh. Quelle: https://ev-database.org/de/pkw/3456/Mini-Countryman-E ; neue Variante John Cooper Works Aceman E (49,2/54,2 kWh, 355 km, 190 kW, 350 Nm, DC 95 kW, 31 min). Quelle: https://ev-database.org/de/pkw/3059/Mini-Aceman-JCW
+- Rolls-Royce Spectre Series II (ab 11/2026): 442 kW / 1.015 Nm / 628 km, Black Badge 500 kW / 1.100 Nm / 629 km, 10–80 % 28 min. Quellen: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/rolls-royce/spectre/series-ii-facelift/351357/ , https://www.auto-motor-und-sport.de/elektroauto/rolls-royce-legt-beim-spectre-nach-mehr-reichweite-mehr-druck/
+- Offen: Preise iX1/iX2, 2er AT/X1 PHEV, 550e, X5 50e, M5, XM, MINI Cooper/Aceman (widersprüchlich), Spectre (405.000/395.060 €) und Spectre netto (102/112,5 kWh); i5-Reichweiten/Drehmoment Limousine vs. Touring; iX, iX5-Technik, iX4 nicht geprüft.
+
+### mercedes.js
+- CLA: Preise 49.421 (200) / 52.872 (250) / 55.728 (250+) / 60.285 € (350 4MATIC). Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cla/174-178/
+- GLB: Preise 53.455 / 56.549 / 59.048 / 62.178 €; GLB 200 335 Nm, 20 min. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glb/244-248/
+- GLA: GLA 200 WLTP 445 km, 14,8 kWh/100 km, 335 Nm, 20 min; neue Variante GLA 250 (71 kWh, 554 km, 200 kW, DC 250 kW, 52.777 €); GLA 250+ 54.978 €; GLA 350 4MATIC 58.108 €, 641 km, 515 Nm. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/244-248/
+- C-Klasse mit EQ Technologie: C 400 4MATIC 67.711 €, 800 Nm, 22 min; neue Variante C 300 4MATIC (bestellbar seit 09/2026): 62.951 €, 85 kWh, 690 km, 310 kW, DC 320 kW. Quellen: https://www.electrive.net/2026/05/06/elektrische-mercedes-c-klasse-startet-bei-67-711-euro/ , https://www.electrive.net/2026/09/16/elektrische-mercedes-c-klasse-neue-allradversion-kostet-ab-63-000-euro/
+- GLC mit EQ Technologie: GLC 250 64.736 € (647 km, 505 Nm), GLC 300 4MATIC 68.306 € (800 Nm), GLC 400 4MATIC 72.471 €. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glc/540/
+- EQS (Modellpflege 2026): Preise 94.402,70 / 108.635,10 / 123.284 / 134.731,80 €; EQS 400 DC 330 kW, 25 min. Quelle: https://www.electrive.net/2026/04/14/mercedes-spendiert-dem-eqs-ein-800-volt-system/
+- G 580: 143.669 €. Quelle: ADAC Autokatalog (G-Klasse 465)
+- VLE 300 70.735 €, VLE 400 4MATIC 78.452 €. Quelle: https://www.electrive.net/2026/09/09/mercedes-vle-kostet-mit-allradantrieb-ab-78-500-euro/
+- **EQA / EQB entfernt** (EQB seit 09/2025 nicht mehr konfigurierbar, EQA-Produktion Juni 2026 beendet). Quellen: https://www.electrive.net/2025/09/25/nicht-mehr-konfigurierbar-mercedes-laesst-den-eqb-still-und-heimlich-auslaufen/ , https://mbpassion.de/2026/04/mercedes-beendet-eqa-produktion-im-juni/
+- Offen: EQE / EQE SUV / EQS SUV (nicht mehr konfigurierbar, aber kein offizielles Ende; https://www.electrive.net/2026/11/10/mercedes-stellt-eqe-eqe-suv-und-eqs-suv-ein/), GLA 250 Zellchemie (ADAC: LFP), Reichweiten GLC 400 / C 400 / VLE 300 abweichend, VLE-Preise uneinheitlich, CLA Shooting Brake, EQV, EQT und alle Plug-in-Hybride ohne Preis.
+
+### stellantis.js
+Listenpreise (UVP Deutschland, ab) – Quelle jeweils ev-database.org/de/pkw/<id>/… , sofern nicht anders angegeben:
+- Peugeot E-208 50 kWh 36.675 € (https://ev-database.org/de/pkw/3222/Peugeot-e-208-50-kWh-136), 54 kWh 37.675 € (…/3223/…), GTi 44.900 € (…/3655/Peugeot-e-208-GTi); E-2008 40.700 € (…/1947/…); E-308 42.635 € und brutto 58,4 kWh (…/3321/Peugeot-e-308-58-kWh); E-408 47.750 € (…/3465/…); E-3008 73 kWh 48.090 €, Long Range 54.190 €, Dual Motor 52.590 € (…/2003/, …/2005/, …/2004/)
+- Citroën ë-C3 44 kWh 23.450 € (https://ev-database.org/de/); ë-C3 Aircross 26.490 / 31.240 € (…/2224/, …/3228/); ë-C5 Aircross 42.590 / 49.690 € (…/3230/, …/3231/)
+- Opel Corsa Electric 29.990 / 31.490 € (…/3220/, …/3221/), Corsa GSE 39.900 € (https://www.electrive.net/2026/09/01/erste-test-des-opel-corsa-gse-207-kw-fuer-39-900-euro/); Mokka Electric 36.990 €, Mokka GSE 47.800 € (…/3051/, …/3307/); Frontera 29.340 / 33.040 € (…/2238/, …/3229/); Grandland 45.550 / 51.950 / 51.950 € (…/3037/, …/3364/, …/3201/)
+- Fiat 500e 42 kWh 30.990 € (…/1285/), 600e 31.990 € (…/1945/); **Grande Panda neue Variante 83 kW / 54 kWh** (bestellbar seit 10/2026): 28.990 €, netto 52,8 / brutto 54 kWh LFP, 400 km, 122 Nm, AC 11 / DC 100 kW. Quelle: https://ev-database.org/de/pkw/3866/Fiat-Grande-Panda-54-kWh
+- Jeep Avenger Elektro 38.500 € (…/3723/), Compass 74 kWh 47.900 € (…/3684/)
+- Leapmotor T03 18.900 € (…/3039/), B05 Pro 27.900 € (https://www.electrive.net/2026/05/05/leapmotor-ruft-fuer-b05-in-deutschland-27-900-euro-auf/), B05 ProMax 30.900 € (…/3564/), B03X Life 25.400 € / Design 29.900 € (…/3665/, …/3666/)
+- Offen: Leapmotor B10 und C10 Modellwechsel (MY27, neue Batterien 68,7 / 81,9 kWh RWD laut ev-database, nur eine Quelle), Opel-Astra-Preis widersprüchlich (37.990 / 41.990 €), E-208 WLTP (410/432 km), e-CMP netto 50,8 kWh und AC 7,4 kW serienmäßig, E-408 brutto/netto; ohne Preis: E-5008, Rifter/Traveller, ë-C3 Urban Range, ë-C4/ë-C4 X, Berlingo, Combo/Zafira/Vivaro, 500e 23,8 kWh, Grande Panda 44 kWh, E-Doblò, Compass Long Range/4xe, Leapmotor B10/C10, alle Plug-in-Hybride; nicht geprüft: DS, Abarth, Alfa Romeo, Lancia, Maserati.
+
+### renault-nissan-mitsubishi.js
+- Renault 5 E-Tech 40 kWh 26.290 €, 52 kWh 29.290 €. Quellen: https://www.electrive.net/2026/08/19/renault-senkt-listenpreis-des-renault-5-auf-26-290-euro/ , https://www.auto-motor-und-sport.de/elektroauto/satte-rabatte-fuer-renaults-elektro-kleinwagen-renault-r5-e-tech-wird-guenstiger/
+- Renault 4 E-Tech 40 kWh 27.690 € (WLTP 310 km), 52 kWh 30.690 € (415 km). Quellen: https://ev-database.org/de/pkw/3853/Renault-4-E-Tech-40kWh-120ps , https://ev-database.org/de/pkw/3854/Renault-4-E-Tech-52kWh-150ps , https://www.electrive.net/2026/10/14/1-810-euro-weniger-renault-4-wird-mit-update-guenstiger/
+- Renault Twingo E-Tech 19.990 €. Quelle: https://www.electrive.net/2026/02/10/renault-twingo-evolution-ab-19-990-euro-bestellbar/
+- Renault Megane E-Tech EV67 34.990 €. Quelle: https://www.notebookcheck.com/Fast-35-000-Euro-494-km-24-Minuten-Renault-legt-den-Megane-E-Tech-neu-auf.1408406.0.html
+- Alpine A390 GT 67.500 €, GTS 78.000 €. Quelle: https://www.electrive.net/2025/10/28/ab-67-500-euro-alpine-veroeffentlicht-die-preise-des-a390/
+- Nissan Micra 40 kWh 26.290 € (325 km), 52 kWh 31.290 € (427 km). Quelle: https://www.electrive.net/2026/10/09/nissan-micra-wird-guenstiger/
+- Nissan Leaf 52 kWh 35.950 €, 75 kWh 41.200 €. Quelle: https://www.electrive.net/2026/02/19/nissan-leaf-ab-35-950-euro-bestellbar/
+- Nissan Ariya (Modellpflege 2026) 87 kWh 58.840 €, e-4ORCE 63.840 €; **Ariya 63 kWh und Nismo entfernt** (entfallen mit der Modellpflege). Quelle: https://insideevs.de/news/801202/nissan-ariya-facelift-bestellbar/
+- Mitsubishi Eclipse Cross 87 kWh 47.990 €; Hinweis auf angekündigte 67-kWh-LFP- und 89-kWh-NMC-Batterie. Quellen: https://www.electrive.net/2025/10/29/mitsubishi-eclipse-cross-ab-47-990-euro-bestellbar/ , https://web.de/magazine/auto/akku-preis-mitsubishi-schaerft-eclipse-cross-42759748
+- **Dacia Spring 1. Generation entfernt** (nur noch Lagerfahrzeuge). Quelle: https://insideevs.de/news/807127/dacia-spring-neu-technik-2027/
+- Offen: Renault 5 Reichweite MJ 2027 und Preisabweichung (26.490 / 29.490 € laut ev-database), Bruttowerte Renault 4/5, Leaf- und Ariya-Reichweiten, Preise Alpine A290, Kangoo, Outlander PHEV; Renault 5 LFP-Basisversion in DE noch nicht angeboten; alle Hybride ohne Preis.
+
+### hyundai-kia.js (nur Stichprobe)
+- Hyundai IONIQ 3 61 kWh: 61 kWh ist Bruttowert (vorher als netto eingetragen); Preis 32.950 €, 250 Nm. Quellen: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-3/1generation/350804/ , https://ev-database.org/de/pkw/3555/Hyundai-IONIQ-3-61-kWh
+- Kia EV2 Long Range: 61 kWh ist Bruttowert; Preis 33.490 € (Air). Quellen: https://ev-database.org/de/pkw/3491/Kia-EV2-61-kWh , https://www.autobild.de/marken-modelle/kia/ev2/
+- Offen: Nettowerte 61 kWh (58 kWh nur ev-database, teils geschätzt), IONIQ 3 42 kWh netto/brutto, EV2 LR WLTP (448/453 km) und DC 115 kW; Preise aller übrigen Hyundai-, Kia- und Genesis-Modelle nicht erhoben.
+
+### hyundai-kia.js (Hauptdurchlauf; Preise überwiegend aus den Hersteller-Preislisten)
+- Hyundai Inster: Brutto stand im Netto-Feld – korrigiert auf netto 39 / 46 kWh (brutto 42 / 49), 42 kWh DC 73 kW; Preise 24.650 / 26.150 €. Quelle: https://dmassets.hyundai.com/is/content/hyundaiautoever/hyundai-inster-preislistepdf
+- Hyundai Kona Elektro: 38.340 € (99 kW, DC 74 kW, 380 km) / 41.340 € (150 kW, DC 94 kW, 510 km), 10–80 % 38,5 min. Quelle: https://www.hyundai.com/de/de/preislisten/kona-elektro.html
+- Hyundai IONIQ 5: 45.750 / 54.100 / 61.650 €, IONIQ 5 N 76.500 €. Quellen: https://dmassets.hyundai.com/is/content/hyundaiautoever/hyundai-ioniq-5-preislistepdf , https://dmassets.hyundai.com/is/content/hyundaiautoever/hyundai-ioniq-5-n-preislistepdf
+- Hyundai IONIQ 6: 45.750 / 55.600 / 61.650 €, WLTP 63 kWh 521 km, 84 kWh AWD 650 km; neu IONIQ 6 N (76.500 €, 84 kWh, 487 km, 478 kW / 770 Nm mit Boost, AWD). Quellen: https://dmassets.hyundai.com/is/content/hyundaiautoever/hyundai-ioniq-6-preislistepdf , https://dmassets.hyundai.com/is/content/hyundaiautoever/hyundai-ioniq-6-n-preislistepdf
+- Hyundai IONIQ 9: 70.850 / 82.850 / 88.100 €, AWD 226 kW. Quelle: https://dmassets.hyundai.com/is/content/hyundaiautoever/hyundai-ioniq-9-preislistepdf
+- Hyundai NEXO 69.900 €. Quelle: https://dmassets.hyundai.com/is/content/hyundaiautoever/hyundai-nexo-preislistepdf
+- Hyundai Kona Hybrid 33.450 €, Systemleistung 102 kW. Quelle: https://www.hyundai.com/de/de/preislisten/kona.html
+- Hyundai Tucson (MJ 2027): HEV 41.240 € (176 kW System); PHEV FWD neu 45.690 € (70 km), PHEV AWD 52.300 € (63 km); PHEV 212 kW System, E-Maschine 79 kW / 334 Nm. Quelle: https://dmassets.hyundai.com/is/content/hyundaiautoever/hyundai-tucson-preisliste-my27pdf
+- Hyundai Santa Fe: HEV 62.750 €, PHEV 65.250 € (212 kW, AC 3,6 kW). Quelle: https://dmassets.hyundai.com/is/content/hyundaiautoever/hyundai-santa-fe-preislistepdf
+- Kia (Preislisten MJ 2027, https://www.kia.com/de/ – Preislisten-PDFs je Modell): EV3 36.190 / 41.590 €, neu 81,4 kWh AWD (47.080 €, 195 kW, 572 km) und EV3 GT (53.990 €, 215 kW, 501 km); EV4 37.590 / 43.240 €, neu 81,4 kWh AWD (48.730 €, 560 km); EV5 FWD 45.990 €, neu AWD (53.290 €, 195 kW); EV6 44.990 / 49.990 / 53.990 €, GT 69.990 €; EV9 63.690 / 66.690 / 70.690 €, GT 90.490 €, 76,1 kWh 10–80 % 20 min; PV5 Passenger 38.690 € (51,5 kWh, 89 kW) / 42.690 €; Niro Hybrid 33.690 €; Sportage HEV 38.990 €, PHEV FWD neu 43.100 €, PHEV AWD 47.600 € (66 km); Sorento HEV 57.190 €, PHEV 61.140 € (55 km).
+- **Kia Niro Plug-in-Hybrid entfernt** (seit Januar 2026 nicht mehr konfigurierbar, keine Preisliste mehr). Quelle: https://web.de/magazine/auto/radikales-facelift-kia-niro-erkennen-41813490
+- Genesis GV60 RWD 53.500 € (https://www.genesis.com/de/de/models/gv60.html); AWD 63.400 € und Performance 73.300 € sowie Electrified GV70 69.050 € aus der Preisliste inkl. Überführung abzüglich 1.180 € hergeleitet; neu GV60 Magma (85.990 €, 478 kW / 790 Nm, 425 km). Quelle: https://www.genesis.com/de/de/models/gv60-magma.html
+- Offen: Genesis-Preise teils hergeleitet (Überführung abgezogen), G80 ohne Preis, GV60 Magma Drehzahl (erbt 15.000/min, unbelegt) und Reichweite 425/445 km; EV5-Preise aus Nettopreisen × 1,19 berechnet; EV5 AWD WLTP fehlt; Kona-Elektro-Nettowerte und Verbrennerangaben der Hybride nicht neu geprüft.
+
+### toyota-lexus.js
+- Toyota Urban Cruiser: Preise 35.990 / 38.990 / 44.990 €. Quelle: https://insideevs.de/news/744152/toyota-urban-cruiser-elektrosuv-daten/
+- Toyota C-HR+: Preise 41.990 (57,7 kWh) / 45.990 (77 kWh FWD) / 53.990 € (77 kWh AWD); 77 kWh FWD WLTP 600 → 607 km; AWD AC 22 kW; 10–80 % 30 → 28 min. Quellen: https://www.electrive.net/2025/12/12/toyota-c-hr-ab-38-990-euro-bestellbar/ , https://ev-database.org/de/pkw/3394/Toyota-C-HRplus-77-kWh , https://ev-database.org/de/pkw/3395/Toyota-C-HRplus-77-kWh-AWD
+- Toyota bZ4X: Preise 42.990 / 47.990 / 50.990 €; netto 54 / 69 kWh; AWD WLTP 520 → 516 km. Quellen: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/toyota-bz4x , https://www.electrive.net/2025/07/16/nach-technik-update-neuer-toyota-bz4x-kostet-ab-42-990-euro/
+- Toyota bZ4X Touring: Preise 51.990 (FWD) / 55.000 € (AWD); 10–80 % 28 min. Quellen: https://ev-database.org/de/pkw/3401/Toyota-bZ4X-Touring-AWD-747-kWh , https://www.electrive.net/2026/02/06/toyota-ruft-fuer-e-kombi-bz4x-touring-zu-anfang-50-000-euro-auf/
+- Toyota Proace City Verso: Preis 38.830 €. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/349016/
+- Toyota Prius Plug-in-Hybrid: Preis 47.990 €. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/xw6/351892/
+- Toyota RAV4 Plug-in-Hybrid FWD: Preis 49.990 €. Quelle: https://heise.de/-11247876
+- Lexus RZ: Preise 57.100 / 63.000 / 78.700 €. Quelle: https://www.electrive.net/2026/02/12/ueberarbeiteter-lexus-rz-ab-57-100-euro-bestellbar/
+- Lexus ES 350e: Preis 59.600 €, netto 72 kWh, WLTP 530 → 581 km; ES 500e netto 71 kWh, WLTP 480 → 529 km. Quelle: https://ecomento.de/?p=132231
+- Lexus UX 300h: Preis 45.200 €. **Lexus UX 300e entfernt** (seit März 2026 nicht mehr bestellbar). Quellen: https://www.electrive.net/2026/03/04/lexus-nimmt-e-version-des-ux-vom-markt/ , https://ecomento.de/2026/03/09/lexus-ux-300e-elektroauto-vom-markt-genommen-in-europa/
+- Offen: C-HR+ AWD WLTP (501/507/546 km), Urban Cruiser Drehmoment/netto, Proace City Verso Batterie/Reichweite (ADAC abweichend), Mirai-Preis, RAV4 PHEV-Reichweite (121–137 km laut heise) und AWD-Preise, ES 500e Preis; ohne Preis: Aygo X, Yaris/Yaris Cross, Corolla, C-HR Hybrid/PHEV, Camry/Highlander, LBX, NX, RX, LM/LS/LC.
+
+### tesla-ford-usa.js
+- Tesla Model 3 RWD (seit 08/2026): Preis 37.970 €, netto 60 / brutto 64 kWh, WLTP 572 km, 420 Nm, DC 175 kW, 24 min. Quelle: https://ev-database.org/de/pkw/3740/Tesla-Model-3-RWD
+- Tesla Model 3 Premium RWD 45.970 € (450 Nm, 28 min), Premium AWD 50.970 €, Performance 59.470 € (28 min). Quellen: https://ev-database.org/de/pkw/3404/Tesla-Model-3-Premium-RWD , https://ev-database.org/de/pkw/3842/Tesla-Model-3-Premium-AWD , https://ev-database.org/de/pkw/3841/Tesla-Model-3-Performance
+- Tesla Model Y Standard 60 kWh: Preis 40.970 €, brutto 64 kWh, LFP, 227 kW, DC 175 kW, 24 min. Quelle: https://ev-database.org/de/pkw/3741/Tesla-Model-Y-RWD
+- Tesla Model Y Standard Long Range 46.990 €. Quelle: https://ecomento.de/2026/01/09/tesla-neue-model-y-standard-version-schafft-657-kilometer/
+- Tesla Model Y Premium RWD 51.970 €, Premium AWD 54.970 € (493 Nm), Performance 63.970 € (brutto 82 kWh, 741 Nm). Quellen: https://ev-database.org/de/pkw/3595/Tesla-Model-Y-Premium-RWD , https://ev-database.org/de/pkw/3843/Tesla-Model-Y-Premium-AWD , https://ev-database.org/de/pkw/3269/Tesla-Model-Y-Performance
+- **Tesla Model S / Model X entfernt** (Produktion eingestellt, nur Bestandsfahrzeuge). Quellen: https://insideevs.de/news/785797/tesla-model-s-x-produktionsende/ , https://insideevs.de/news/767691/tesla-modelx-models-europa-tot/
+- Ford Puma Gen-E (MJ 2026): Preis 36.900 €, netto 46,8 / brutto 53 kWh, 26 min. Quellen: https://ev-database.org/de/pkw/3597/Ford-Puma-Gen-E , https://insideevs.de/news/779263/ford-puma-gen-e2026-reichweite/
+- Ford Explorer Standard Range jetzt 58 kWh LFP: 39.900 €, 444 km, 140 kW, 350 Nm, DC 110 kW, 28 min. Quellen: https://www.electrive.net/2026/03/11/ford-explorer-mit-lfp-batterie-startet-bei-39-990-euro/ , https://insideevs.de/news/785689/ford-explorer-capri-2026-lithiumeisenphossphatbatterie/
+- Ford Explorer Extended Range RWD (79 kWh): 48.900 €, netto 79 / brutto 84 kWh, DC 183 kW, 29 min. Quelle: https://ev-database.org/de/pkw/3645/Ford-Explorer-Extended-Range-RWD ; Extended Range AWD 52.900 €. Quelle: https://insideevs.de/news/729553/ford-explorer-ubersichtsseite-daten-preise/
+- Ford Mustang Mach-E: Standard Range 56.500 €, Extended Range 59.200 €, GT 78.000 €. Quellen: https://ev-database.org/de/pkw/3187/Ford-Mustang-Mach-E-Standard-Range , https://ev-database.org/de/pkw/3190/Ford-Mustang-Mach-E-GT
+- Ford E-Tourneo Courier (ab 03/2026): 36.830 €, WLTP 320 km, Dauerleistung 52 kW, 23 min. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/2generation/349983/
+- Ford Kuga PHEV 45.500 €, E-Maschine 97 kW. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii-facelift/351990/
+- Ford Ranger PHEV 53.181 € (aus 44.690 € netto zzgl. 19 % MwSt. umgerechnet). Quelle: https://de.motor1.com/news/733488/ford-ranger-phev-hybrid-hannover/
+- Cadillac Optiq 65.000 €, Vistiq 99.640 €. Quellen: https://www.electrive.net/2025/10/16/cadillac-optiq-startet-in-deutschland-bei-65-000-euro/ , https://ecomento.de/2025/05/28/cadillac-vistiq-startet-in-deutschland-ab-99-640-euro/
+- Lucid Gravity Grand Touring 119.900 €; neue Variante Gravity Touring 94.900 €, 545 km, 418 kW, AWD. Quelle: https://www.electrive.net/2026/08/18/lucid-gravity-neue-ausstattungslogik-und-startpreis-ab-94-900-euro/
+- Offen: Tesla-Batterie-/Reichweitenwerte der Premium-/Performance-Varianten widersprechen ev-database (79/82 kWh, 750 km usw.), Model Y Performance Leistung (343 vs. 461 kW), alte Model-Y-RWD-Variante evtl. entfallen; Garantiezeile nennt noch Model S/X. Ford Puma Gen-E WLTP (417/419 km), Explorer Extended RWD Nennspannung, Capri-Preise, Mach-E Extended 615 km, Tourneo Courier netto (46,0/46,8 kWh), Tourneo Custom und Kuga-FHEV-Preis; Cadillac Lyriq/Lyriq-V und Lucid Air Preise.
+
+### byd-saic.js
+- BYD Dolphin Surf 23.490 / 27.490 / 31.490 €; Dolphin 60,4 kWh 33.990 €; **Dolphin Active 44,9 kWh entfernt** (nur 12/2023–03/2024 angeboten). Quellen: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/byd/dolphin-surf/1generation/ , https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/byd/dolphin/1generation/
+- BYD Atto 2 45,1 kWh 31.990 €, Comfort 41.990 €. Quellen: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/byd/atto-2/1generation/ , https://www.electrive.net/2025/03/11/byd-ruft-fuer-atto-2-in-deutschland-ab-31-990-euro-auf/
+- BYD Atto 2 DM-i Active 35.990 €, Boost 38.990 € (brutto 18,3 kWh), Spannung 191,5 / 333,9 V, E-Maschine 145 kW / 300 Nm. Quelle: https://www.byd.com/material/byd-site/de/pdfs/atto-2-dm-i/BYD-DE_Leaflet_Atto_2_DMi_MSRP_0326.pdf
+- BYD Atto 3 Evo 44.990 / 50.990 €. Quellen: https://ev-database.org/de/pkw/3474/BYD-ATTO-3-Evo-RWD-Design , https://ev-database.org/de/pkw/3475/BYD-ATTO-3-Evo-AWD-Excellence
+- BYD Seal (Modellpflege 03/2026) 47.990 / 49.990 / 53.990 €. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/byd/seal/1generation-facelift/
+- BYD Seal U 42.990 / 46.490 €; Sealion 7 49.990 / 55.990 / 60.990 €. Quellen: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/byd/seal-u/1generation/ , https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/byd/sealion-7/1generation/
+- BYD Seal U DM-i (MJ 2027): Verbrenner 1.5 Turbo 96 kW, DC 55 kW; Boost/Comfort 150 kW / 300 Nm, System 175 kW, Comfort 130 km; Design AWD 26,6 kWh, 114 km, System 275 kW. Quelle: https://www.byd.com/material/__EU/byd-site/de/preview/SEAL-U-DM-i_Facelift-2027_Brochure_DE.pdf
+- MG MG4 (Modellpflege 03/2026): Varianten ersetzt – Premium 64 kWh (42.990 €, 61,7/64 kWh, 452 km, 140 kW, DC 154 kW, 25 min), Premium 77 kWh (44.990 €, 74,4/77 kWh, 545 km, 180 kW), XPower (46.990 €, 320 kW, 405 km); **bisherige Varianten Standard, Comfort/Luxury und Trophy Extended Range entfernt**. Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mg/mg4/1generation-facelift/
+- MG MG4 Urban 43 kWh 24.990 €, MGS5 EV Standard 37.990 €, MGS6 EV 49.990 / 53.990 €, Cyberster 64.990 / 69.990 €, HS PHEV 40.990 €. Quellen: ADAC Autokatalog (mg4-urban, mgs5, mgs6, cyberster, hs-ehs)
+- Denza Z9GT 142.000 €. Quelle: https://ev-database.org/de/pkw/3730/Denza-Z9GT-12249-kWh-AWD
+- Offen: Atto 2 45,1 kWh und Seal U Elektro evtl. ausgelaufen; Seal/Atto-3-Evo-Reichweiten nach Modellpflege; Preise Seal U DM-i, Seal 6 DM-i, Sealion 5, Han/Tang, MG4 Urban 54 kWh, MGS5 LR, MG IM5/IM6 (Vorschlag: Modell aufteilen); MG HS PHEV Systemleistung (200/220 kW); Denza netto; neue Modelle Dolphin G DM-i, MGS9, ZS PHEV; Maxus nicht geprüft.
+
 ## 2026-12-01 – App-Überarbeitung, Handy-App, Listenpreise (auf Zuruf)
 
 ### App

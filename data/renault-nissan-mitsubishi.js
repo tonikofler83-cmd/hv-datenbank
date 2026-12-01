@@ -14,17 +14,17 @@ EVDB.brand({
     { name: "Renault 5 E-Tech", type: "BEV", seg: "Kleinwagen", platform: "AmpR Small", since: 2024, arch: "400 V", notes: AMPR_S + " Gebaut in Douai.",
       d: { chem: "NMC", cellMaker: "AESC (Douai) / LG Energy Solution", layout: "FWD", motor: "EESM", motorMaker: "Renault (Cléon)", ac: 11 },
       variants: [
-        { name: "Urban Range 90 kW (40 kWh)", net: 40, range: 312, kw: 90, nm: 225, dc: 80 },
-        { name: "Comfort Range 110 kW (52 kWh)", net: 52, range: 410, kw: 110, nm: 245, dc: 100, t: 30 }
+        { name: "Urban Range 90 kW (40 kWh)", price: 26290, net: 40, range: 312, kw: 90, nm: 225, dc: 80 },
+        { name: "Comfort Range 110 kW (52 kWh)", price: 29290, net: 52, range: 410, kw: 110, nm: 245, dc: 100, t: 30 }
       ] },
     { name: "Renault 4 E-Tech", type: "BEV", seg: "Kleinwagen-SUV", platform: "AmpR Small", since: 2025, arch: "400 V", notes: AMPR_S + " Gebaut in Maubeuge.",
       d: { chem: "NMC", cellMaker: "AESC / LG Energy Solution", layout: "FWD", motor: "EESM", motorMaker: "Renault (Cléon)", ac: 11 },
-      variants: [{ name: "Urban Range 90 kW (40 kWh)", net: 40, range: 308, kw: 90, nm: 225, dc: 80 }, { name: "Comfort Range 110 kW (52 kWh)", net: 52, range: 409, kw: 110, nm: 245, dc: 100 }] },
+      variants: [{ name: "Urban Range 90 kW (40 kWh)", price: 27690, net: 40, range: 310, kw: 90, nm: 225, dc: 80 }, { name: "Comfort Range 110 kW (52 kWh)", price: 30690, net: 52, range: 415, kw: 110, nm: 245, dc: 100 }] },
     { name: "Twingo E-Tech", type: "BEV", seg: "Kleinstwagen", platform: "AmpR Small", since: 2026, arch: "400 V", notes: "In rund zwei Jahren mit chinesischem Entwicklungszentrum entwickelt, gebaut in Novo Mesto. Erste LFP-Batterie der Marke (Cell-to-Pack).",
-      variants: [{ name: "60 kW (27,5 kWh)", net: 27.5, gross: 29, chem: "LFP", cellMaker: "CATL", pack: "Cell-to-Pack", range: 262, layout: "FWD", kw: 60, nm: 175, motor: "PSM", ac: 11, dc: 50, t: 30 }] },
+      variants: [{ name: "60 kW (27,5 kWh)", price: 19990, net: 27.5, gross: 29, chem: "LFP", cellMaker: "CATL", pack: "Cell-to-Pack", range: 262, layout: "FWD", kw: 60, nm: 175, motor: "PSM", ac: 11, dc: 50, t: 30 }] },
     { name: "Megane E-Tech (Modelljahr 2026)", type: "BEV", seg: "Kompaktklasse", platform: "AmpR Medium", since: 2022, arch: "400 V",
       notes: AMPR_M + " Modelljahr 2026 mit LFP-Batterie (67 kWh); Einstiegsversion mit 40 kWh entfallen. Serienmäßig 11 kW bidirektionaler AC-Lader, Wärmepumpe und Batterievorkonditionierung, 22 kW AC optional. Ladezeit laut Renault 15–80 % in rund 24 min.",
-      variants: [{ name: "EV67 160 kW", net: 67, v: 400, chem: "LFP", range: 494, layout: "FWD", kw: 160, nm: 300, motor: "EESM", motorMaker: "Renault (Cléon)", ac: 11, dc: 165 }] },
+      variants: [{ name: "EV67 160 kW", price: 34990, net: 67, v: 400, chem: "LFP", range: 494, layout: "FWD", kw: 160, nm: 300, motor: "EESM", motorMaker: "Renault (Cléon)", ac: 11, dc: 165 }] },
     { name: "Scenic E-Tech (Modellpflege 2026)", type: "BEV", seg: "Kompakt-SUV", platform: "AmpR Medium", since: 2024, arch: "400 V",
       notes: AMPR_M + " Modellpflege (seit September 2026 bestellbar, 67-kWh-Version folgt später): neue Batterien – 67 kWh LFP (Cell-to-Pack, wie Megane) oder 89 kWh NMC; Batteriemontage in Douai, Zellen aus Polen. Bidirektionale AC-Lader 11/22 kW. DC 15–80 %: 24 min (67 kWh) bzw. 28 min (89 kWh). WLTP-Reichweite 89 kWh je nach Quelle 632–642 km. Vorgängervarianten 60/87 kWh entfallen.",
       d: { layout: "FWD", kw: 160, motor: "EESM", motorMaker: "Renault (Cléon)", ac: 11 },
@@ -48,13 +48,6 @@ EVDB.brand({
   models: [
     { name: "Spring (2. Generation)", type: "BEV", seg: "Kleinstwagen", platform: "AmpR Small (RG-EV, wie Twingo)", since: 2026, arch: "400 V", notes: "Seit September 2026 bestellbar (ab 17.900 €), erste Auslieferungen Ende 2026; gebaut in Slowenien statt China. Serienmäßig 6,6 kW AC; Power-Paket mit 11 kW AC, 50 kW DC und V2L. Verbrauch 12,7 kWh/100 km.",
       variants: [{ name: "Electric 80 (27,5 kWh)", price: 17900, net: 27.5, gross: 29, chem: "LFP", range: 250, cons: 12.7, layout: "FWD", kw: 60, nm: 175, ac: 6.6, dc: 50, t: 30 }] },
-    { name: "Spring (1. Generation)", type: "BEV", seg: "Kleinstwagen", platform: "CMF-A", since: 2021, arch: "400 V", notes: "Gebaut in China (Dongfeng). Modelljahr 2026 mit LFP-Batterie und stärkeren Motoren. Wird durch die 2. Generation abgelöst.",
-      d: { layout: "FWD", motor: "PSM", ac: 7 },
-      variants: [
-        { name: "Electric 70 (2026)", net: 24.3, chem: "LFP", range: 221, kw: 52, dc: 40 },
-        { name: "Electric 100 (2026)", net: 24.3, chem: "LFP", range: 225, kw: 75, dc: 40 },
-        { name: "Electric 65 (bis 2025)", net: 26.8, chem: "NMC", range: 228, kw: 48, nm: 113, dc: 30 }
-      ] },
     { name: "Duster / Bigster / Jogger Hybrid", type: "HEV", seg: "Kompakt-SUV / Van", platform: "CMF-B", since: 2023, arch: "230 V", hybrid: ETECH,
       variants: [Object.assign({}, ET145, { name: "Hybrid 140" }), Object.assign({}, ET160, { name: "Hybrid 155" })] }
   ]
@@ -70,7 +63,7 @@ EVDB.brand({
     { name: "A390", type: "BEV", seg: "Sport-Fastback", platform: "AmpR Medium", since: 2025, arch: "400 V",
       notes: "Drei E-Maschinen: eine fremderregte Synchronmaschine vorn, zwei PSM hinten für aktives Torque Vectoring. Zellen von Verkor (Dünkirchen), Fertigung in Dieppe.",
       d: { net: 89, chem: "NMC", cellMaker: "Verkor", layout: "AWD", motor: "EESM + PSM", ac: 11 },
-      variants: [{ name: "GT", range: 555, kw: 295, nm: 650, dc: 150 }, { name: "GTS", range: 520, kw: 345, nm: 808, dc: 190 }] }
+      variants: [{ name: "GT", price: 67500, range: 555, kw: 295, nm: 650, dc: 150 }, { name: "GTS", price: 78000, range: 520, kw: 345, nm: 808, dc: 190 }] }
   ]
 });
 
@@ -82,18 +75,16 @@ EVDB.brand({
       variants: [{ name: "60 kW (27,5 kWh)", price: 19990, net: 27.5, gross: 29, chem: "LFP", range: 259, cons: 12.4, layout: "FWD", kw: 60, nm: 175, ac: 11, dc: 50 }] },
     { name: "Micra (6. Generation)", type: "BEV", seg: "Kleinwagen", platform: "AmpR Small", since: 2025, arch: "400 V", notes: "Technikbruder des Renault 5, gebaut in Douai.",
       d: { chem: "NMC", cellMaker: "AESC", layout: "FWD", motor: "EESM", motorMaker: "Renault (Cléon)", ac: 11 },
-      variants: [{ name: "90 kW (40 kWh)", net: 40, range: 317, kw: 90, nm: 225, dc: 80 }, { name: "110 kW (52 kWh)", net: 52, range: 416, kw: 110, nm: 245, dc: 100 }] },
+      variants: [{ name: "90 kW (40 kWh)", price: 26290, net: 40, range: 325, kw: 90, nm: 225, dc: 80 }, { name: "110 kW (52 kWh)", price: 31290, net: 52, range: 427, kw: 110, nm: 245, dc: 100 }] },
     { name: "Leaf (3. Generation)", type: "BEV", seg: "Kompakt-Crossover", platform: "CMF-EV", since: 2026, arch: "400 V",
       notes: "3-in-1-Antrieb (Motor, Inverter, Getriebe), flüssigkeitsgekühlte Batterie, CCS statt CHAdeMO, V2L/V2G. Gebaut in Sunderland.",
       d: { chem: "NMC", cellMaker: "AESC", layout: "FWD", motor: "EESM", ac: 11 },
-      variants: [{ name: "52 kWh", net: 52, range: 436, kw: 130, nm: 345, dc: 105 }, { name: "75 kWh", net: 75, range: 624, kw: 160, nm: 355, dc: 150, t: 30 }] },
-    { name: "Ariya", type: "BEV", seg: "Mittelklasse-SUV", platform: "CMF-EV", since: 2022, arch: "400 V",
+      variants: [{ name: "52 kWh", price: 35950, net: 52, range: 436, kw: 130, nm: 345, dc: 105 }, { name: "75 kWh", price: 41200, net: 75, range: 624, kw: 160, nm: 355, dc: 150, t: 30 }] },
+    { name: "Ariya", type: "BEV", seg: "Mittelklasse-SUV", platform: "CMF-EV", since: 2022, arch: "400 V", notes: "Modellpflege 2026: in Deutschland nur noch mit 87-kWh-Batterie (Ausstattung Evolve Pack); 63-kWh-Version und Nismo entfallen.",
       d: { chem: "NMC", cellMaker: "CATL", motor: "EESM", ac: 22, dc: 130 },
       variants: [
-        { name: "63 kWh", net: 63, gross: 66, range: 403, layout: "FWD", kw: 160, nm: 300 },
-        { name: "87 kWh", net: 87, gross: 91, range: 533, layout: "FWD", kw: 178, nm: 300 },
-        { name: "87 kWh e-4ORCE", net: 87, gross: 91, range: 515, layout: "AWD", kw: 225, nm: 600 },
-        { name: "Nismo e-4ORCE", net: 87, gross: 91, range: 417, layout: "AWD", kw: 320, nm: 600 }
+        { name: "87 kWh", price: 58840, net: 87, gross: 91, range: 533, layout: "FWD", kw: 178, nm: 300 },
+        { name: "87 kWh e-4ORCE", price: 63840, net: 87, gross: 91, range: 515, layout: "AWD", kw: 225, nm: 600 }
       ] },
     { name: "Juke (Elektro)", type: "BEV", seg: "Kleinwagen-SUV", platform: "CMF-EV", since: 2027, status: "planned", arch: "400 V", notes: "Elektrischer Nachfolger angekündigt, Fertigung in Sunderland.", variants: [] },
     { name: "Qashqai e-Power", type: "HEV", seg: "Kompakt-SUV", platform: "CMF-C", since: 2022, arch: "400 V",
@@ -117,8 +108,8 @@ EVDB.brand({
     { name: "Outlander Plug-in-Hybrid", type: "PHEV", seg: "SUV", platform: "CMF-CD", since: 2025, arch: "400 V",
       hybrid: "seriell-parallel mit Axle-Split-Allrad: zwei E-Maschinen (vorn/hinten), Verbrenner treibt meist den Generator und wird bei höherem Tempo direkt zugeschaltet (eine feste Übersetzung)",
       variants: [{ name: "Plug-in-Hybrid S-AWC", net: 22.7, chem: "NMC", range: 86, layout: "AWD", kw: 185, motor: "PSM", motorMaker: "vorn 85 kW, hinten 100 kW", ice: "2.4 Vierzylinder-Sauger, 100 kW", sysKw: 225, gearbox: "feste Übersetzung (kein Schaltgetriebe)", ac: 3.7, dc: 50, port: "Typ 2 + CHAdeMO" }] },
-    { name: "Eclipse Cross (Elektro)", type: "BEV", seg: "Kompakt-SUV", platform: "AmpR Medium", since: 2025, arch: "400 V", notes: "Technikbruder des Renault Scenic E-Tech, gebaut in Douai.",
-      variants: [{ name: "Long Range 160 kW (87 kWh)", net: 87, chem: "NMC", cellMaker: "LG Energy Solution", range: 600, layout: "FWD", kw: 160, nm: 300, motor: "EESM", ac: 22, dc: 150 }] },
+    { name: "Eclipse Cross (Elektro)", type: "BEV", seg: "Kompakt-SUV", platform: "AmpR Medium", since: 2025, arch: "400 V", notes: "Technikbruder des Renault Scenic E-Tech, gebaut in Douai. Wie beim Scenic angekündigt: neue Batterien 67 kWh LFP und 89 kWh NMC (Verfügbarkeit gegen Ende 2026).",
+      variants: [{ name: "Long Range 160 kW (87 kWh)", price: 47990, net: 87, chem: "NMC", cellMaker: "LG Energy Solution", range: 600, layout: "FWD", kw: 160, nm: 300, motor: "EESM", ac: 22, dc: 150 }] },
     { name: "Colt / ASX / Grandis Hybrid", type: "HEV", seg: "Kleinwagen bis Kompakt-SUV", platform: "CMF-B", since: 2023, arch: "230 V", notes: "Baugleich mit Renault Clio / Captur / Symbioz.", hybrid: ETECH, variants: [ET145, ET160] }
   ]
 });

@@ -17,14 +17,14 @@ const medAwd = (name, range) => ({ name, net: 73, chem: "NMC", cellMaker: "ACC",
 const phev = (name, range, net) => ({ name, net: net || 17.9, chem: "NMC", range, layout: "FWD", kw: 92, motor: "PSM", ice: "1.6 Turbo-Benziner, 110 kW", sysKw: 143, gearbox: "7-Gang-DKG e-DCS7", ac: 7.4 });
 
 EVDB.brand({ id: "peugeot", name: "Peugeot", country: "Frankreich", group: "Stellantis", warranty: W, models: [
-  { name: "E-208 / E-208 GTi", type: "BEV", seg: "Kleinwagen", platform: "e-CMP", since: 2019, arch: "400 V", notes: ECMP + " E-208 GTi (ab September 2026) mit mechanischem Sperrdifferenzial. Nachfolger auf STLA Small angekündigt (Produktionsstart Ende 2026).", variants: [ecmp50("100 kW (50 kWh)", 362), ecmp("115 kW (54 kWh)", 410), ecmpHot("GTi 207 kW", 374)] },
-  { name: "E-2008", type: "BEV", seg: "Kleinwagen-SUV", platform: "e-CMP", since: 2020, arch: "400 V", notes: ECMP, variants: [ecmp("115 kW (54 kWh)", 406)] },
+  { name: "E-208 / E-208 GTi", type: "BEV", seg: "Kleinwagen", platform: "e-CMP", since: 2019, arch: "400 V", notes: ECMP + " E-208 GTi (ab September 2026) mit mechanischem Sperrdifferenzial. Nachfolger auf STLA Small angekündigt (Produktionsstart Ende 2026).", variants: [Object.assign(ecmp50("100 kW (50 kWh)", 362), { price: 36675 }), ecmp("115 kW (54 kWh)", 410, { price: 37675 }), Object.assign(ecmpHot("GTi 207 kW", 374), { price: 44900 })] },
+  { name: "E-2008", type: "BEV", seg: "Kleinwagen-SUV", platform: "e-CMP", since: 2020, arch: "400 V", notes: ECMP, variants: [ecmp("115 kW (54 kWh)", 406, { price: 40700 })] },
   { name: "E-308 / E-308 SW", type: "BEV", seg: "Kompaktklasse", platform: "EMP2 V3", since: 2023, arch: "400 V", notes: "Seit dem Facelift (Modelljahr 2026) Batterie mit 58 kWh brutto (55,4 statt 50,8 kWh nutzbar), Vehicle-to-Load.",
-    variants: [{ name: "115 kW (58 kWh)", net: 55.4, gross: 58.3, chem: "NMC", range: 450, layout: "FWD", kw: 115, nm: 270, motor: "PSM", ac: 11, dc: 100 }] },
+    variants: [{ name: "115 kW (58 kWh)", price: 42635, net: 55.4, gross: 58.4, chem: "NMC", range: 450, layout: "FWD", kw: 115, nm: 270, motor: "PSM", ac: 11, dc: 100 }] },
   { name: "E-408", type: "BEV", seg: "Mittelklasse-Fastback", platform: "EMP2 V3", since: 2024, arch: "400 V",
-    variants: [{ name: "157 kW (58 kWh)", net: 58.2, chem: "NMC", range: 453, layout: "FWD", kw: 157, nm: 345, motor: "PSM", ac: 11, dc: 120 }] },
-  { name: "E-3008 / E-5008", type: "BEV", seg: "Kompakt-SUV / 7-Sitzer", platform: "STLA Medium", since: 2024, arch: "400 V", notes: MEDIUM,
-    variants: [med73("157 kW (73 kWh)", 527), med97("Long Range 170 kW (97 kWh)", 700), medAwd("Dual Motor 239 kW", 490)] },
+    variants: [{ name: "157 kW (58 kWh)", price: 47750, net: 58.2, chem: "NMC", range: 453, layout: "FWD", kw: 157, nm: 345, motor: "PSM", ac: 11, dc: 120 }] },
+  { name: "E-3008 / E-5008", type: "BEV", seg: "Kompakt-SUV / 7-Sitzer", platform: "STLA Medium", since: 2024, arch: "400 V", notes: MEDIUM + " Preise: E-3008.",
+    variants: [Object.assign(med73("157 kW (73 kWh)", 527), { price: 48090 }), Object.assign(med97("Long Range 170 kW (97 kWh)", 700), { price: 54190 }), Object.assign(medAwd("Dual Motor 239 kW", 490), { price: 52590 })] },
   { name: "308 / 408 / 3008 / 5008 Plug-in-Hybrid", type: "PHEV", seg: "Kompaktklasse bis SUV", platform: "EMP2 / STLA Medium", since: 2024, arch: "400 V", hybrid: PHEV_NEW,
     variants: [phev("Plug-in-Hybrid 195", 85)] },
   { name: "E-Rifter / E-Traveller", type: "BEV", seg: "Hochdachkombi / Van", platform: "EMP2", since: 2021, arch: "400 V",
@@ -34,11 +34,11 @@ EVDB.brand({ id: "peugeot", name: "Peugeot", country: "Frankreich", group: "Stel
 
 EVDB.brand({ id: "citroen", name: "Citroën", country: "Frankreich", group: "Stellantis", warranty: W, models: [
   { name: "ë-C3", type: "BEV", seg: "Kleinwagen", platform: "Smart Car", since: 2024, arch: "400 V", notes: SMALL,
-    variants: [smart("83 kW (44 kWh)", 326), { name: "Urban Range (30 kWh)", net: 30, chem: "LFP", range: 212, layout: "FWD", kw: 83, motor: "PSM", ac: 7.4, dc: 30 }] },
+    variants: [Object.assign(smart("83 kW (44 kWh)", 326), { price: 23450 }), { name: "Urban Range (30 kWh)", net: 30, chem: "LFP", range: 212, layout: "FWD", kw: 83, motor: "PSM", ac: 7.4, dc: 30 }] },
   { name: "ë-C3 Aircross", type: "BEV", seg: "Kleinwagen-SUV", platform: "Smart Car", since: 2024, arch: "400 V", notes: SMALL,
-    variants: [smart("Standard Range (44 kWh)", 303), { name: "Extended Range (54 kWh)", net: 54, chem: "LFP", range: 400, layout: "FWD", kw: 83, motor: "PSM", ac: 7.4, dc: 100 }] },
+    variants: [Object.assign(smart("Standard Range (44 kWh)", 303), { price: 26490 }), { name: "Extended Range (54 kWh)", price: 31240, net: 54, chem: "LFP", range: 400, layout: "FWD", kw: 83, motor: "PSM", ac: 7.4, dc: 100 }] },
   { name: "ë-C4 / ë-C4 X", type: "BEV", seg: "Kompaktklasse", platform: "e-CMP", since: 2020, arch: "400 V", notes: ECMP, variants: [ecmp50("100 kW (50 kWh)", 355), ecmp("115 kW (54 kWh)", 415)] },
-  { name: "ë-C5 Aircross", type: "BEV", seg: "Kompakt-SUV", platform: "STLA Medium", since: 2025, arch: "400 V", notes: MEDIUM, variants: [med73("157 kW (73 kWh)", 520), Object.assign(med97("Long Range 170 kW (97 kWh)", 679), { gross: 104 })] },
+  { name: "ë-C5 Aircross", type: "BEV", seg: "Kompakt-SUV", platform: "STLA Medium", since: 2025, arch: "400 V", notes: MEDIUM, variants: [Object.assign(med73("157 kW (73 kWh)", 520), { price: 42590 }), Object.assign(med97("Long Range 170 kW (97 kWh)", 679), { gross: 104, price: 49690 })] },
   { name: "C5 Aircross Plug-in-Hybrid", type: "PHEV", seg: "Kompakt-SUV", platform: "STLA Medium", since: 2025, arch: "400 V", hybrid: PHEV_NEW, variants: [phev("Plug-in-Hybrid 195", 86, 21)] },
   { name: "ë-Berlingo / ë-SpaceTourer", type: "BEV", seg: "Hochdachkombi / Van", platform: "EMP2", since: 2021, arch: "400 V",
     variants: [{ name: "ë-Berlingo 100 kW (52 kWh)", net: 50, gross: 52, chem: "NMC", range: 343, layout: "FWD", kw: 100, nm: 270, motor: "PSM", ac: 11, dc: 100 }] }
@@ -60,14 +60,14 @@ EVDB.brand({ id: "ds", name: "DS Automobiles", country: "Frankreich", group: "St
 ] });
 
 EVDB.brand({ id: "opel", name: "Opel", country: "Deutschland", group: "Stellantis", warranty: W, models: [
-  { name: "Corsa Electric / Corsa GSE", type: "BEV", seg: "Kleinwagen", platform: "e-CMP", since: 2019, arch: "400 V", notes: ECMP + " Corsa GSE seit September 2026 bestellbar.", variants: [ecmp50("100 kW (50 kWh)", 357), ecmp("115 kW (54 kWh)", 405), ecmpHot("GSE 207 kW", 374)] },
-  { name: "Mokka Electric / Mokka GSE", type: "BEV", seg: "Kleinwagen-SUV", platform: "e-CMP", since: 2020, arch: "400 V", notes: ECMP, variants: [ecmp("115 kW (54 kWh)", 403), ecmpHot("GSE 207 kW", 336)] },
+  { name: "Corsa Electric / Corsa GSE", type: "BEV", seg: "Kleinwagen", platform: "e-CMP", since: 2019, arch: "400 V", notes: ECMP + " Corsa GSE seit September 2026 bestellbar.", variants: [Object.assign(ecmp50("100 kW (50 kWh)", 357), { price: 29990 }), ecmp("115 kW (54 kWh)", 405, { price: 31490 }), Object.assign(ecmpHot("GSE 207 kW", 374), { price: 39900 })] },
+  { name: "Mokka Electric / Mokka GSE", type: "BEV", seg: "Kleinwagen-SUV", platform: "e-CMP", since: 2020, arch: "400 V", notes: ECMP, variants: [ecmp("115 kW (54 kWh)", 403, { price: 36990 }), Object.assign(ecmpHot("GSE 207 kW", 336), { price: 47800 })] },
   { name: "Astra Electric / Sports Tourer Electric", type: "BEV", seg: "Kompaktklasse", platform: "EMP2 V3", since: 2023, arch: "400 V", notes: "Seit dem Facelift 2026 Batterie mit 58 statt 54 kWh brutto (rund 55 kWh nutzbar), Vehicle-to-Load. DC 20–80 % in ca. 32 min.",
     variants: [{ name: "115 kW (58 kWh)", net: 55.4, gross: 58.4, v: 377, chem: "NMC", range: 454, cons: 15.3, layout: "FWD", kw: 115, nm: 270, motor: "PSM", ac: 11, dc: 100 }] },
   { name: "Frontera Electric", type: "BEV", seg: "Kleinwagen-SUV", platform: "Smart Car", since: 2024, arch: "400 V", notes: SMALL,
-    variants: [smart("83 kW (44 kWh)", 305), { name: "Extended Range (54 kWh)", net: 54, chem: "LFP", range: 408, layout: "FWD", kw: 83, motor: "PSM", ac: 7.4, dc: 100 }] },
+    variants: [Object.assign(smart("83 kW (44 kWh)", 305), { price: 29340 }), { name: "Extended Range (54 kWh)", price: 33040, net: 54, chem: "LFP", range: 408, layout: "FWD", kw: 83, motor: "PSM", ac: 7.4, dc: 100 }] },
   { name: "Grandland Electric", type: "BEV", seg: "Kompakt-SUV", platform: "STLA Medium", since: 2024, arch: "400 V", notes: MEDIUM + " Gebaut in Eisenach.",
-    variants: [med73("157 kW (73 kWh)", 523), med97("Long Range 170 kW (97 kWh)", 694), medAwd("AWD 239 kW", 501)] },
+    variants: [Object.assign(med73("157 kW (73 kWh)", 523), { price: 45550 }), Object.assign(med97("Long Range 170 kW (97 kWh)", 694), { price: 51950 }), Object.assign(medAwd("AWD 239 kW", 501), { price: 51950 })] },
   { name: "Astra / Grandland Plug-in-Hybrid", type: "PHEV", seg: "Kompaktklasse / SUV", platform: "EMP2 / STLA Medium", since: 2024, arch: "400 V", hybrid: PHEV_NEW, variants: [phev("Plug-in-Hybrid 195", 87)] },
   { name: "Combo / Zafira / Vivaro Electric", type: "BEV", seg: "Hochdachkombi / Van", platform: "EMP2", since: 2021, arch: "400 V",
     variants: [{ name: "Combo Electric 100 kW (52 kWh)", net: 50, gross: 52, chem: "NMC", range: 345, layout: "FWD", kw: 100, nm: 270, motor: "PSM", ac: 11, dc: 100 }] }
@@ -79,10 +79,11 @@ EVDB.brand({ id: "fiat", name: "Fiat", country: "Italien", group: "Stellantis", 
     d: { chem: "NMC", cellMaker: "Samsung SDI", layout: "FWD", motor: "PSM", ac: 11 },
     variants: [
       { name: "70 kW (23,8 kWh)", net: 21.3, gross: 23.8, range: 190, kw: 70, nm: 220, dc: 50 },
-      { name: "87 kW (42 kWh)", net: 37.3, gross: 42, range: 320, kw: 87, nm: 220, dc: 85, t: 35 }
+      { name: "87 kW (42 kWh)", price: 30990, net: 37.3, gross: 42, range: 320, kw: 87, nm: 220, dc: 85, t: 35 }
     ] },
-  { name: "Grande Panda Elektro", type: "BEV", seg: "Kleinwagen", platform: "Smart Car", since: 2025, arch: "400 V", notes: SMALL + " Gebaut in Kragujevac (Serbien). Ausziehbares Spiral-Ladekabel (AC) in der Front.", variants: [smart("83 kW (44 kWh)", 320)] },
-  { name: "600e", type: "BEV", seg: "Kleinwagen-SUV", platform: "e-CMP", since: 2023, arch: "400 V", notes: ECMP + " Gebaut in Tychy (Polen).", variants: [ecmp("115 kW (54 kWh)", 409)] },
+  { name: "Grande Panda Elektro", type: "BEV", seg: "Kleinwagen", platform: "Smart Car", since: 2025, arch: "400 V", notes: SMALL + " Gebaut in Kragujevac (Serbien). Ausziehbares Spiral-Ladekabel (AC) in der Front. Seit Oktober 2026 auch mit 54-kWh-Batterie bestellbar.",
+    variants: [smart("83 kW (44 kWh)", 320), { name: "83 kW (54 kWh)", price: 28990, net: 52.8, gross: 54, chem: "LFP", range: 400, layout: "FWD", kw: 83, nm: 122, motor: "PSM", ac: 11, dc: 100 }] },
+  { name: "600e", type: "BEV", seg: "Kleinwagen-SUV", platform: "e-CMP", since: 2023, arch: "400 V", notes: ECMP + " Gebaut in Tychy (Polen).", variants: [ecmp("115 kW (54 kWh)", 409, { price: 31990 })] },
   { name: "E-Doblò / E-Ulysse", type: "BEV", seg: "Hochdachkombi / Van", platform: "EMP2", since: 2022, arch: "400 V",
     variants: [{ name: "E-Doblò 100 kW (52 kWh)", net: 50, gross: 52, chem: "NMC", range: 340, layout: "FWD", kw: 100, nm: 270, motor: "PSM", ac: 11, dc: 100 }] }
 ] });
@@ -109,9 +110,9 @@ EVDB.brand({ id: "lancia", name: "Lancia", country: "Italien", group: "Stellanti
 ] });
 
 EVDB.brand({ id: "jeep", name: "Jeep", country: "USA", group: "Stellantis", warranty: W, models: [
-  { name: "Avenger Elektro", type: "BEV", seg: "Kleinwagen-SUV", platform: "e-CMP", since: 2023, arch: "400 V", notes: ECMP + " Gebaut in Tychy (Polen).", variants: [ecmp("115 kW (54 kWh)", 400)] },
+  { name: "Avenger Elektro", type: "BEV", seg: "Kleinwagen-SUV", platform: "e-CMP", since: 2023, arch: "400 V", notes: ECMP + " Gebaut in Tychy (Polen).", variants: [ecmp("115 kW (54 kWh)", 400, { price: 38500 })] },
   { name: "Compass (3. Generation)", type: "BEV", seg: "Kompakt-SUV", platform: "STLA Medium", since: 2025, arch: "400 V", notes: MEDIUM + " Gebaut in Melfi.",
-    variants: [Object.assign(med73("157 kW (74 kWh)", 500), { net: 73.7 }), Object.assign(med97("Long Range 170 kW (96 kWh)", 674), { net: 96.3 }),
+    variants: [Object.assign(med73("157 kW (74 kWh)", 500), { net: 73.7, price: 47900 }), Object.assign(med97("Long Range 170 kW (96 kWh)", 674), { net: 96.3 }),
                { name: "4xe 276 kW (AWD)", net: 96.1, gross: 103, chem: "NMC", cellMaker: "ACC", range: 606, cons: 19.5, layout: "AWD", kw: 276, motor: "PSM", ac: 11, dc: 160 }] },
   { name: "Compass Plug-in-Hybrid", type: "PHEV", seg: "Kompakt-SUV", platform: "STLA Medium", since: 2025, arch: "400 V", hybrid: PHEV_NEW, variants: [phev("Plug-in-Hybrid 195", 85)] },
   { name: "Wrangler 4xe / Grand Cherokee 4xe", type: "PHEV", seg: "Geländewagen / SUV", since: 2021, arch: "400 V",
@@ -134,7 +135,7 @@ EVDB.brand({ id: "leapmotor", name: "Leapmotor", country: "China", group: "Leapm
   warranty: { vehicle: "4 Jahre / 100.000 km", hv: "8 Jahre / 160.000 km" },
   note: "Vertrieb in Europa über das Stellantis-Händlernetz seit Herbst 2024.", models: [
   { name: "T03", type: "BEV", seg: "Kleinstwagen", since: 2024, arch: "400 V",
-    variants: [{ name: "T03", net: 37.3, range: 265, layout: "FWD", kw: 70, nm: 158, motor: "PSM", ac: 6.6, dc: 48, t: 36 }] },
+    variants: [{ name: "T03", price: 18900, net: 37.3, range: 265, layout: "FWD", kw: 70, nm: 158, motor: "PSM", ac: 6.6, dc: 48, t: 36 }] },
   { name: "B10", type: "BEV", seg: "Kompakt-SUV", platform: "LEAP 3.5", since: 2025, arch: "400 V", notes: "Cell-to-Chassis-Batterie, zentrale Rechnerarchitektur.",
     d: { chem: "LFP", pack: "Cell-to-Chassis", layout: "RWD", kw: 160, nm: 240, motor: "PSM", ac: 11, dc: 168 },
     variants: [{ name: "Pro (56,2 kWh)", net: 56.2, range: 361 }, { name: "Pro Max (67,1 kWh)", net: 67.1, range: 434 }] },
@@ -152,9 +153,9 @@ EVDB.brand({ id: "leapmotor", name: "Leapmotor", country: "China", group: "Leapm
     variants: [{ name: "Hybrid EV (18,8 kWh)", range: 86, layout: "RWD", kw: 160, nm: 240, ice: "1.5 Benziner (Generator, 50 kW)", ac: 6.6, dc: 46 }] },
   { name: "B05", type: "BEV", seg: "Kompaktklasse", platform: "LEAP 3.5", since: 2026, arch: "400 V", notes: "Kompakter Fünftürer (4,43 m), in Europa seit Ende April 2026 bestellbar.",
     d: { kw: 160, nm: 240, layout: "RWD", chem: "LFP", pack: "Cell-to-Chassis", ac: 11 },
-    variants: [{ name: "Pro (56,2 kWh)", net: 56.2, range: 401 }, { name: "ProMax (67,1 kWh)", net: 67.1, range: 482 }] },
+    variants: [{ name: "Pro (56,2 kWh)", price: 27900, net: 56.2, range: 401 }, { name: "ProMax (67,1 kWh)", price: 30900, net: 67.1, range: 482 }] },
   { name: "B03X", type: "BEV", seg: "Kleinwagen-SUV", since: 2026, arch: "400 V", notes: "Seit 01.07.2026 bestellbar. Batterie als tragendes Strukturteil („Cell-to-Chassis 2.0 Plus“). DC-Laden 30–80 % in 16 bzw. 17 min.",
     d: { chem: "LFP", pack: "Cell-to-Chassis", layout: "FWD", ac: 11 },
-    variants: [{ name: "Life (39,8 kWh)", net: 39, gross: 39.8, range: 292, kw: 130 }, { name: "Design (53,0 kWh)", range: 382, kw: 145, dc: 133 }] }
+    variants: [{ name: "Life (39,8 kWh)", price: 25400, net: 39, gross: 39.8, range: 292, kw: 130 }, { name: "Design (53,0 kWh)", price: 29900, range: 382, kw: 145, dc: 133 }] }
 ] });
 })();
