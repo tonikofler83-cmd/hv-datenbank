@@ -223,7 +223,7 @@ EVDB.brand({
       ] },
     { name: "Cupra Tavascan", type: "BEV", seg: "SUV-Coupé", platform: "MEB", since: 2024, arch: "400 V", notes: MEB + " Produktion in Anhui (China).",
       d: { net: 77, gross: 82, v: 352, chem: "NMC", motor: "PSM", motorMaker: "VW Kassel, APP550", ac: 11, dc: 135 },
-      variants: [{ name: "Endurance", range: 568, layout: "RWD", kw: 210, kwCont: 89, nm: 545 }, { name: "VZ", range: 522, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM" }] },
+      variants: [{ name: "Endurance", price: 53340, range: 568, layout: "RWD", kw: 210, kwCont: 89, nm: 545 }, { name: "VZ", price: 57910, range: 522, layout: "AWD", kw: 250, nm: 545, motor: "PSM + ASM" }] },
     { name: "Cupra Raval", type: "BEV", seg: "Kleinwagen", platform: "MEB+ (Frontantrieb)", since: 2026, arch: "400 V",
       notes: "Technikbruder des VW ID. Polo, gebaut in Martorell. Bestellbar seit April 2026; die 37-kWh-LFP-Versionen laufen seit Herbst 2026 an.",
       d: { layout: "FWD", motor: "PSM", pack: "Cell-to-Pack", ac: 11 },
@@ -273,7 +273,7 @@ EVDB.brand({
       hybrid: "parallel (P2): E-Maschine im 8-Gang-Tiptronic S",
       d: { net: 21.8, gross: 25.9, chem: "NMC", layout: "AWD", kw: 130, nm: 460, motor: "PSM", gearbox: "8-Gang-Tiptronic S", ac: 11 },
       variants: [
-        { name: "E-Hybrid", range: 90, ice: "3.0 V6 Turbo, 224 kW", sysKw: 346 },
+        { name: "E-Hybrid", price: 117100, range: 90, ice: "3.0 V6 Turbo, 224 kW", sysKw: 346 },
         { name: "S E-Hybrid", range: 90, ice: "3.0 V6 Turbo, 260 kW", sysKw: 382 },
         { name: "Turbo E-Hybrid", range: 82, ice: "4.0 V8 Biturbo, 441 kW", sysKw: 544 }
       ] },
@@ -281,7 +281,7 @@ EVDB.brand({
       hybrid: "parallel (P2): E-Maschine ölgekühlt im Gehäuse des 8-Gang-PDK integriert",
       d: { net: 21.8, gross: 25.9, chem: "NMC", layout: "AWD", kw: 140, nm: 450, motor: "PSM", gearbox: "8-Gang-PDK", ac: 11 },
       variants: [
-        { name: "4 E-Hybrid", range: 96, ice: "2.9 V6 Biturbo, 224 kW", sysKw: 346 },
+        { name: "4 E-Hybrid", price: 132800, range: 96, ice: "2.9 V6 Biturbo, 224 kW", sysKw: 346 },
         { name: "4S E-Hybrid", range: 92, ice: "2.9 V6 Biturbo, 260 kW", sysKw: 400 },
         { name: "Turbo S E-Hybrid", range: 88, ice: "4.0 V8 Biturbo, 441 kW", sysKw: 575 }
       ] },

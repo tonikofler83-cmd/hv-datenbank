@@ -71,7 +71,7 @@ EVDB.brand({
     { name: "T10X", type: "BEV", seg: "Kompakt-SUV", since: 2025, arch: "400 V", d: { chem: "NMC", cellMaker: "Siro (Farasis)", motor: "PSM", ac: 11, dc: 180, t: 28 },
       variants: [
         { name: "RWD Standard Range (52,4 kWh)", gross: 52.4, range: 314, layout: "RWD", kw: 160, nm: 350 },
-        { name: "RWD Long Range (88,5 kWh)", gross: 88.5, range: 523, layout: "RWD", kw: 160, nm: 350 },
+        { name: "RWD Long Range (88,5 kWh)", price: 41200, gross: 88.5, range: 523, layout: "RWD", kw: 160, nm: 350 },
         { name: "AWD Long Range (88,5 kWh)", gross: 88.5, range: 468, layout: "AWD", kw: 320, nm: 700 }
       ] },
     { name: "T10F", type: "BEV", seg: "Mittelklasse-Fastback", since: 2025, arch: "400 V", d: { chem: "NMC", cellMaker: "Siro (Farasis)", motor: "PSM", ac: 11, dc: 180 },

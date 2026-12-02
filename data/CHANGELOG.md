@@ -36,6 +36,23 @@ Zuletzt geprüft (30.11.2026): hyundai-kia.js (nur Staria Elektro, Kia EV2, Niro
 
 Nächste drei Dateien: toyota-lexus.js, tesla-ford-usa.js, sonstige-exoten.js (japan-weitere.js, geely-gruppe.js und china-weitere.js am 01.12.2026 nachgeholt, aber nur teilweise; hyundai-kia.js und geely-gruppe.js gründlich wiederholen, ebenso stellantis.js und renault-nissan-mitsubishi.js sowie vw-konzern.js, bmw-group.js, mercedes.js, sonstige-exoten.js, byd-saic.js und china-weitere.js bei Gelegenheit gründlicher wiederholen)
 
+## 2026-12-02 – Cloud-Lauf Nachholung B
+
+Geprüft: sonstige-exoten.js, vw-konzern.js, stellantis.js (Schwerpunkt Listenpreise). Nur 6 neue Preise belegbar (320 → 326). Einschränkung: WebFetch war gesperrt (autobild.de, ev-database.org nicht erreichbar), es standen nur Suchergebnis-Zusammenfassungen zur Verfügung; widersprüchliche oder unklare Werte wurden daher bewusst nicht eingetragen. Syntaxprüfung bestanden (71 Marken, 349 Modelle, 326 Preise, alle Varianten mit layout).
+### vw-konzern.js
+- Porsche Cayenne E-Hybrid 117.100 € (Konfigurator MY2027): https://configurator.porsche.com/de-DE/mode/model/9YAAV1/
+- Porsche Panamera 4 E-Hybrid 132.800 €: https://www.porsche.com/germany/models/panamera/panamera-models/panamera-4-e-hybrid/
+- Cupra Tavascan Endurance 53.340 €, VZ 57.910 € (laut deutscher Cupra-Website; Fachmedien nennen 54.400 / 58.950 €): https://www.cupraofficial.de/ , https://insideevs.de/news/722435/cupra-tavascan-zwei-versionen-konfigurierbar/
+### stellantis.js
+- Abarth 600e Turismo 41.990 € (nach Preissenkung): https://www.auto-motor-und-sport.de/elektroauto/abarth-600e-competizione-der-skorpion-sticht-noch-schaerfer/
+### sonstige-exoten.js
+- Togg T10X RWD Long Range 41.200 € (Deutschlandstart): https://de.motor1.com/news/774153/togg-t10x-t10f-deutschland-preise/ , https://insideevs.de/news/770433/togg-t10x-elektrosuv-t%C3%BCrkei-marktstart/
+### Offen
+- Abarth 600e: Scorpionissima durch Competizione (ab 45.990 €) ersetzt – Variante in der Datenbank ersetzen/prüfen.
+- VW ID. Buzz (AutoBild-Stand 06/2026: Pro 79 kWh 61.077 €, GTX 79 kWh 68.223 €, GTX 86 kWh 70.049 €; Quellen widersprüchlich, Variantenzuordnung unklar); Tavascan 140-kW-Basis (ab 49.900 €) fehlt als Variante.
+- Alfa Romeo Junior (Veloce 48.500 € nur Markteinführung 2024, Elettrica 39.500 € unsicher), Lancia Ypsilon HF (ca. 44.000 €, nur Schätzung), Togg T10X Standard Range/AWD und T10F (widersprüchlich), VinFast VF 6/8/9 (nur ältere Preise 2022/2024), Range Rover Sport PHEV (ADAC P550e Autobiography 145.500 €, Trim-Zuordnung unklar).
+- VW/Audi/Škoda/Cupra-PHEV, Plug-in-Hybride Porsche (S/Turbo), Bentley, Lamborghini, Jaguar, KGM, McLaren, Aston Martin, Bugatti/Rimac, DS, Maserati, Berlingo/Combo/Rifter/Doblò: keine belastbare deutsche Preisquelle gefunden. Erneut versuchen, wenn Seitenabruf (autobild.de, adac.de, ev-database.org) erlaubt ist.
+
 ## 2026-12-01 – Cloud-Lauf Nachholung A
 
 Geprüft: geely-gruppe.js, japan-weitere.js, china-weitere.js (Schwerpunkt Listenpreise, UVP Deutschland inkl. MwSt., Grundpreis). 27 neue Preise, 1 Variante ergänzt, 1 Modell entfernt. Syntaxprüfung bestanden (71 Marken, 349 Modelle, 320 Preise, alle Varianten mit layout).

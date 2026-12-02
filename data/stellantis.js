@@ -92,7 +92,7 @@ EVDB.brand({ id: "abarth", name: "Abarth", country: "Italien", group: "Stellanti
   { name: "500e", type: "BEV", seg: "Kleinstwagen (Sport)", since: 2023, arch: "400 V",
     variants: [{ name: "500e", net: 37.3, gross: 42, chem: "NMC", cellMaker: "Samsung SDI", range: 265, layout: "FWD", kw: 114, nm: 235, motor: "PSM", ac: 11, dc: 85 }] },
   { name: "600e", type: "BEV", seg: "Kleinwagen-SUV (Sport)", platform: "e-CMP (Perfo)", since: 2024, arch: "400 V", notes: ECMP + " Mechanisches Torsen-Sperrdifferenzial.",
-    variants: [ecmp("Turismo 175 kW", 334, { kw: 175, nm: 345 }), ecmpHot("Scorpionissima 207 kW", 334)] }
+    variants: [ecmp("Turismo 175 kW", 334, { price: 41990, kw: 175, nm: 345 }), ecmpHot("Scorpionissima 207 kW", 334)] }
 ] });
 
 EVDB.brand({ id: "alfa-romeo", name: "Alfa Romeo", country: "Italien", group: "Stellantis", warranty: W, models: [
