@@ -36,6 +36,12 @@ Zuletzt geprüft (30.11.2026): hyundai-kia.js (nur Staria Elektro, Kia EV2, Niro
 
 Nächste drei Dateien: toyota-lexus.js, tesla-ford-usa.js, sonstige-exoten.js (japan-weitere.js, geely-gruppe.js und china-weitere.js am 01.12.2026 nachgeholt, aber nur teilweise; hyundai-kia.js und geely-gruppe.js gründlich wiederholen, ebenso stellantis.js und renault-nissan-mitsubishi.js sowie vw-konzern.js, bmw-group.js, mercedes.js, sonstige-exoten.js, byd-saic.js und china-weitere.js bei Gelegenheit gründlicher wiederholen)
 
+## 2026-12-05 – Nachtrag aus Cloud-Lauf Nachholung C (auf Zuruf)
+
+- **Toyota Aygo X Hybrid**: Preis 21.990 € (regulär; Einführungspreis 19.990 € galt zum Start). Quellen: https://www.auto-motor-und-sport.de/neuheiten/toyota-aygo-x-facelift-kleinster-toyota-bekommt-hybrid-antrieb/ , https://de.motor1.com/reviews/781526/toyota-aygo-x-hybrid-test/
+- **Toyota C-HR 1.8 Hybrid 140**: Preis 33.990 € (Active, ab 01/26). Quelle: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x20/348304/
+- Hinweis: Der Cloud-Lauf vom 03.12.2026 konnte nicht pushen; seine übrigen Protokollnotizen sind nicht übernommen. Seitenabrufe (WebFetch) sind in der Cloud-Umgebung gesperrt.
+
 ## 2026-12-02 – Cloud-Lauf Nachholung B
 
 Geprüft: sonstige-exoten.js, vw-konzern.js, stellantis.js (Schwerpunkt Listenpreise). Nur 6 neue Preise belegbar (320 → 326). Einschränkung: WebFetch war gesperrt (autobild.de, ev-database.org nicht erreichbar), es standen nur Suchergebnis-Zusammenfassungen zur Verfügung; widersprüchliche oder unklare Werte wurden daher bewusst nicht eingetragen. Syntaxprüfung bestanden (71 Marken, 349 Modelle, 326 Preise, alle Varianten mit layout).

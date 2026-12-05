@@ -41,7 +41,7 @@ EVDB.brand({
       hybrid: "Brennstoffzellen-Hybrid: PEM-Stack (330 Zellen) mit Hochsetzsteller, Pufferbatterie, Heckantrieb; drei 700-bar-Tanks (5,6 kg H₂)",
       variants: [{ name: "Mirai", gross: 1.24, v: 310.8, chem: "Li-Ion", range: 650, layout: "RWD", kw: 134, nm: 300, motor: "PSM", ice: "PEM-Brennstoffzelle, 128 kW", port: "H₂ 700 bar (SAE J2601)" }] },
     { name: "Aygo X Hybrid", type: "HEV", seg: "Kleinstwagen", platform: "GA-B", since: 2025, arch: "ca. 580 V (Batterie 177,6 V)", hybrid: THS, notes: THS_NOTE,
-      variants: [{ name: "1.5 Hybrid", gross: 0.76, v: 177.6, chem: "Li-Ion", layout: "FWD", kw: 59, motor: "PSM", ice: "1.5 Dreizylinder (Atkinson), 67 kW", sysKw: 85, gearbox: "e-CVT (Planetengetriebe)" }] },
+      variants: [{ name: "1.5 Hybrid", price: 21990, gross: 0.76, v: 177.6, chem: "Li-Ion", layout: "FWD", kw: 59, motor: "PSM", ice: "1.5 Dreizylinder (Atkinson), 67 kW", sysKw: 85, gearbox: "e-CVT (Planetengetriebe)" }] },
     { name: "Yaris / Yaris Cross Hybrid", type: "HEV", seg: "Kleinwagen / Kleinwagen-SUV", platform: "GA-B", since: 2020, arch: "ca. 580 V (Batterie 177,6 V)", hybrid: THS_AWD, notes: THS_NOTE,
       d: { gross: 0.76, v: 177.6, chem: "Li-Ion", motor: "PSM", ice: "1.5 Dreizylinder (Atkinson), 68 kW", gearbox: "e-CVT (Planetengetriebe)" },
       variants: [
@@ -58,7 +58,7 @@ EVDB.brand({
     { name: "C-HR Hybrid / Plug-in-Hybrid", type: "PHEV", seg: "Kompakt-SUV-Coupé", platform: "GA-C", since: 2023, arch: "ca. 600–650 V", hybrid: THS_AWD, notes: THS_NOTE + " Gebaut in Sakarya (Türkei), dort auch Batteriemontage.",
       d: { chem: "Li-Ion", layout: "FWD", motor: "PSM", gearbox: "e-CVT (Planetengetriebe)" },
       variants: [
-        { name: "1.8 Hybrid 140", type: "HEV", gross: 0.85, kw: 70, ice: "1.8 Vierzylinder, 72 kW", sysKw: 103 },
+        { name: "1.8 Hybrid 140", type: "HEV", price: 33990, gross: 0.85, kw: 70, ice: "1.8 Vierzylinder, 72 kW", sysKw: 103 },
         { name: "2.0 Hybrid 200", type: "HEV", gross: 0.91, kw: 83, ice: "2.0 Vierzylinder, 112 kW", sysKw: 145 },
         { name: "2.0 Plug-in-Hybrid 220", gross: 13.6, range: 66, kw: 120, nm: 208, ice: "2.0 Vierzylinder, 112 kW", sysKw: 164, ac: 6.6 }
       ] },
