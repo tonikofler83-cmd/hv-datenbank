@@ -3,7 +3,7 @@
 // zwischengespeichert; ohne Netz kommt die zuletzt gespeicherte Fassung aus dem Cache.
 // Die Datendateien werden beim Installieren aus data/manifest.js ermittelt, damit neue Dateien
 // automatisch offline verfügbar sind. Bei Änderungen an der Liste SHELL die VERSION erhöhen.
-const VERSION = "hvdb-v3";
+const VERSION = "hvdb-v4";
 const SHELL = [
   "./", "index.html", "styles.css", "app.js", "pwa.js", "manifest.webmanifest", "data/manifest.js",
   "icons/logo.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"
