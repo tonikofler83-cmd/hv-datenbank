@@ -1,6 +1,6 @@
 {
-  "name": "HV-Datenbank – Elektro- & Hybridfahrzeuge Europa",
-  "short_name": "HV-Datenbank",
+  "name": "HVS-DB",
+  "short_name": "HVS-DB",
   "description": "Technische Daten zu Batterie, Antrieb, Laden, Garantie und Listenpreisen von Elektro- und Hybridfahrzeugen in Europa.",
   "lang": "de",
   "id": "./",

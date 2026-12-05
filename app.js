@@ -240,7 +240,7 @@
     const csv = "﻿" + keys.join(";") + "\r\n" + rs.map(r => keys.map(k => cell(r[k])).join(";")).join("\r\n");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
-    a.download = "hv-datenbank-" + DB.meta.updated + ".csv";
+    a.download = "hvs-db-" + DB.meta.updated + ".csv";
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
     // In der Online-Ansicht sind Downloads gesperrt, deshalb zusätzlich in die Zwischenablage
@@ -267,7 +267,6 @@
     const nm = DB.brands.reduce((n, b) => n + b.models.length, 0);
     const nv = DB.brands.reduce((n, b) => n + b.models.reduce((k, m) => k + m.vs.length, 0), 0);
     $("#stats").textContent = `${DB.brands.length} Marken · ${nm} Modelle · ${nv} Varianten · Datenstand ${DB.meta.updated.split("-").reverse().join(".")}`;
-    $("#metaNote").textContent = DB.meta.note || "";
     $("#typeChips").innerHTML = Object.keys(TYPES).map(t => `<button type="button" class="chip" data-t="${t}" title="${TYPES[t]}" aria-pressed="false">${t}</button>`).join("");
     $("#typeChips").onclick = e => {
       const t = e.target.dataset.t; if (!t) return;
